@@ -1,12 +1,12 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-11-28T21:01+08:00",
+ "fetchedAt": "2026-11-29T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
    "title": "29th Nov - 5th Dec 2026",
-   "date": "2026-11-28",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611281750_Spotlight_Dec%2026.pdf?alt=media&token=08af7c6a-9523-4b54-b0d0-b9e1a490f427",
+   "date": "2026-11-29",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611290902_Spotlight_Dec%2026.pdf?alt=media&token=328a3480-27e7-4f61-a06f-712b6ac65393",
    "page": "https://mycatholic.sg/bulletin/blessedsacrament"
   },
   "2": {

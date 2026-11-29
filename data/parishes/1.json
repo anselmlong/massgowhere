@@ -2,9 +2,9 @@
  "id": 1,
  "name": "Blessed Sacrament Church",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611281750_Spotlight_Dec%2026.pdf?alt=media&token=08af7c6a-9523-4b54-b0d0-b9e1a490f427"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611290902_Spotlight_Dec%2026.pdf?alt=media&token=328a3480-27e7-4f61-a06f-712b6ac65393"
  ],
- "fetched_at": "2026-11-28T21:02+08:00",
+ "fetched_at": "2026-11-29T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -269,26 +269,37 @@
    "note": ""
   }
  ],
- "dated": [],
+ "dated": [
+  {
+   "type": "Adoration",
+   "date": "2026-12-08",
+   "time": "11:30",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of the Immaculate Conception",
+   "action": "add"
+  }
+ ],
  "no_weekday_mass_on_public_holidays": true,
  "public_holiday_masses": [
   "08:30"
  ],
- "notes": [],
- "info": {
-  "office_hours": "10am-6pm, Lunch Hours 1pm-2pm"
- },
- "events": [
-  {
-   "date": "2026-12-08",
-   "time": "11:30",
-   "title": "Solemnity of the Immaculate Conception",
-   "text": "Solemnity of the Immaculate Conception"
-  }
+ "notes": [
+  "Weekday Mass schedule changes on public holidays."
  ],
+ "info": {
+  "office_hours": "10am-6pm, Lunch Hours 1pm-2pm",
+  "good_to_know": [
+   "Infant Baptism: Every 2nd Sunday of the month @5.30pm Mass. For schedule of next baptism for children please contact Parish Office.",
+   "Anointing of the Sick: Please make an appointment with the Secretariat for a priest to minister.",
+   "Holy Matrimony: Couples must inform the Priest at least 6 months before booking the Church for the Wedding Mass/Service.",
+   "Adult Baptism or Confirmation: Please contact rcia.bsc@gmail.com for more information."
+  ]
+ },
+ "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611281750_Spotlight_Dec%2026.pdf?alt=media&token=08af7c6a-9523-4b54-b0d0-b9e1a490f427",
-  "date": "2026-11-28"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611290902_Spotlight_Dec%2026.pdf?alt=media&token=328a3480-27e7-4f61-a06f-712b6ac65393",
+  "date": "2026-11-29"
  },
  "disputes": [],
  "vs_mycatholic": {
