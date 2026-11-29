@@ -7110,24 +7110,6 @@
 },
 {
 "k": "r",
-"date": "2026-11-27",
-"type": "Adoration",
-"t": "09:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-11-27",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-04",
 "type": "Adoration",
 "t": "09:30",
@@ -7314,15 +7296,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Pre-Mass Carolling 5.00pm"
-},
-{
-"k": "a",
-"date": "2026-11-27",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "a",
@@ -10252,15 +10225,6 @@
 },
 {
 "k": "r",
-"date": "2026-11-27",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-11-28",
 "type": "Mass",
 "t": "17:30",
@@ -10312,15 +10276,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-11-27",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Triduum Mass by Fr Eugene Chan. NO 6.30pm Mass"
 },
 {
 "k": "a",
