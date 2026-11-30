@@ -846,10 +846,10 @@ html.map-first, html.map-first body { overflow: hidden; overscroll-behavior: non
 .from-pill .from svg.you { color: #1a73e8; }
 .kind-pill { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 10px 0 14px; border: 0; border-radius: 11px; background: var(--field); color: var(--ink); font-size: 15px; font-weight: 600; cursor: pointer; }
 .kind-pill svg { width: 14px; height: 14px; }
-.sheet-card { position: fixed; z-index: 3; left: 50%; bottom: 0; translate: -50% 0; width: 100%; max-width: 560px; max-height: min(66dvh, calc(100dvh - 230px - env(safe-area-inset-top))); overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 0 16px max(16px, env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); border-radius: 22px 22px 0 0; box-shadow: 0 -10px 40px rgb(0 0 0 / .18); scrollbar-width: none; }
+.sheet-card { position: fixed; z-index: 3; left: 50%; bottom: 0; translate: -50% 0; width: 100%; max-width: 560px; max-height: min(66dvh, calc(100dvh - 230px - env(safe-area-inset-top))); overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 0 16px max(20px, env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); border-radius: 22px 22px 0 0; box-shadow: 0 -10px 40px rgb(0 0 0 / .18); scrollbar-width: none; }
 .sheet-card::-webkit-scrollbar { display: none; }
 .sheet-card.answer { padding-top: 0; }
-.sheet-card .alts { margin-inline: -16px; padding-inline: 16px; }
+.sheet-card .alts { margin-inline: -16px; padding-inline: 16px; scroll-padding-inline: 16px; }
 .sheet-card .loading { padding: 40px 0; }
 .sheet-card h1.none { font-size: 24px; margin-top: 16px; }
 .a-ctrl { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
@@ -922,12 +922,14 @@ html.map-first, html.map-first body { overflow: hidden; overscroll-behavior: non
 .grab-btn:focus-visible span { background: var(--ink); width: 48px; }
 .peek .grab-btn { margin: -8px -16px -4px; background: none; }
 .peek.collapsed .peek-head, .peek.collapsed .msg { display: none; }
-.collapse-sum { display: none; align-items: center; gap: 12px; min-height: 56px; padding: 0 0 4px; cursor: pointer; }
-.collapse-sum b { font-family: var(--font-head); font-size: 28px; line-height: 1; letter-spacing: -0.03em; font-weight: 700; flex: none; }
-.collapse-sum span { flex: 1; min-width: 0; display: grid; font-size: 14px; color: var(--ink-2); line-height: 1.3; }
-.collapse-sum span strong { font-size: 16px; font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.cs-go { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); }
-.cs-go svg { width: 22px; height: 22px; }
+/* folded: the same row as folded home: a grey tile (what and when; tap to unfold) and the one action, 56px, same corners */
+.collapse-sum { display: none; align-items: stretch; gap: 8px; }
+.cs-info { flex: 1; min-width: 0; min-height: 56px; display: flex; flex-direction: column; justify-content: center; gap: 1px; padding: 0 14px; border: 0; border-radius: var(--radius); background: var(--field); color: var(--ink); text-align: left; cursor: pointer; }
+.cs-info strong { font-size: 16px; font-weight: 650; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cs-info span { font-size: 14px; line-height: 1.25; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cs-go { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; padding: 0 18px; border-radius: var(--radius); background: var(--accent); color: var(--accent-ink); font-size: 16px; font-weight: 600; text-decoration: none; box-shadow: 0 1px 2px rgb(0 0 0 / .08), 0 6px 18px -8px var(--accent); }
+.cs-go svg { width: 20px; height: 20px; }
+.cs-info:active, .cs-go:active { scale: .97; }
 .sheet-card.collapsed { overflow: hidden; }
 .sheet-card.collapsed > :not(.grab-btn):not(.collapse-sum) { display: none; }
 .sheet-card.collapsed > .collapse-sum { display: flex; }
@@ -993,10 +995,26 @@ html.map-first, html.map-first body { overflow: hidden; overscroll-behavior: non
   .full-map .maplibregl-ctrl-bottom-right { left: auto; right: 0; bottom: 0; }
   .mhome .locate-fab { position: fixed; right: 16px; bottom: 40px; }
 
-  .a-top { position: fixed; top: 16px; left: 16px; right: auto; width: 400px; max-width: none; margin: 0; padding: 0; }
-  .from-pill { box-shadow: 0 12px 40px -14px rgb(0 0 0 / .4); border: 1px solid var(--line); }
-  .sheet-card { top: 80px; bottom: 16px; left: 16px; translate: none; width: 400px; max-width: none; max-height: none; padding: 18px 20px 16px; border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 40px -14px rgb(0 0 0 / .4); }
+  /* one panel: the from bar is its header, the answer its body */
+  .a-top { position: fixed; top: 16px; left: 16px; right: auto; z-index: 4; width: 400px; max-width: none; margin: 0; padding: 0; }
+  .from-pill { position: relative; min-height: 60px; padding: 4px 20px 0 8px; border: 1px solid var(--line); border-bottom: 0; border-radius: 20px 20px 0 0; background: var(--bg); box-shadow: none; }
+  .from-pill::after { content: ""; position: absolute; left: 20px; right: 20px; bottom: 0; height: 1px; background: var(--line); }
+  .sheet-card { top: 76px; bottom: 16px; left: 16px; translate: none; width: 400px; max-width: none; max-height: none; padding: 16px 20px 16px; border: 1px solid var(--line); border-top: 0; border-radius: 0 0 20px 20px; box-shadow: 0 24px 40px -18px rgb(0 0 0 / .4); }
+  .sheet-card.answer { padding-top: 16px; }
+  .amap::before { content: ""; position: fixed; z-index: 2; top: 16px; left: 16px; width: 400px; bottom: 16px; border-radius: 20px; box-shadow: 0 12px 40px -14px rgb(0 0 0 / .4); pointer-events: none; }
   .sheet-card .grab-btn, .sheet-card .collapse-sum { display: none !important; }
-  .sheet-card .alts { margin-inline: -20px; padding-inline: 20px; }
+  .sheet-card .alts { margin-inline: -20px; padding-inline: 20px; scroll-padding-inline: 20px; }
   .top-map .maplibregl-ctrl-bottom-right { bottom: 0; }
 }
+
+/* the answer, quieter: the leave line is one line (the trip is on the cards and behind (i)); the other Masses fold */
+.sheet-card .leave { padding: 0; background: none; }
+.sheet-card .leave > span:not(.late) { display: none; }
+.sheet-card .leave strong { font-size: 21px; font-weight: 650; }
+.sheet-card .leave-row { margin: 10px 0 14px; }
+.alts-toggle { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 44px; margin-top: 8px; border: 0; background: none; color: var(--ink-2); font-size: 15px; font-weight: 600; cursor: pointer; }
+.alts-toggle svg { width: 16px; height: 16px; transition: rotate .25s var(--ease); }
+.alts-wrap.open .alts-toggle svg { rotate: 180deg; }
+.alts-wrap:not(.open) .alts { display: none; }
+.alts-wrap.open .alts { margin-top: 4px; animation: swap .3s var(--ease) both; }
+@media (prefers-reduced-motion: reduce) { .alts-toggle svg { transition: none; } .alts-wrap.open .alts { animation: none; } }

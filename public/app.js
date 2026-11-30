@@ -1183,6 +1183,7 @@
       <button class="kind-pill" type="button" id="kind-btn" aria-label="Looking for ${esc(kindLabel)}. Change">${esc(kindLabel)}${svg(ICON.chev)}</button>
     </div></div>`;
   let answerSelect = null; // set by the answer on screen: makes card i the answer
+  let altsOpen = false; // the other Masses folded away until asked for; a new search folds them again
   async function quietMap(origin, youLabel, stale) {
     let ml;
     try { ml = await maplibre(); } catch { return; }
@@ -1208,6 +1209,7 @@
     store.set("mgw-origin", { ...origin, label: from, at: Date.now() });
     rememberPlace({ ...origin, label: from });
     answerSelect = null;
+    if (!softNext) altsOpen = false;
     const whenLine = [at ? whenText(at) : "Now", sunday ? "Sunday" : part ? PARTS[part].label : "", lang].filter(Boolean).join(" · ");
     const ctrl = `<div class="a-ctrl"><button class="when-pill${at || sunday || part || lang ? " set" : ""}" type="button" id="when" aria-label="Leaving ${esc(whenText(at))}. Change the time or filters">${svg(ICON.clock)}<span>${esc(whenLine)}</span>${svg(ICON.chev)}</button>${modeSeg(mode.id)}</div>`;
     const top = `<div class="amap"><div id="map" class="answer-map top-map"></div>${answerTop(from, "Mass")}</div>`;
@@ -1268,18 +1270,19 @@
         <div class="leave-row"><div class="leave${at ? " plan" : ""}" id="leave">${leaveHTML(o, at, mode)}</div>
           <button class="why-btn" type="button" id="why" aria-label="Why this Mass, and where the times come from">${svg(ICON.info)}</button></div>`;
     };
-    const cards = () => (opts.length < 2 ? "" : `<div class="alts" role="listbox" aria-label="Other Masses you can make">${opts.map((o, i) => {
+    // the other Masses, folded behind one quiet button: the answer comes first, the alternatives when you ask
+    const cards = () => (opts.length < 2 ? "" : `<div class="alts-wrap${altsOpen ? " open" : ""}"><button class="alts-toggle" type="button" aria-expanded="${altsOpen}" aria-controls="alts">${opts.length - 1} more Mass${opts.length > 2 ? "es" : ""} you can make${svg(ICON.chev)}</button><div class="alts" id="alts" role="listbox" aria-label="Other Masses you can make">${opts.map((o, i) => {
       const s = new Date(o.start).getTime();
       const day = dayKey(s) === dayKey(new Date(opts[0].start).getTime()) ? "" : `${wk(s)} `;
       return `<button class="alt-card" type="button" role="option" aria-selected="${i === sel}" data-i="${i}">${o.parish.id === nearestId ? `<span class="tag">Nearest</span>` : ""}<b>${day}${clock(s)}</b><small>${esc(shortName(o.parish.name))} · ${mins(o.travelMin)}</small></button>`;
-    }).join("")}</div>`);
+    }).join("")}</div></div>`);
     const navHref = (o) => gmaps(o.parish, tripMode(o, mode).id, origin);
     // folded, the sheet is one line: the time, the church and when to leave, and Navigate
     const collapseSum = (o) => {
       const s = new Date(o.start).getTime(), lv = document.createElement("div");
       lv.innerHTML = leaveHTML(o, at, mode);
-      return `<div class="collapse-sum"><b>${clock(s)}</b><span><strong>${esc(shortName(o.parish.name))}</strong>${esc(lv.querySelector("strong")?.textContent || "")}</span>
-        <a class="cs-go" href="${navHref(o)}" target="_blank" rel="noopener" aria-label="Navigate to ${esc(o.parish.name)}">${svg(ICON.nav)}</a></div>`;
+      return `<div class="collapse-sum"><button class="cs-info" type="button" aria-label="${esc(`${clock(s)}, ${o.parish.name}. Show details`)}"><strong>${clock(s)} · ${esc(shortName(o.parish.name))}</strong><span>${esc(lv.querySelector("strong")?.textContent || "")}</span></button>
+        <a class="cs-go" href="${navHref(o)}" target="_blank" rel="noopener" aria-label="Navigate to ${esc(o.parish.name)}">${svg(ICON.nav)}<span>Navigate</span></a></div>`;
     };
     const countdown = (o) => {
       if (at || o.lateMin > 0) return clearInterval(leaveTimer);
@@ -1367,7 +1370,7 @@
       }
       view.querySelector(".answer .est")?.remove();
       view.querySelector(".collapse-sum")?.replaceWith(Object.assign(document.createElement("div"), { innerHTML: collapseSum(opts[sel]) }).firstElementChild);
-      const alts = view.querySelector(".alts");
+      const alts = view.querySelector(".alts-wrap");
       if (alts) alts.outerHTML = cards();
       countdown(opts[sel]);
       rememberTrips(origin, mode.id, opts);
@@ -1454,6 +1457,13 @@
       }, { title: "Search from", way: true });
     }
     if (e.target.closest("#kind-btn")) openKindSheet(onNext ? "mass" : q.get("kind"), q);
+    const tg = e.target.closest(".alts-toggle");
+    if (tg) {
+      altsOpen = !altsOpen;
+      tg.closest(".alts-wrap").classList.toggle("open", altsOpen);
+      tg.setAttribute("aria-expanded", String(altsOpen));
+      if (altsOpen) tg.closest(".sheet-card")?.scrollBy({ top: 120, behavior: reduceMotion() ? "auto" : "smooth" });
+    }
     const c = e.target.closest(".alt-card");
     if (c && answerSelect) answerSelect(Number(c.dataset.i));
     const ph = e.target.closest("[data-photo]");
@@ -1519,7 +1529,7 @@
       const listed = S.expandParish(String(p.id), { rules: { [p.id]: rules }, dated: {} }, day, 0).some((e) => e.start === start);
       if (!listed) return `<span class="late">This time isn’t on the <a href="${esc(p.info.url || p.website || "#")}" target="_blank" rel="noopener">parish website</a>.</span> Please check with the parish before you go. Times from ${mc}.`;
     }
-    return `Times from ${mc}, checked daily. Please confirm feast days with the parish.`;
+    return `Times from ${mc}, checked daily.`;
   }
 
   function row(a, mode) {
@@ -1643,8 +1653,8 @@
         : `the <a href="${esc(p.website || `#/church/${p.id}`)}" target="_blank" rel="noopener">parish website</a>`;
       view.innerHTML = `${bar}
         <section class="answer sheet-card reveal${sheetCls()}">${GRAB()}
-          <div class="collapse-sum"><b>${w.time.hm}${w.time.ap}</b><span><strong>${esc(shortName(p.name))}</strong>${esc(w.day)}</span>
-            <a class="cs-go" href="${gmaps(p, tripMode(b, mode).id, origin)}" target="_blank" rel="noopener" aria-label="Navigate to ${esc(p.name)}">${svg(ICON.nav)}</a></div>
+          <div class="collapse-sum"><button class="cs-info" type="button" aria-label="${esc(`${w.time.hm}${w.time.ap}, ${p.name}. Show details`)}"><strong>${w.time.hm}${w.time.ap} · ${esc(shortName(p.name))}</strong><span>${esc(w.day)}</span></button>
+            <a class="cs-go" href="${gmaps(p, tripMode(b, mode).id, origin)}" target="_blank" rel="noopener" aria-label="Navigate to ${esc(p.name)}">${svg(ICON.nav)}<span>Navigate</span></a></div>
           ${ctrl}
           <div class="hero">
             <p class="day">${esc(w.day)}</p>
