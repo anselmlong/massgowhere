@@ -967,6 +967,40 @@
     const order = pins.filter((x) => x.info && x.info.label).sort((a, b) => b.info.order - a.info.order);
     order.forEach((x, i) => { x.el.style.zIndex = 2 + i; });
   }
+  // ---------- what's new, and a short welcome ----------
+  // Once, on the map, after it has loaded: three steps, each a line and a small picture made of the real controls.
+  // Returning visitors are told it's a new look; first-timers are welcomed. Closing it in any way means seen.
+  const INTRO = 6; // bump to show a future "what's new" again
+  const returning = () => ["mgw-origin", "mgw-recent", "mgw-mode", "mgw-trips", "mgw-lang"].some((k) => store.get(k) != null);
+  function maybeIntro() {
+    if ((store.get("mgw-intro") || 0) >= INTRO || sheetRoot.classList.contains("open")) return;
+    const back = returning();
+    store.set("mgw-intro", INTRO);
+    const pin = (t, dim) => `<span class="church-pin${dim ? " dim" : ""}" aria-hidden="true">${PIN}<span class="pin-time">${t}</span></span>`;
+    const steps = [
+      { pic: `<div class="intro-pic map">${pin("5:30pm")}${pin("6:00pm", true)}${pin("7:30pm", true)}</div>`,
+        h: "Every pin shows its next Mass", p: "Tap a pin for that church’s times." },
+      { pic: `<div class="intro-pic"><span class="btn btn-primary" aria-hidden="true">${svg(ICON.locate)}<span>Nearest Mass</span></span></div>`,
+        h: "One tap to the Mass you can make", p: "It picks the Mass you can still reach, and says when to leave." },
+      { pic: `<div class="intro-pic row"><span class="when-pill" aria-hidden="true">${svg(ICON.clock)}<span>Now</span>${svg(ICON.chev)}</span><span class="alt-card" aria-hidden="true"><b>5:30pm</b><small>Novena · 3 min</small></span></div>`,
+        h: "Plan ahead, or pick another", p: "“Now” sets a later time, Sunday or Sunset, or a language. The cards under Navigate are the other Masses you can make." },
+    ];
+    openSheet(back ? "MassGoWhere has a new look" : "Welcome to MassGoWhere", `
+      <div class="intro-steps">${steps.map((x, i) => `<section class="intro-step" data-i="${i}"${i ? " hidden" : ""} aria-label="${i + 1} of ${steps.length}">${x.pic}<h3>${x.h}</h3><p>${x.p}</p></section>`).join("")}</div>
+      <div class="intro-foot"><span class="intro-dots" aria-hidden="true">${steps.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("")}</span>
+        <button class="link" type="button" data-close>Skip</button><button class="btn btn-primary" type="button" id="intro-next">Next</button></div>`, ".sheet-close");
+    let i = 0;
+    const next = sheet.querySelector("#intro-next"), skip = sheet.querySelector(".intro-foot .link");
+    next.addEventListener("click", () => {
+      if (i === steps.length - 1) return closeSheet();
+      sheet.querySelector(`.intro-step[data-i="${i}"]`).hidden = true;
+      i++;
+      const el = sheet.querySelector(`.intro-step[data-i="${i}"]`);
+      el.hidden = false;
+      sheet.querySelectorAll(".intro-dots i").forEach((d, k) => d.classList.toggle("on", k === i));
+      if (i === steps.length - 1) { next.textContent = "Got it"; skip.hidden = true; }
+    });
+  }
   async function renderMapHome() {
     if (plan.at != null && plan.at <= Date.now()) plan.at = null;
     const filtersOn = () => [plan.sunday ? "Sunday" : plan.part ? PARTS[plan.part].label : "", plan.lang].filter(Boolean);
@@ -1042,6 +1076,7 @@
       declutter(map, pins);
     };
     relabel();
+    map.once("idle", () => setTimeout(() => { if (mapEl.isConnected) maybeIntro(); }, 400));
     const loc = view.querySelector("#m-locate");
     loc.addEventListener("click", () => {
       if (!navigator.geolocation) return say("This browser can’t share your location.");
