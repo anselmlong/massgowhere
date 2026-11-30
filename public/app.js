@@ -967,6 +967,40 @@
     const order = pins.filter((x) => x.info && x.info.label).sort((a, b) => b.info.order - a.info.order);
     order.forEach((x, i) => { x.el.style.zIndex = 2 + i; });
   }
+  // ---------- what's new, and a short welcome ----------
+  // Once, on the map, after it has loaded: three steps, each a line and a small picture made of the real controls.
+  // Returning visitors are told it's a new look; first-timers are welcomed. Closing it in any way means seen.
+  const INTRO = 6; // bump to show a future "what's new" again
+  const returning = () => ["mgw-origin", "mgw-recent", "mgw-mode", "mgw-trips", "mgw-lang"].some((k) => store.get(k) != null);
+  function maybeIntro() {
+    if ((store.get("mgw-intro") || 0) >= INTRO || sheetRoot.classList.contains("open")) return;
+    const back = returning();
+    store.set("mgw-intro", INTRO);
+    const pin = (t, dim) => `<span class="church-pin${dim ? " dim" : ""}" aria-hidden="true">${PIN}<span class="pin-time">${t}</span></span>`;
+    const steps = [
+      { pic: `<div class="intro-pic map">${pin("5:30pm")}${pin("6:00pm", true)}${pin("7:30pm", true)}</div>`,
+        h: "Every pin shows its next Mass", p: "Tap a pin for that church’s times." },
+      { pic: `<div class="intro-pic"><span class="btn btn-primary" aria-hidden="true">${svg(ICON.locate)}<span>Nearest Mass</span></span></div>`,
+        h: "One tap to the Mass you can make", p: "It picks the Mass you can still reach, and says when to leave." },
+      { pic: `<div class="intro-pic row"><span class="when-pill" aria-hidden="true">${svg(ICON.clock)}<span>Now</span>${svg(ICON.chev)}</span><span class="alt-card" aria-hidden="true"><b>5:30pm</b><small>Novena · 3 min</small></span></div>`,
+        h: "Plan ahead, or pick another", p: "“Now” sets a later time, Sunday or Sunset, or a language. The cards under Navigate are the other Masses you can make." },
+    ];
+    openSheet(back ? "MassGoWhere has a new look" : "Welcome to MassGoWhere", `
+      <div class="intro-steps">${steps.map((x, i) => `<section class="intro-step" data-i="${i}"${i ? " hidden" : ""} aria-label="${i + 1} of ${steps.length}">${x.pic}<h3>${x.h}</h3><p>${x.p}</p></section>`).join("")}</div>
+      <div class="intro-foot"><span class="intro-dots" aria-hidden="true">${steps.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("")}</span>
+        <button class="link" type="button" data-close>Skip</button><button class="btn btn-primary" type="button" id="intro-next">Next</button></div>`, ".sheet-close");
+    let i = 0;
+    const next = sheet.querySelector("#intro-next"), skip = sheet.querySelector(".intro-foot .link");
+    next.addEventListener("click", () => {
+      if (i === steps.length - 1) return closeSheet();
+      sheet.querySelector(`.intro-step[data-i="${i}"]`).hidden = true;
+      i++;
+      const el = sheet.querySelector(`.intro-step[data-i="${i}"]`);
+      el.hidden = false;
+      sheet.querySelectorAll(".intro-dots i").forEach((d, k) => d.classList.toggle("on", k === i));
+      if (i === steps.length - 1) { next.textContent = "Got it"; skip.hidden = true; }
+    });
+  }
   async function renderMapHome() {
     if (plan.at != null && plan.at <= Date.now()) plan.at = null;
     const filtersOn = () => [plan.sunday ? "Sunday" : plan.part ? PARTS[plan.part].label : "", plan.lang].filter(Boolean);
@@ -1012,9 +1046,15 @@
     view.querySelector("#m-how").addEventListener("click", openHowSheet);
     findBtn.addEventListener("click", () => findNearest(findBtn, null, say));
 
-    const d = await loadData();
+    let d;
+    try { d = await data(); } catch {
+      if (!findBtn.isConnected) return;
+      msg.innerHTML = `We couldn’t load the church list. <button class="link" type="button" onclick="window.dispatchEvent(new HashChangeEvent('hashchange'))">Try again</button>`;
+      msg.hidden = false;
+      return;
+    }
     const mapEl = view.querySelector("#map");
-    if (!d || !mapEl) return;
+    if (!mapEl || !mapEl.isConnected) return;
     let ml;
     try { ml = await maplibre(); } catch { mapEl.innerHTML = `<p class="lede map-fail">The map could not load. <a href="#/churches?view=list">See every church in a list</a>.</p>`; return; }
     if (!mapEl.isConnected) return;
@@ -1042,6 +1082,7 @@
       declutter(map, pins);
     };
     relabel();
+    map.once("idle", () => setTimeout(() => { if (mapEl.isConnected) maybeIntro(); }, 400));
     const loc = view.querySelector("#m-locate");
     loc.addEventListener("click", () => {
       if (!navigator.geolocation) return say("This browser can’t share your location.");
@@ -1127,6 +1168,17 @@
       <button class="kind-pill" type="button" id="kind-btn" aria-label="Looking for ${esc(kindLabel)}. Change">${esc(kindLabel)}${svg(ICON.chev)}</button>
     </div></div>`;
   let answerSelect = null; // set by the answer on screen: makes card i the answer
+  async function quietMap(origin, youLabel, stale) {
+    let ml;
+    try { ml = await maplibre(); } catch { return; }
+    const el = view.querySelector("#map.top-map");
+    if (!el || stale() || el.querySelector("canvas") || !inSingapore(origin.lat, origin.lng)) return;
+    if (currentMap) currentMap.remove();
+    const pts = [origin, { lat: origin.lat + 0.012, lng: origin.lng + 0.012 }, { lat: origin.lat - 0.012, lng: origin.lng - 0.012 }];
+    const map = currentMap = newMap(ml, el, pts, 0, { fitBoundsOptions: { padding: { top: 124, bottom: sheetH() + 24, left: 36, right: 36 }, maxZoom: 15 } });
+    fitter(map, pts, 124);
+    addDot(ml, map, origin, "me", youLabel);
+  }
   async function renderNext(q) {
     const mode = modeOf(q.get("mode"));
     const origin = { lat: Number(q.get("lat")), lng: Number(q.get("lng")) };
@@ -1246,6 +1298,7 @@
           <p class="lede">Try another time${part ? ", time of day" : ""}${lang ? ", language" : ""} or way of travelling.</p>
           <p class="browse-wrap"><a class="link" href="#/churches?view=list">All churches and Mass times</a></p></section>`;
         painted = true;
+        quietMap(origin, from === "your location" ? "You" : from, stale);
         return;
       }
       opts = optionsOf(res);
@@ -1317,6 +1370,7 @@
       view.innerHTML = `${top}<section class="answer sheet-card${sheetCls()}">${GRAB()}<h1>We couldn’t check Mass times just now.</h1>
         <p class="lede">Check your connection and try again.</p>
         <p style="margin-top:20px"><button class="btn btn-primary" type="button" onclick="window.dispatchEvent(new HashChangeEvent('hashchange'))">Try again</button></p></section>`;
+      quietMap(origin, from === "your location" ? "You" : from, stale);
     }
   }
   // a leave-by on another day than the one you're setting off from says which day
@@ -1564,6 +1618,7 @@
       if (!b) {
         view.innerHTML = `${bar}<section class="answer sheet-card reveal${sheetCls()}">${GRAB()}${ctrl}<h1 class="none">No ${K.none} you can reach ${K.days}.</h1>
           <p class="lede">Try another way of travelling, or look at the times at every church.</p>${unsure}${browse}</section>`;
+        quietMap(origin, from === "your location" ? "You" : from, stale);
         return;
       }
       const p = b.parish, w = when(b), alt = (res.alternatives || []).filter(Boolean);
@@ -2115,8 +2170,12 @@
     popup.on("open", () => el.setAttribute("aria-expanded", "true"));
     popup.on("close", () => el.setAttribute("aria-expanded", "false"));
     el.addEventListener("click", () => {
-      const h = map.getContainer().clientHeight;
-      map.easeTo({ center: [p.lng, p.lat], offset: [0, Math.min(110, h / 2 - 40)], duration: reduceMotion() ? 0 : 300 });
+      const box = map.getContainer(), h = box.clientHeight;
+      // on a full-screen map, the open band is between the controls on top and the sheet below
+      const full = box.classList.contains("full-map") || box.classList.contains("top-map");
+      const top = full ? (box.classList.contains("full-map") ? 130 : 110) : 0, bottom = h - (full ? sheetH() : 0);
+      const y = Math.min(bottom - 24, Math.max(top + 160, top + (bottom - top) * 0.62));
+      map.easeTo({ center: [p.lng, p.lat], offset: [0, Math.round(y - h / 2)], duration: reduceMotion() ? 0 : 300 });
     });
     return new ml.Marker({ element: el, anchor: "bottom" }).setLngLat([p.lng, p.lat]).setPopup(popup).addTo(map);
   }

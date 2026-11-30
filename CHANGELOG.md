@@ -2,7 +2,10 @@
 
 Grouped by day of release (Singapore time). The site deploys on every merge to `main`. Bot changes go live after a restart on the VPS.
 
-## 0.6: map first (unreleased)
+## 0.6: map first
+
+### What's new
+- **A one-time sheet on the map**: three short steps (pins show the next Mass, one tap to the Mass you can make, plan ahead or pick another). Returning visitors see "MassGoWhere has a new look", first-timers a welcome. Skippable, shown once, never on a shared answer link.
 
 ### Home
 - **The map is the home screen.** Every church shows its next Mass in the next 12 hours; churches with nothing soon are small grey dots, and any pin opens its card. Chips switch the labels between Mass, Adoration and Confession.
