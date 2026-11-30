@@ -13,3 +13,8 @@ done
 find . -type f ! -name 'data.json' ! -path './parish/*' | while read -r f; do
   cp "$f" "../dist/$f"
 done
+# The page's own scripts and stylesheet get the commit in their link (app.js?v=1a2b3c4d), so browsers can keep them for
+# a year (vercel.json) and a new deploy is still picked up at once: index.html itself is checked on every visit.
+cd ..
+v=$(printf '%.8s' "${VERCEL_GIT_COMMIT_SHA:-$(date +%s)}")
+sed -i -E "s#(src=\"(schedule|rank|services|way|app)\.js)\"#\1?v=$v\"#g; s#href=\"style\.css\"#href=\"style.css?v=$v\"#" dist/index.html
