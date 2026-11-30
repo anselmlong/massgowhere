@@ -1046,9 +1046,15 @@
     view.querySelector("#m-how").addEventListener("click", openHowSheet);
     findBtn.addEventListener("click", () => findNearest(findBtn, null, say));
 
-    const d = await loadData();
+    let d;
+    try { d = await data(); } catch {
+      if (!findBtn.isConnected) return;
+      msg.innerHTML = `We couldn’t load the church list. <button class="link" type="button" onclick="window.dispatchEvent(new HashChangeEvent('hashchange'))">Try again</button>`;
+      msg.hidden = false;
+      return;
+    }
     const mapEl = view.querySelector("#map");
-    if (!d || !mapEl) return;
+    if (!mapEl || !mapEl.isConnected) return;
     let ml;
     try { ml = await maplibre(); } catch { mapEl.innerHTML = `<p class="lede map-fail">The map could not load. <a href="#/churches?view=list">See every church in a list</a>.</p>`; return; }
     if (!mapEl.isConnected) return;
@@ -1162,6 +1168,17 @@
       <button class="kind-pill" type="button" id="kind-btn" aria-label="Looking for ${esc(kindLabel)}. Change">${esc(kindLabel)}${svg(ICON.chev)}</button>
     </div></div>`;
   let answerSelect = null; // set by the answer on screen: makes card i the answer
+  async function quietMap(origin, youLabel, stale) {
+    let ml;
+    try { ml = await maplibre(); } catch { return; }
+    const el = view.querySelector("#map.top-map");
+    if (!el || stale() || el.querySelector("canvas") || !inSingapore(origin.lat, origin.lng)) return;
+    if (currentMap) currentMap.remove();
+    const pts = [origin, { lat: origin.lat + 0.012, lng: origin.lng + 0.012 }, { lat: origin.lat - 0.012, lng: origin.lng - 0.012 }];
+    const map = currentMap = newMap(ml, el, pts, 0, { fitBoundsOptions: { padding: { top: 124, bottom: sheetH() + 24, left: 36, right: 36 }, maxZoom: 15 } });
+    fitter(map, pts, 124);
+    addDot(ml, map, origin, "me", youLabel);
+  }
   async function renderNext(q) {
     const mode = modeOf(q.get("mode"));
     const origin = { lat: Number(q.get("lat")), lng: Number(q.get("lng")) };
@@ -1281,6 +1298,7 @@
           <p class="lede">Try another time${part ? ", time of day" : ""}${lang ? ", language" : ""} or way of travelling.</p>
           <p class="browse-wrap"><a class="link" href="#/churches?view=list">All churches and Mass times</a></p></section>`;
         painted = true;
+        quietMap(origin, from === "your location" ? "You" : from, stale);
         return;
       }
       opts = optionsOf(res);
@@ -1352,6 +1370,7 @@
       view.innerHTML = `${top}<section class="answer sheet-card${sheetCls()}">${GRAB()}<h1>We couldn’t check Mass times just now.</h1>
         <p class="lede">Check your connection and try again.</p>
         <p style="margin-top:20px"><button class="btn btn-primary" type="button" onclick="window.dispatchEvent(new HashChangeEvent('hashchange'))">Try again</button></p></section>`;
+      quietMap(origin, from === "your location" ? "You" : from, stale);
     }
   }
   // a leave-by on another day than the one you're setting off from says which day
@@ -1599,6 +1618,7 @@
       if (!b) {
         view.innerHTML = `${bar}<section class="answer sheet-card reveal${sheetCls()}">${GRAB()}${ctrl}<h1 class="none">No ${K.none} you can reach ${K.days}.</h1>
           <p class="lede">Try another way of travelling, or look at the times at every church.</p>${unsure}${browse}</section>`;
+        quietMap(origin, from === "your location" ? "You" : from, stale);
         return;
       }
       const p = b.parish, w = when(b), alt = (res.alternatives || []).filter(Boolean);
@@ -2150,8 +2170,12 @@
     popup.on("open", () => el.setAttribute("aria-expanded", "true"));
     popup.on("close", () => el.setAttribute("aria-expanded", "false"));
     el.addEventListener("click", () => {
-      const h = map.getContainer().clientHeight;
-      map.easeTo({ center: [p.lng, p.lat], offset: [0, Math.min(110, h / 2 - 40)], duration: reduceMotion() ? 0 : 300 });
+      const box = map.getContainer(), h = box.clientHeight;
+      // on a full-screen map, the open band is between the controls on top and the sheet below
+      const full = box.classList.contains("full-map") || box.classList.contains("top-map");
+      const top = full ? (box.classList.contains("full-map") ? 130 : 110) : 0, bottom = h - (full ? sheetH() : 0);
+      const y = Math.min(bottom - 24, Math.max(top + 160, top + (bottom - top) * 0.62));
+      map.easeTo({ center: [p.lng, p.lat], offset: [0, Math.round(y - h / 2)], duration: reduceMotion() ? 0 : 300 });
     });
     return new ml.Marker({ element: el, anchor: "bottom" }).setLngLat([p.lng, p.lat]).setPopup(popup).addTo(map);
   }
