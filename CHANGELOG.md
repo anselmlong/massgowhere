@@ -4,6 +4,10 @@ Grouped by day of release (Singapore time). The site deploys on every merge to `
 
 ## 0.6: map first
 
+### Search
+- **A full-screen search page** (the left panel on a wide screen), like a map app: before you type, My location, Mass on the way and recent places; as you type, churches by name at once, then places from OneMap, with what you typed in bold and tidy addresses.
+- **Faster:** a postal code searches at once, anything else after 150ms (was 250ms); an older request is cancelled when you type on; answers are cached, so typing back is instant. Arrow keys and Enter work; Back or Esc closes it.
+
 ### Answer, quieter
 - The leave line is just "Leave in 32 min" (or "Leave by …"); the other Masses fold behind "3 more Masses you can make"; the source line drops "please confirm feast days".
 - Folded on a phone, the answer is the same row as folded home: a grey tile (time · church, when to leave) and Navigate, 56px, same corners.

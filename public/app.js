@@ -505,54 +505,169 @@
   const placeTitle = (x) => (x.BUILDING && x.BUILDING !== "NIL" ? x.BUILDING : x.SEARCHVAL)
     .replace(/\b\w+/g, (w) => (/^(MRT|LRT|NUS|NTU|SMU|CBD|HDB)$/.test(w) || /^[A-Z]{1,3}\d+$/.test(w) ? w : w[0] + w.slice(1).toLowerCase()));
 
-  function openPlaceSheet(pick, { title = "Leaving from", here = true, way = false } = {}) {
+  // ---------- search: a full-screen page, like every map app ----------
+  // The field sits at the top with a back arrow; the list fills the screen (on a wide screen, the left panel), so the
+  // keyboard never hides it. Before you type: my location, Mass on the way, recent places. As you type: churches by name
+  // at once (from data.json, no network), then places from OneMap. Fast: a postal code searches at once, anything
+  // else after 150ms; an older request is cancelled when you type on; answers are cached, so typing back is instant.
+  const searchCache = new Map();
+  const niceAddr = (a) => String(a || "").toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase())
+    .replace(/\b(Mrt|Lrt|Hdb|Cbd|Nus|Ntu|Smu)\b/g, (w) => w.toUpperCase()).replace(/\b(\d+[a-z])\b/gi, (w) => w.toUpperCase())
+    .replace(/\s*\bSingapore\s+(\d{6})\b/, " $1"); // every result is in Singapore: keep the postal code, drop the word
+  // the words you typed, in bold, in a title already escaped for HTML
+  const hl = (text, q) => {
+    const words = q.toLowerCase().split(/\s+/).filter((w) => w.length > 0).map((w) => esc(w).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    return words.length ? esc(text).replace(new RegExp(`(${words.join("|")})`, "gi"), "<mark>$1</mark>") : esc(text);
+  };
+  function openPlaceSheet(pick, { title = "Search", here = true, way = false, churchPage = false } = {}) {
+    closeSheet();
+    document.querySelector(".search-page")?.remove();
     const recent = recentPlaces();
-    openSheet(title, `
-      <div class="search">${svg(ICON.search)}<input id="place-q" type="search" inputmode="search" autocomplete="off" placeholder="Postal code or place" aria-label="Postal code or place" aria-controls="place-res">
-        <button class="clear" type="button" aria-label="Clear search" hidden>${svg(ICON.x)}</button></div>
-      <div id="place-res" class="opts"></div>`, "#place-q");
-    const input = sheet.querySelector("#place-q"), res = sheet.querySelector("#place-res");
-    const home = () => {
-      res.innerHTML = `${here ? `<button class="opt" type="button" data-here>${svg(ICON.locate)}<span>Use my location<small>Where you are when you tap Find</small></span></button>` : ""}
-        ${way ? `<a class="opt" href="#/way">${svg(ICON.route)}<span>Going somewhere?<small>Catch a Mass on the way</small></span></a>` : ""}
-        ${recent.length ? `<p class="label">Recent</p><div class="recent">${recent.map((r, i) => `<button type="button" data-recent="${i}">${svg(ICON.recent)}${esc(r.label)}</button>`).join("")}</div>` : ""}`;
+    const page = document.createElement("div");
+    page.className = "search-page";
+    page.setAttribute("role", "dialog");
+    page.setAttribute("aria-modal", "true");
+    page.setAttribute("aria-label", title);
+    page.innerHTML = `<div class="sp-bar">
+        <button class="sp-back" type="button" aria-label="Back">${svg(ICON.back)}</button>
+        <label class="sp-field">${svg(ICON.search)}<input type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
+          placeholder="Place, postal code or church" aria-label="${esc(title)}: a place, postal code or church" role="combobox" aria-expanded="true" aria-controls="sp-list" aria-autocomplete="list">
+          <span class="sp-spin" aria-hidden="true" hidden></span><button class="sp-clear" type="button" aria-label="Clear" hidden>${svg(ICON.x)}</button></label>
+      </div>
+      <div class="sp-list" id="sp-list" role="listbox" aria-label="Results"></div>
+      <p class="sp-status sr-only" role="status" aria-live="polite"></p>`;
+    document.body.appendChild(page);
+    document.documentElement.classList.add("sheet-lock");
+    const opener = document.activeElement;
+    const input = page.querySelector("input"), list = page.querySelector(".sp-list"), spin = page.querySelector(".sp-spin"), clear = page.querySelector(".sp-clear"), status = page.querySelector(".sp-status");
+    input.focus({ preventScroll: true }); // in the tap that opened it, so a phone opens its keyboard
+    requestAnimationFrame(() => page.classList.add("in"));
+    let rows = [], active = -1, timer = 0, ctl = null, closed = false;
+    // Back on a phone (the system gesture) closes the search, not the screen under it
+    history.pushState({ mgwSearch: true }, "");
+    let after = null;
+    const teardown = () => {
+      if (closed) return;
+      closed = true;
+      clearTimeout(timer); ctl?.abort();
+      window.removeEventListener("popstate", onPop);
+      window.removeEventListener("hashchange", onHash);
+      page.remove();
+      document.documentElement.classList.remove("sheet-lock");
+      if (!after && opener && opener.isConnected) opener.focus({ preventScroll: true });
+      const go2 = after; after = null;
+      if (go2) go2();
     };
-    home();
-    res.addEventListener("click", (e) => {
-      if (e.target.closest("[data-here]")) { closeSheet(); return pick(null); }
-      const r = e.target.closest("[data-recent]");
-      if (r) { closeSheet(); return pick(recent[Number(r.dataset.recent)]); }
-      const f = e.target.closest("[data-found]");
-      if (f) { closeSheet(); return pick(JSON.parse(f.dataset.found)); }
-    });
-    clearable(input, home);
-    let timer, seq = 0;
-    input.addEventListener("input", () => {
+    const onPop = () => teardown();
+    const onHash = () => teardown();
+    window.addEventListener("popstate", onPop);
+    window.addEventListener("hashchange", onHash);
+    const close = (then) => { after = then || null; if (history.state && history.state.mgwSearch) history.back(); else teardown(); };
+    const row = (kind, i, icon, titleHTML, sub) => `<button class="sp-row" type="button" role="option" id="sp-${i}" data-i="${i}" aria-selected="false"><span class="sp-ic ${kind}">${icon}</span><span class="sp-txt"><span>${titleHTML}</span>${sub ? `<small>${sub}</small>` : ""}</span></button>`;
+    const paint = (html, items) => { rows = items; active = -1; list.innerHTML = html; input.removeAttribute("aria-activedescendant"); };
+    const start = () => {
+      const items = [], parts = [];
+      if (here) { items.push({ here: true }); parts.push(row("you", 0, svg(ICON.locate), "My location", "")); }
+      if (way) { items.push({ way: true }); parts.push(row("", items.length - 1, svg(ICON.route), "Mass on the way", "Going somewhere? Find a Mass along the route")); }
+      if (recent.length) {
+        parts.push(`<p class="sp-head">Recent</p>`);
+        for (const r of recent) { items.push({ place: r }); parts.push(row("", items.length - 1, svg(ICON.recent), esc(r.label), "")); }
+      }
+      paint(parts.join(""), items);
+    };
+    start();
+    // churches whose name, address or postal code has every word you typed
+    let parishes = [];
+    data().then((d) => { parishes = d.parishes; if (input.value.trim()) run(input.value, true); }).catch(() => {});
+    const churchHits = (q) => {
+      const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+      return parishes.filter((p) => { const s = `${p.name} ${p.address} ${p.postal}`.toLowerCase(); return words.every((w) => s.includes(w)); }).slice(0, 3);
+    };
+    let places = null, placeQ = "", failed = false;
+    const draw = (q) => {
+      const items = [], parts = [], cs = churchHits(q);
+      if (cs.length) {
+        parts.push(`<p class="sp-head">Churches</p>`);
+        for (const p of cs) { items.push({ church: p }); parts.push(row("church", items.length - 1, PIN, hl(p.name, q), esc(niceAddr(p.address)))); }
+      }
+      if (places && placeQ === q && places.length) {
+        parts.push(`<p class="sp-head">Places</p>`);
+        for (const x of places) { items.push({ place: { lat: Number(x.lat.toFixed(5)), lng: Number(x.lng.toFixed(5)), label: x.name } }); parts.push(row("", items.length - 1, svg(ICON.pin), hl(x.name, q), esc(niceAddr(x.address)))); }
+      }
+      const waiting = !spin.hidden;
+      if (!parts.length && !waiting) parts.push(`<p class="sp-empty">${failed ? "Search isn’t working just now. Use your location, or try again." : `Nothing matches “${esc(q)}”.<br>Try a postal code, MRT station or street.`}</p>`);
+      paint(parts.join(""), items);
+      status.textContent = waiting ? "" : `${items.length} result${items.length === 1 ? "" : "s"}`;
+    };
+    const run = (raw, now) => {
+      const q = raw.trim();
+      clear.hidden = !raw;
       clearTimeout(timer);
-      const v = input.value.trim();
-      if (v.length < 2) return home();
+      if (q.length < 2) { ctl?.abort(); spin.hidden = true; places = null; return start(); }
+      draw(q); // churches at once
+      if (searchCache.has(q.toLowerCase())) { places = searchCache.get(q.toLowerCase()); placeQ = q; failed = false; spin.hidden = true; return draw(q); }
       timer = setTimeout(async () => {
-        const my = ++seq;
+        ctl?.abort();
+        ctl = new AbortController();
+        const mine = ctl;
+        spin.hidden = false;
         try {
-          const hits = await searchPlaces(v);
-          if (my !== seq) return;
-          res.innerHTML = hits.length
-            ? hits.map((x) => `<button class="opt" type="button" data-found="${esc(JSON.stringify({ lat: Number(x.lat.toFixed(5)), lng: Number(x.lng.toFixed(5)), label: x.name }))}">${svg(ICON.pin)}<span>${esc(x.name)}<small>${esc(x.address)}</small></span></button>`).join("")
-            : `<p class="muted">No match for “${esc(v)}”. Try a postal code, MRT station or street.</p>`;
-        } catch { if (my === seq) res.innerHTML = `<p class="muted">Search is unavailable right now. Use your location instead.</p>`; }
-      }, 250);
+          const hits = await searchPlaces(q, mine.signal);
+          if (mine.signal.aborted) return;
+          searchCache.set(q.toLowerCase(), hits);
+          places = hits; placeQ = q; failed = false;
+        } catch (e) {
+          if (mine.signal.aborted) return;
+          places = []; placeQ = q; failed = true;
+        }
+        spin.hidden = true;
+        if (input.value.trim() === q) draw(q);
+      }, now || /^\d{6}$/.test(q) ? 0 : 150);
+    };
+    input.addEventListener("input", () => run(input.value));
+    clear.addEventListener("click", () => { input.value = ""; run(""); input.focus(); });
+    const choose = (i) => {
+      const it = rows[i];
+      if (!it) return;
+      if (it.here) return close(() => pick(null));
+      if (it.way) return close(() => go("/way"));
+      if (it.church && churchPage) return close(() => go(`/church/${it.church.id}`));
+      if (it.church) return close(() => pick({ lat: it.church.lat, lng: it.church.lng, label: it.church.name }));
+      close(() => pick(it.place));
+    };
+    list.addEventListener("click", (e) => { const b = e.target.closest(".sp-row"); if (b) choose(Number(b.dataset.i)); });
+    page.querySelector(".sp-back").addEventListener("click", () => close());
+    const mark = (i) => {
+      active = i;
+      list.querySelectorAll(".sp-row").forEach((b) => b.setAttribute("aria-selected", String(Number(b.dataset.i) === i)));
+      const el = list.querySelector(`#sp-${i}`);
+      if (el) { input.setAttribute("aria-activedescendant", el.id); el.scrollIntoView({ block: "nearest" }); }
+    };
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        if (rows.length) mark((active + (e.key === "ArrowDown" ? 1 : rows.length - 1)) % rows.length);
+      } else if (e.key === "Enter") {
+        e.preventDefault();
+        const q = input.value.trim();
+        if (active >= 0) choose(active);
+        else if (rows.length && (q.length < 2 || rows.some((r) => r.church || r.place))) choose(q.length < 2 ? 0 : rows.findIndex((r) => r.church || r.place));
+        else if (q.length >= 2) run(input.value, true);
+      } else if (e.key === "Escape") { e.preventDefault(); close(); }
     });
   }
 
   // Place search: our /api/search (OneMap from our servers, with our OneMap token: OneMap may refuse a search without
   // one), else OneMap straight from the browser. [{name, address, lat, lng}]; throws only when neither answers, so
-  // "no match" is never shown for "search is down".
-  async function searchPlaces(q) {
+  // "no match" is never shown for "search is down". signal: cancelled when you type on.
+  async function searchPlaces(q, signal) {
+    // older Safari has no AbortSignal.any: then typing on cancels, and the browser's own timeout applies
+    const sig = signal ? (AbortSignal.any ? AbortSignal.any([signal, AbortSignal.timeout(8000)]) : signal) : AbortSignal.timeout(8000);
     try {
-      const r = await fetch(`api/search?v=2&q=${encodeURIComponent(q)}`, { signal: AbortSignal.timeout(8000) });
+      const r = await fetch(`api/search?v=2&q=${encodeURIComponent(q)}`, { signal: sig });
       if (r.ok) return (await r.json()).results || [];
-    } catch { /* fall through to OneMap directly */ }
-    const r = await fetch(`https://www.onemap.gov.sg/api/common/elastic/search?searchVal=${encodeURIComponent(q)}&returnGeom=Y&getAddrDetails=Y&pageNum=1`);
+    } catch (e) { if (signal?.aborted) throw e; /* else fall through to OneMap directly */ }
+    const r = await fetch(`https://www.onemap.gov.sg/api/common/elastic/search?searchVal=${encodeURIComponent(q)}&returnGeom=Y&getAddrDetails=Y&pageNum=1`, { signal: sig });
     const j = await r.json();
     if (!r.ok || !Array.isArray(j.results)) throw new Error(`OneMap search ${r.status}`);
     return j.results.slice(0, 5).map((x) => ({ name: placeTitle(x), address: x.ADDRESS, lat: Number(x.LATITUDE), lng: Number(x.LONGITUDE) }));
@@ -1051,7 +1166,7 @@
       relabel();
     };
     view.querySelectorAll(".kind").forEach((b) => b.addEventListener("click", () => { plan.kind = b.dataset.k; syncControls(); }));
-    view.querySelector("#m-search").addEventListener("click", () => openPlaceSheet((p) => findNearest(findBtn, p, say), { title: "Search a place", way: true }));
+    view.querySelector("#m-search").addEventListener("click", () => openPlaceSheet((p) => findNearest(findBtn, p, say), { title: "Search", way: true, churchPage: true }));
     view.querySelector("#m-when").addEventListener("click", () => openTimeSheet(plan.at, (at, f) => {
       plan.at = at;
       if (f) { plan.sunday = f.sunday; plan.part = f.part; plan.lang = f.lang; store.set("mgw-lang", f.lang); }
