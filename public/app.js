@@ -1176,6 +1176,9 @@
     view.querySelector("#m-how").addEventListener("click", openHowSheet);
     findBtn.addEventListener("click", () => findNearest(findBtn, null, say));
 
+    // the church list and the map library download together (both also preloaded by index.html)
+    const mlP = maplibre();
+    mlP.catch(() => {});
     let d;
     try { d = await data(); } catch {
       if (!findBtn.isConnected) return;
@@ -1186,7 +1189,7 @@
     const mapEl = view.querySelector("#map");
     if (!mapEl || !mapEl.isConnected) return;
     let ml;
-    try { ml = await maplibre(); } catch { mapEl.innerHTML = `<p class="lede map-fail">The map could not load. <a href="#/churches?view=list">See every church in a list</a>.</p>`; return; }
+    try { ml = await mlP; } catch { mapEl.innerHTML = `<p class="lede map-fail">The map could not load. <a href="#/churches?view=list">See every church in a list</a>.</p>`; return; }
     if (!mapEl.isConnected) return;
     // where you were in the last three hours (older, and you have likely moved), else the whole island
     const origin = store.get("mgw-origin");
@@ -1323,6 +1326,7 @@
     const stale = () => location.hash !== myHash;
     store.set("mgw-origin", { ...origin, label: from, at: Date.now() });
     rememberPlace({ ...origin, label: from });
+    maplibre().catch(() => {}); // the map library downloads while the answer is worked out
     answerSelect = null;
     if (!softNext) altsOpen = false;
     const whenLine = [at ? whenText(at) : "Now", sunday ? "Sunday" : part ? PARTS[part].label : "", lang].filter(Boolean).join(" · ");
@@ -1700,6 +1704,7 @@
     const myHash = location.hash, stale = () => location.hash !== myHash;
     store.set("mgw-origin", { ...origin, label: from, at: Date.now() });
     rememberPlace({ ...origin, label: from });
+    maplibre().catch(() => {});
     const ctrl = `<div class="a-ctrl"><button class="when-pill${at ? " set" : ""}" type="button" id="when" aria-label="Leaving ${esc(whenText(at))}. Change the time">${svg(ICON.clock)}<span>${esc(at ? whenText(at) : "Now")}</span>${svg(ICON.chev)}</button>${modeSeg(mode.id)}</div>`;
     const bar = `<div class="amap"><div id="map" class="answer-map top-map"></div>${answerTop(from, K.title)}</div>`;
     view.innerHTML = `${bar}<section class="answer sheet-card${sheetCls()}">${GRAB()}${ctrl}<div class="loading" role="status"><div class="spinner" aria-hidden="true"></div><p>Looking at ${K.looking} at 32 parishes…</p></div></section>`;
