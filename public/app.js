@@ -57,7 +57,9 @@
   // every sheet over the map can be folded down to its handle and a one-line summary, and unfolded again; remembered
   // while you move between screens
   let sheetCollapsed = false;
-  const sheetCls = () => (sheetCollapsed ? " collapsed" : "");
+  // wide screens (desktop, landscape tablets): the sheet becomes a panel down the left, always open
+  const wide = () => matchMedia("(min-width: 900px)").matches;
+  const sheetCls = () => (sheetCollapsed && !wide() ? " collapsed" : "");
   const GRAB = () => `<button class="grab-btn" type="button" aria-expanded="${!sheetCollapsed}" aria-label="${sheetCollapsed ? "Show details" : "Hide details"}"><span></span></button>`;
 
   // ---------- liturgical season -> accent ----------
@@ -255,7 +257,12 @@
   // ---------- the sheet over the map: fold and unfold ----------
   // the height of the sheet as drawn, which the map keeps its pins and controls above
   const sheetEl = () => view.querySelector(".sheet-card, .peek");
-  const sheetH = () => { const el = sheetEl(); return el ? Math.min(el.getBoundingClientRect().height, innerHeight * 0.75) : 0; };
+  const sheetH = () => { const el = sheetEl(); return el && !wide() ? Math.min(el.getBoundingClientRect().height, innerHeight * 0.75) : 0; };
+  // on a wide screen, how far the panel on the left reaches into the map
+  const sideW = () => { const el = wide() && view.querySelector(".sheet-card, .ui"); return el ? el.getBoundingClientRect().right : 0; };
+  // the map's padding: clear of the controls on top and the sheet below on a phone, of the panel on the left on a wide screen
+  const mapPad = (top) => (wide() ? { top: 40, bottom: 40, left: sideW() + 40, right: 48 }
+    : { top, bottom: Math.max(24, Math.min(sheetH() + 24, innerHeight - top - 80)), left: 36, right: 36 });
   let sheetRO = null, sheetSeen = null, fitH = 0;
   // the map on screen frames its pins above the sheet; set by the map, cleared when it goes
   let mapFit = null, mapFitAt = 0;
@@ -268,7 +275,7 @@
     // after that, a change in the sheet leaves the map where you moved it
     if (mapFit && (animate || (Math.abs(h - fitH) > 40 && Date.now() - mapFitAt < 6000))) {
       fitH = h;
-      mapFit(h + 24, reduceMotion() ? 0 : 350);
+      mapFit(reduceMotion() ? 0 : 350);
     }
     if (el !== sheetSeen) {
       sheetSeen = el;
@@ -281,12 +288,12 @@
     const lngs = pts.map((x) => x.lng), lats = pts.map((x) => x.lat);
     mapFitAt = Date.now();
     fitH = sheetH();
-    mapFit = (bottom, duration) => map.fitBounds([[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]],
-      { padding: { top, bottom: Math.min(bottom, innerHeight - top - 80), left: 36, right: 36 }, maxZoom: 15, duration });
+    mapFit = (duration) => map.fitBounds([[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]],
+      { padding: mapPad(top), maxZoom: 15, duration });
   };
   function setSheet(collapsed) {
     const el = sheetEl();
-    if (!el || collapsed === sheetCollapsed) return;
+    if (!el || collapsed === sheetCollapsed || wide()) return;
     sheetCollapsed = collapsed;
     el.classList.toggle("collapsed", collapsed);
     el.scrollTop = 0;
@@ -296,6 +303,12 @@
     syncSheet(true);
   }
   new MutationObserver(() => requestAnimationFrame(() => syncSheet(false))).observe(view, { childList: true });
+  // crossing between phone and wide layouts: a folded sheet opens (wide has no fold), and the map reframes
+  matchMedia("(min-width: 900px)").addEventListener("change", () => {
+    const el = sheetEl();
+    if (el) el.classList.toggle("collapsed", sheetCollapsed && !wide());
+    requestAnimationFrame(() => syncSheet(true));
+  });
   let dragged = 0; // a drag ends in a click too: don't let that click undo it
   view.addEventListener("click", (e) => {
     if (Date.now() - dragged < 400) return;
@@ -1007,6 +1020,7 @@
     const whenWord = () => [plan.at == null ? "Now" : whenText(plan.at), ...(plan.kind === "mass" ? filtersOn() : [])].join(" · ");
     view.innerHTML = `<section class="mhome">
       <div id="map" class="full-map" role="region" aria-label="Map of Singapore’s Catholic churches"></div>
+      <div class="ui">
       <div class="map-top">
         <button class="map-search" type="button" id="m-search">${svg(ICON.search)}<span>Search a place</span></button>
         <div class="kinds" role="group" aria-label="Looking for">${KINDS.map(([k, l]) => `<button type="button" class="kind" data-k="${k}" aria-pressed="${plan.kind === k}">${l}</button>`).join("")}</div>
@@ -1023,6 +1037,7 @@
           <button class="btn btn-primary btn-find" type="button" id="find">${svg(ICON.locate)}<span>${FIND[plan.kind]}</span></button>
         </div>
         <p class="msg" id="msg" role="status" hidden></p>
+      </div>
       </div>
     </section>`;
     warmMap();
@@ -1062,7 +1077,7 @@
     const origin = store.get("mgw-origin");
     let here = origin && origin.at && Date.now() - origin.at < 3 * 3600e3 ? origin : null;
     const closest = (o) => [o, ...[...d.parishes].sort((a, b) => R.haversineKm(o, a) - R.haversineKm(o, b)).slice(0, 6)];
-    const pad = { top: 132, bottom: sheetH() + 24, left: 28, right: 28 };
+    const pad = mapPad(132);
     const map = currentMap = newMap(ml, mapEl, here ? closest(here) : d.parishes, 0, { fitBoundsOptions: { padding: pad, maxZoom: 14.5 } });
     fitter(map, here ? closest(here) : d.parishes, 132);
     const pins = d.parishes.map((p) => {
@@ -1095,7 +1110,7 @@
         if (dot) dot.remove();
         dot = addDot(ml, map, here, "me", "You");
         fitter(map, closest(here), 132);
-        mapFit(sheetH() + 24, reduceMotion() ? 0 : 700);
+        mapFit(reduceMotion() ? 0 : 700);
       }, () => { loc.classList.remove("busy"); say("We couldn’t get your location. Check that location is allowed for this site."); },
       { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
     });
@@ -1175,7 +1190,7 @@
     if (!el || stale() || el.querySelector("canvas") || !inSingapore(origin.lat, origin.lng)) return;
     if (currentMap) currentMap.remove();
     const pts = [origin, { lat: origin.lat + 0.012, lng: origin.lng + 0.012 }, { lat: origin.lat - 0.012, lng: origin.lng - 0.012 }];
-    const map = currentMap = newMap(ml, el, pts, 0, { fitBoundsOptions: { padding: { top: 124, bottom: sheetH() + 24, left: 36, right: 36 }, maxZoom: 15 } });
+    const map = currentMap = newMap(ml, el, pts, 0, { fitBoundsOptions: { padding: mapPad(124), maxZoom: 15 } });
     fitter(map, pts, 124);
     addDot(ml, map, origin, "me", youLabel);
   }
@@ -2145,7 +2160,7 @@
       style: MAP_STYLE,
       bounds: [[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]],
       fitBoundsOptions: { padding: { top: pad + 16, bottom: pad, left: pad, right: pad }, maxZoom: 15 },
-      maxBounds: [[103.45, 1.1], [104.2, 1.55]],
+      maxBounds: [[103.2, 1.1], [104.2, 1.55]], // room in the west to slide Jurong clear of a side panel
       attributionControl: { compact: true },
       dragRotate: false,
       pitchWithRotate: false,
@@ -2170,12 +2185,14 @@
     popup.on("open", () => el.setAttribute("aria-expanded", "true"));
     popup.on("close", () => el.setAttribute("aria-expanded", "false"));
     el.addEventListener("click", () => {
-      const box = map.getContainer(), h = box.clientHeight;
-      // on a full-screen map, the open band is between the controls on top and the sheet below
+      const box = map.getContainer(), h = box.clientHeight, w = box.clientWidth;
+      // on a full-screen map, the open band is between the controls on top and the sheet below (a phone), or right
+      // of the panel (a wide screen)
       const full = box.classList.contains("full-map") || box.classList.contains("top-map");
-      const top = full ? (box.classList.contains("full-map") ? 130 : 110) : 0, bottom = h - (full ? sheetH() : 0);
+      const top = !full ? 0 : wide() ? 24 : box.classList.contains("full-map") ? 130 : 110, bottom = h - (full ? sheetH() : 0);
+      const left = full ? sideW() : 0;
       const y = Math.min(bottom - 24, Math.max(top + 160, top + (bottom - top) * 0.62));
-      map.easeTo({ center: [p.lng, p.lat], offset: [0, Math.round(y - h / 2)], duration: reduceMotion() ? 0 : 300 });
+      map.easeTo({ center: [p.lng, p.lat], offset: [Math.round(left / 2), Math.round(y - h / 2)], duration: reduceMotion() ? 0 : 300 });
     });
     return new ml.Marker({ element: el, anchor: "bottom" }).setLngLat([p.lng, p.lat]).setPopup(popup).addTo(map);
   }
@@ -2233,7 +2250,7 @@
       const pts = [origin, ...ps.flatMap((p) => [p, { lat: 2 * origin.lat - p.lat, lng: 2 * origin.lng - p.lng }])];
       // room above the pins for their time labels, and below the controls over the top of the map
       const top = el.classList.contains("top-map");
-      map = currentMap = newMap(ml, el, pts, 40, { cooperativeGestures: !top, fitBoundsOptions: { padding: { top: top ? 124 : 56, bottom: top ? sheetH() + 24 : 30, left: 40, right: 40 }, maxZoom: 15 } });
+      map = currentMap = newMap(ml, el, pts, 40, { cooperativeGestures: !top, fitBoundsOptions: { padding: top ? mapPad(124) : { top: 56, bottom: 30, left: 40, right: 40 }, maxZoom: 15 } });
       if (top) fitter(map, pts, 124);
       addDot(ml, map, origin, "me", youLabel);
       draw();

@@ -4,6 +4,9 @@ Grouped by day of release (Singapore time). The site deploys on every merge to `
 
 ## 0.6: map first
 
+### Desktop
+- **A panel down the left instead of a sheet** on wide screens (900px and up: desktop, landscape tablets). Home: wordmark, search, Mass / Adoration / Confession, Now and Nearest Mass. Answer: the from bar and the whole answer, scrolling inside. The map frames its pins to the right of the panel; phones are unchanged.
+
 ### What's new
 - **A one-time sheet on the map**: three short steps (pins show the next Mass, one tap to the Mass you can make, plan ahead or pick another). Returning visitors see "MassGoWhere has a new look", first-timers a welcome. Skippable, shown once, never on a shared answer link.
 

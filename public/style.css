@@ -973,3 +973,30 @@ html.map-first, html.map-first body { overflow: hidden; overscroll-behavior: non
 #map .maplibregl-popup { z-index: 1000; }
 /* home: the map credit goes bottom-left, so it never hides behind the locate button */
 .full-map .maplibregl-ctrl-bottom-right { right: auto; left: 0; }
+
+/* ---------- wide screens: a panel down the left instead of a sheet ---------- */
+.ui { display: contents; }
+@media (min-width: 900px) {
+  .mhome .ui { position: absolute; z-index: 3; top: 16px; left: 16px; width: 380px; max-height: calc(100dvh - 32px); overflow-y: auto; display: flex; flex-direction: column; gap: 14px; padding: 20px; background: var(--raised); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 40px -14px rgb(0 0 0 / .4); }
+  .mhome .ui > .peek { display: contents; }
+  .mhome .ui > .map-top { position: static; order: 1; max-width: none; margin: 0; padding: 0; }
+  .mhome .peek .grab-btn { display: none; }
+  .mhome .peek-head { order: 0; padding: 0; }
+  .mhome .peek-row { order: 2; }
+  .mhome .peek .msg { order: 3; }
+  .mhome .map-search { background: var(--field); box-shadow: none; }
+  .mhome .kinds { align-self: stretch; }
+  .mhome .kind { flex: 1; box-shadow: none; }
+  .mhome .kind:not([aria-pressed="true"]) { background: var(--field); }
+  .mhome .map-search, .mhome .kind:not([aria-pressed="true"]), .mhome .peek .when-pill:not(.set) { border: 1px solid var(--line); }
+  .mhome .peek .when-pill { max-width: 45%; }
+  .full-map .maplibregl-ctrl-bottom-right { left: auto; right: 0; bottom: 0; }
+  .mhome .locate-fab { position: fixed; right: 16px; bottom: 40px; }
+
+  .a-top { position: fixed; top: 16px; left: 16px; right: auto; width: 400px; max-width: none; margin: 0; padding: 0; }
+  .from-pill { box-shadow: 0 12px 40px -14px rgb(0 0 0 / .4); border: 1px solid var(--line); }
+  .sheet-card { top: 80px; bottom: 16px; left: 16px; translate: none; width: 400px; max-width: none; max-height: none; padding: 18px 20px 16px; border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 12px 40px -14px rgb(0 0 0 / .4); }
+  .sheet-card .grab-btn, .sheet-card .collapse-sum { display: none !important; }
+  .sheet-card .alts { margin-inline: -20px; padding-inline: 20px; }
+  .top-map .maplibregl-ctrl-bottom-right { bottom: 0; }
+}
