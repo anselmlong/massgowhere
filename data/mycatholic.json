@@ -1,5 +1,5 @@
 {
-"asOf": "2026-11-27",
+"asOf": "2026-11-29",
 "rules": {
 "1": [
 {
@@ -7922,15 +7922,6 @@
 },
 {
 "k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "o",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "09:00",
@@ -7946,6 +7937,15 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
+},
+{
+"k": "o",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "23:55",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas · Midnight Mass"
 },
 {
 "k": "a",
@@ -8234,33 +8234,6 @@
 },
 {
 "k": "r",
-"date": "2026-11-28",
-"type": "Mass",
-"t": "17:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-11-28",
-"type": "Mass",
-"t": "18:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-11-28",
-"type": "Mass",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Confession",
 "t": "12:00",
@@ -8348,42 +8321,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Timing!"
-},
-{
-"k": "o",
-"date": "2026-11-28",
-"type": "Mass",
-"t": "16:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "New Timing!"
-},
-{
-"k": "o",
-"date": "2026-11-28",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "New Timing!"
-},
-{
-"k": "o",
-"date": "2026-11-28",
-"type": "Confession",
-"t": "15:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-11-28",
-"type": "Confession",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "o",
@@ -10225,15 +10162,6 @@
 },
 {
 "k": "r",
-"date": "2026-11-28",
-"type": "Mass",
-"t": "17:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "18:30",
@@ -10276,15 +10204,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-11-28",
-"type": "Mass",
-"t": "17:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Feast Day Mass celebrated by His Eminence Cardinal William Goh"
 },
 {
 "k": "a",
