@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-11-30T12:31+08:00",
+ "fetchedAt": "2026-12-01T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -54,8 +54,8 @@
   "8": {
    "from": "myCatholicSG",
    "title": "1st Sunday of Advent",
-   "date": "2026-11-27",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2611271305_29.11.26_1st%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=6e056d1e-dc7d-4481-a273-b7ba6885153d",
+   "date": "2026-11-30",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2611301343_29.11.26_1st%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=55fe2388-7f65-4318-bdd5-f192152432ec",
    "page": "https://mycatholic.sg/bulletin/holytrinity"
   },
   "9": {
@@ -75,8 +75,8 @@
   "11": {
    "from": "myCatholicSG",
    "title": "29 Nov & 6 Dec 2026",
-   "date": "2026-11-27",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F11%2Fpublic%2Fpdf%2F2611271716_Bulletin_29%20Nov%20%26%206%20Dec%202026.pdf?alt=media&token=434b14bf-e864-42d9-bcf5-3365d05fedf1",
+   "date": "2026-12-01",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F11%2Fpublic%2Fpdf%2F2612010916_Bulletin_29%20Nov%20%26%206%20Dec%202026.pdf?alt=media&token=ec9e5ae9-061e-4e05-8fe5-40c22dcb0204",
    "page": "https://mycatholic.sg/bulletin/nativityofblessedvirgin"
   },
   "12": {

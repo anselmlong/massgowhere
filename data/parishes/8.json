@@ -2,9 +2,9 @@
  "id": 8,
  "name": "Church of the Holy Trinity",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2611271305_29.11.26_1st%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=6e056d1e-dc7d-4481-a273-b7ba6885153d"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2611301343_29.11.26_1st%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=55fe2388-7f65-4318-bdd5-f192152432ec"
  ],
- "fetched_at": "2026-11-27T21:04+08:00",
+ "fetched_at": "2026-12-01T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -58,7 +58,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": "Rosary Prayer before Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -88,7 +88,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": ""
   },
   {
    "d": 1,
@@ -118,7 +118,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Prayer for Priests"
+   "note": ""
   },
   {
    "d": 2,
@@ -128,7 +128,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": ""
   },
   {
    "d": 2,
@@ -158,7 +158,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": ""
   },
   {
    "d": 3,
@@ -188,7 +188,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": ""
   },
   {
    "d": 4,
@@ -218,7 +218,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": ""
   },
   {
    "d": 5,
@@ -248,7 +248,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": "Rosary Prayer before Mass"
+   "note": ""
   },
   {
    "d": 6,
@@ -262,70 +262,91 @@
   }
  ],
  "dated": [],
- "no_weekday_mass_on_public_holidays": true,
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "09:00"
  ],
  "notes": [],
  "info": {
-  "office_hours": "Monday - Friday 9am - 6pm; Saturday/Sunday 9am - 1pm; Public Holidays Closed",
-  "good_to_know": [
-   "Wedding bookings to be made 1 year in advance. Please enquire at the Parish Office."
-  ]
+  "office_hours": "Monday - Friday 9am - 6pm; Saturday/Sunday 9am - 1pm; Public Holidays Closed"
  },
  "events": [
   {
-   "date": "2026-11-30",
-   "time": "19:45",
-   "title": "RCIA Mandarin",
-   "text": "19:45"
+   "date": "2026-12-01",
+   "time": "",
+   "title": "Legion of Mary (Mandarin)",
+   "text": "19:30-21:30"
   },
   {
    "date": "2026-12-02",
-   "time": "10:00",
+   "time": "",
    "title": "JOY Ministry, for the Elderly",
-   "text": "10:00"
+   "text": "10:00-12:00"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "",
+   "title": "Neocatechumenal Way Word Celebration",
+   "text": "20:00-21:30"
   },
   {
    "date": "2026-12-03",
-   "time": "19:45",
+   "time": "",
+   "title": "Legion of Mary",
+   "text": "10:00-12:00"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "",
+   "title": "Legion of Mary",
+   "text": "19:30-21:30"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "",
    "title": "RCIA",
-   "text": "19:45"
+   "text": "19:45-21:30"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "",
+   "title": "Legion of Mary",
+   "text": "20:00-21:30"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "",
+   "title": "Lector Breaking of the Word",
+   "text": "20:00-21:30"
   },
   {
    "date": "2026-12-04",
-   "time": "09:30",
+   "time": "",
    "title": "Catholic Praying Mothers",
-   "text": "09:30"
+   "text": "09:30-11:30"
   },
   {
    "date": "2026-12-05",
-   "time": "09:00",
+   "time": "",
    "title": "Society of St Vincent de Paul – Rations Day",
-   "text": "09:00"
+   "text": "09:00-13:00"
   },
   {
-   "date": "2027-01-13",
-   "time": "20:00",
-   "title": "Faith Formation Session on the Liturgy",
-   "text": "20:00"
+   "date": "2026-12-05",
+   "time": "",
+   "title": "Legion of Mary",
+   "text": "11:00-12:30"
   },
   {
-   "date": "2027-01-27",
-   "time": "20:00",
-   "title": "Faith Formation Session on the Liturgy",
-   "text": "20:00"
-  },
-  {
-   "date": "2027-02-24",
-   "time": "20:00",
-   "title": "Faith Formation Session on the Liturgy",
-   "text": "20:00"
+   "date": "2026-12-05",
+   "time": "",
+   "title": "Legion of Mary",
+   "text": "15:00-17:00"
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2611271305_29.11.26_1st%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=6e056d1e-dc7d-4481-a273-b7ba6885153d",
-  "date": "2026-11-27"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2611301343_29.11.26_1st%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=55fe2388-7f65-4318-bdd5-f192152432ec",
+  "date": "2026-11-30"
  },
  "disputes": [],
  "vs_mycatholic": {
