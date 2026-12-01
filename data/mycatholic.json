@@ -1,5 +1,5 @@
 {
-"asOf": "2026-11-29",
+"asOf": "2026-12-01",
 "rules": {
 "1": [
 {
@@ -7060,6 +7060,15 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
+},
+{
+"k": "r",
+"date": "2026-12-22",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "6": [
@@ -8207,33 +8216,6 @@
 "10": [
 {
 "k": "r",
-"date": "2026-11-29",
-"type": "Mass",
-"t": "08:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-11-29",
-"type": "Mass",
-"t": "11:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-11-29",
-"type": "Mass",
-"t": "12:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Confession",
 "t": "12:00",
@@ -8301,60 +8283,6 @@
 "type": "Mass",
 "t": "19:00",
 "lang": "Tamil",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-11-29",
-"type": "Mass",
-"t": "07:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "New Timing!"
-},
-{
-"k": "o",
-"date": "2026-11-29",
-"type": "Mass",
-"t": "11:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "New Timing!"
-},
-{
-"k": "o",
-"date": "2026-11-29",
-"type": "Confession",
-"t": "07:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-11-29",
-"type": "Confession",
-"t": "11:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-11-29",
-"type": "Confession",
-"t": "09:00",
-"lang": "Tamil/English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-11-29",
-"type": "Confession",
-"t": "18:00",
-"lang": "Tamil/English",
 "loc": "Main Church",
 "note": ""
 },
@@ -8613,6 +8541,24 @@
 "note": "Every Friday except 1st Fri of the month, after 6pm Mass"
 },
 {
+"k": "r",
+"date": "2027-02-05",
+"type": "Adoration",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Every Friday (except 1st Fri of the month) after 6pm Mass"
+},
+{
+"k": "r",
+"date": "2027-02-05",
+"type": "Confession",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Every Friday except 1st Fri of the month, after 6pm Mass"
+},
+{
 "k": "a",
 "date": "2026-12-18",
 "type": "Confession",
@@ -8731,16 +8677,7 @@
 },
 {
 "k": "r",
-"date": "2027-02-05",
-"type": "Adoration",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Every Friday (except 1st Fri of the month) after 6pm Mass"
-},
-{
-"k": "r",
-"date": "2027-02-05",
+"date": "2026-12-18",
 "type": "Confession",
 "t": "18:30",
 "lang": "English",
@@ -8977,13 +8914,67 @@
 "note": "Holy Hour with Devotion to the Sacred Heart of Jesus"
 },
 {
-"k": "a",
-"date": "2026-11-29",
-"type": "Mass",
-"t": "14:30",
+"k": "r",
+"date": "2027-02-05",
+"type": "Devotion",
+"t": "17:15",
 "lang": "English",
 "loc": "Main Church",
-"note": "Tagalog Mass"
+"note": "Rosary"
+},
+{
+"k": "r",
+"date": "2027-02-05",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-05",
+"type": "Adoration",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Holy Hour with Devotion to the Sacred Heart of Jesus"
+},
+{
+"k": "r",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-08",
+"type": "Devotion",
+"t": "17:15",
+"lang": "English",
+"loc": "Main Church",
+"note": "Rosary"
+},
+{
+"k": "r",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 },
 {
 "k": "a",
@@ -9101,6 +9092,60 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Service · Prayer Service for Week of Christian Unity"
+},
+{
+"k": "a",
+"date": "2027-02-05",
+"type": "Mass",
+"t": "16:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "07:30",
+"lang": "Mandarin",
+"loc": "Main Church",
+"note": "Chinese New Year Mass"
+},
+{
+"k": "a",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "09:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Chinese New Year Mass"
+},
+{
+"k": "a",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "08:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-10",
+"type": "Mass",
+"t": "12:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-10",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "13": [
@@ -9730,6 +9775,17 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year · No 6:30pm Mass"
+}
+],
+"14": [
+{
+"k": "a",
+"date": "2026-12-10",
+"type": "Confession",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Penitential Service"
 }
 ],
 "20": [
@@ -11174,17 +11230,6 @@
 "note": "New Year"
 }
 ],
-"30": [
-{
-"k": "a",
-"date": "2026-11-29",
-"type": "Mass",
-"t": "15:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Indonesian Mass"
-}
-],
 "32": [
 {
 "k": "r",
@@ -11261,6 +11306,15 @@
 {
 "k": "r",
 "date": "2026-12-25",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-24",
 "type": "Mass",
 "t": "18:30",
 "lang": "English",
@@ -11493,10 +11547,28 @@
 "note": ""
 },
 {
-"k": "r",
+"k": "a",
 "date": "2026-12-24",
 "type": "Mass",
-"t": "18:30",
+"t": "23:55",
+"lang": "English",
+"loc": "Main Church",
+"note": "Midnight Mass"
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "08:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "11:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
