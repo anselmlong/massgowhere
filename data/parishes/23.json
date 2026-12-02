@@ -2,14 +2,24 @@
  "id": 23,
  "name": "Church of St Ignatius",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F23%2Fpublic%2Fpdf%2F2611221223_Stigs_Bulletin_20261108.pdf?alt=media&token=ea34fe6a-5fad-482e-8e51-62a8901d0d27"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F23%2Fpublic%2Fpdf%2F2612021208_Stigs_Bulletin_20261129.pdf?alt=media&token=9b939886-cab0-4bed-a8aa-7fbfb5fb259a"
  ],
- "fetched_at": "2026-11-22T12:32+08:00",
+ "fetched_at": "2026-12-02T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
  ],
  "rules": [
+  {
+   "d": 0,
+   "t": "07:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before weekend Mass"
+  },
   {
    "d": 0,
    "t": "08:00",
@@ -19,6 +29,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 0,
+   "t": "09:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before weekend Mass"
   },
   {
    "d": 0,
@@ -32,6 +52,16 @@
   },
   {
    "d": 0,
+   "t": "11:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before weekend Mass"
+  },
+  {
+   "d": 0,
    "t": "12:00",
    "weeks": [],
    "except": [],
@@ -39,6 +69,28 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 0,
+   "t": "14:15",
+   "weeks": [
+    2
+   ],
+   "except": [],
+   "type": "Mass",
+   "lang": "English",
+   "loc": "Main Church",
+   "note": "Infant Baptism"
+  },
+  {
+   "d": 0,
+   "t": "15:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before weekend Mass"
   },
   {
    "d": 0,
@@ -52,6 +104,16 @@
   },
   {
    "d": 0,
+   "t": "17:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before weekend Mass"
+  },
+  {
+   "d": 0,
    "t": "18:00",
    "weeks": [],
    "except": [],
@@ -77,8 +139,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary, before the 6pm Mass"
+   "loc": "",
+   "note": "Rosary before the 6pm Mass"
   },
   {
    "d": 1,
@@ -107,8 +169,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary, before the 6pm Mass"
+   "loc": "",
+   "note": "Rosary before the 6pm Mass"
   },
   {
    "d": 2,
@@ -137,8 +199,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary, before the 6pm Mass"
+   "loc": "",
+   "note": "Rosary before the 6pm Mass"
   },
   {
    "d": 3,
@@ -167,8 +229,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary, before the 6pm Mass"
+   "loc": "",
+   "note": "Rosary before the 6pm Mass"
   },
   {
    "d": 4,
@@ -197,8 +259,20 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary, before the 6pm Mass"
+   "loc": "",
+   "note": "Rosary before the 6pm Mass"
+  },
+  {
+   "d": 5,
+   "t": "17:30",
+   "weeks": [],
+   "except": [
+    1
+   ],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before Friday evening Mass"
   },
   {
    "d": 5,
@@ -214,18 +288,6 @@
   },
   {
    "d": 5,
-   "t": "18:00",
-   "weeks": [
-    4
-   ],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": "Memorial Mass, followed by prayers at the Columbarium"
-  },
-  {
-   "d": 5,
    "t": "19:00",
    "weeks": [
     3
@@ -233,8 +295,20 @@
    "except": [],
    "type": "Adoration",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": "Eucharistic Adoration for Children"
+  },
+  {
+   "d": 5,
+   "t": "19:30",
+   "weeks": [
+    1
+   ],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before Friday evening Mass"
   },
   {
    "d": 5,
@@ -260,6 +334,16 @@
   },
   {
    "d": 6,
+   "t": "17:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before weekend Mass"
+  },
+  {
+   "d": 6,
    "t": "18:00",
    "weeks": [],
    "except": [],
@@ -269,37 +353,88 @@
    "note": ""
   }
  ],
- "dated": [],
+ "dated": [
+  {
+   "type": "Mass",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "language": "English",
+   "location": "",
+   "title": "",
+   "action": "cancel"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-04",
+   "time": "20:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "First Friday Devotion to the Sacred Heart of Jesus",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Thanksgiving Mass & Dinner",
+   "action": "add"
+  }
+ ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
- "notes": [
-  "The Sacred Heart & Adoration Room and the parish office are closed on public holidays."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Sacred Heart & Adoration Room open daily 7am-11pm; closed on public holidays. Eucharistic Adoration follows the 8pm Mass on the 1st Friday.",
-  "confession": "30 minutes before the Friday evening Mass and before all weekend Masses.",
+  "adoration": "Sacred Heart & Adoration Room: Daily 07:00-23:00; closed on public holidays.",
+  "confession": "Confessions are heard 30 minutes before Friday evening Mass and before all weekend Masses.",
   "devotions": [
-   "Rosary: Mondays-Saturdays after the 7:30am Mass; Mondays-Fridays 5:15pm before the 6pm Mass",
-   "Divine Mercy Devotion: Wednesdays after the 6pm Mass"
+   "Rosary after the 7:30am Mass Mon-Sat.",
+   "Divine Mercy Devotion every Wednesday after the 6pm Mass.",
+   "Memorial Mass every 4th Friday at 6pm followed by prayers at the Columbarium."
   ],
-  "office_hours": "Mon-Fri 9am-6pm; Sun 9am-1pm; closed Saturdays and public holidays.",
+  "office_hours": "Parish Office: Mon-Fri 09:00-18:00, Sun 09:00-13:00; closed Sat & public holidays.",
   "good_to_know": [
-   "Infant Baptisms: every 2nd Sunday, 2:15pm, Main Church.",
-   "Inigo Gifts: open Saturdays 5pm-7pm; Sundays 9am-1pm and 4pm-7pm.",
-   "For weddings, wakes and funerals, contact the sacristan, Therese, at 8511 4614."
+   "Infant Baptism every 2nd Sunday at 14:15 in the Main Church.",
+   "Weddings, wakes, funerals and interment: contact sacristan Therese at 8511 4614 or sacristan.stig@gmail.com.",
+   "Inigo Gifts: Saturdays 17:00-19:00; Sundays 09:00-13:00 and 16:00-19:00."
   ]
  },
  "events": [
   {
-   "date": "2027-01-16",
+   "date": "2026-12-04",
+   "time": "09:30",
+   "title": "BE LOVED",
+   "text": "At La Storta."
+  },
+  {
+   "date": "2026-12-04",
+   "time": "14:00",
+   "title": "Seeds of Growth",
+   "text": "2-session series for A-Level and IB students. 28 Nov & 4 Dec, 2-4pm. tinyurl.com/OYPSOGNOV26"
+  },
+  {
+   "date": "2026-12-05",
+   "time": "10:30",
+   "title": "Come as You Are",
+   "text": "NSF & Pre-enlistees Outreach. tinyurl.com/CAYADECOUT"
+  },
+  {
+   "date": "2026-12-12",
+   "time": "09:00",
+   "title": "A Quiet Weekend to Prepare for Christmas",
+   "text": "Facilitated by Fr Francis Lim, SJ. Kingsmead Centre. Cost: $150. Register at https://bit.ly/adventclean2026. There will also be Mass and opportunities for confession. Ends 13 Dec 18:00."
+  },
+  {
+   "date": "2026-12-19",
    "time": "",
-   "title": "Introduction to the Bible (Saturday Rockers)",
-   "text": "A six-session Bible study beginning 16 January 2027, looking at how the Bible came to be, which translation to choose and how to understand God's Word. Register at https://bit.ly/IntrotoBible."
+   "title": "Thanksgiving Dinner",
+   "text": "Followed by dinner at St Ignatius Hall. Register by 30 Nov."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F23%2Fpublic%2Fpdf%2F2611221223_Stigs_Bulletin_20261108.pdf?alt=media&token=ea34fe6a-5fad-482e-8e51-62a8901d0d27",
-  "date": "2026-11-22"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F23%2Fpublic%2Fpdf%2F2612021208_Stigs_Bulletin_20261129.pdf?alt=media&token=9b939886-cab0-4bed-a8aa-7fbfb5fb259a",
+  "date": "2026-12-02"
  },
  "disputes": [],
  "vs_mycatholic": {
@@ -312,6 +447,15 @@
     [
      1
     ]
+   ],
+   [
+    "Mass",
+    "Sunday",
+    "14:15",
+    [
+     2
+    ],
+    []
    ]
   ],
   "only_on_mycatholic": [
@@ -330,6 +474,15 @@
     "18:00",
     [
      3
+    ],
+    []
+   ],
+   [
+    "Mass",
+    "Friday",
+    "18:00",
+    [
+     4
     ],
     []
    ],

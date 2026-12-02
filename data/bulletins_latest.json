@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-01T12:31+08:00",
+ "fetchedAt": "2026-12-02T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -158,10 +158,9 @@
   },
   "23": {
    "from": "myCatholicSG",
-   "title": "November 8, 2026",
-   "date": "2026-11-22",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F23%2Fpublic%2Fpdf%2F2611221223_Stigs_Bulletin_20261108.pdf?alt=media&token=ea34fe6a-5fad-482e-8e51-62a8901d0d27",
-   "for": "2026-11-08",
+   "title": "November 29, 2026",
+   "date": "2026-12-02",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F23%2Fpublic%2Fpdf%2F2612021208_Stigs_Bulletin_20261129.pdf?alt=media&token=9b939886-cab0-4bed-a8aa-7fbfb5fb259a",
    "page": "https://mycatholic.sg/bulletin/stignatius"
   },
   "24": {
@@ -181,7 +180,7 @@
   "26": {
    "from": "website",
    "title": "",
-   "date": "2026-11-26",
+   "date": "2026-11-30",
    "url": "https://www.stmary.sg/announcements",
    "page": "https://www.stmary.sg/announcements",
    "kind": "announcements"
