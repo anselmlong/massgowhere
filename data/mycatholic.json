@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-01",
+"asOf": "2026-12-02",
 "rules": {
 "1": [
 {
@@ -667,16 +667,6 @@
 "note": ""
 },
 {
-"d": 5,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "18:15",
-"lang": "English",
-"loc": "Church",
-"note": ""
-},
-{
 "d": 1,
 "weeks": [],
 "except": [],
@@ -737,26 +727,6 @@
 "note": ""
 },
 {
-"d": 4,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "18:15",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"d": 5,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
 "d": 1,
 "weeks": [],
 "except": [],
@@ -767,16 +737,14 @@
 "note": ""
 },
 {
-"d": 6,
-"weeks": [
-3
-],
+"d": 4,
+"weeks": [],
 "except": [],
 "type": "Mass",
-"t": "19:30",
-"lang": "Tagalog",
+"t": "18:15",
+"lang": "English",
 "loc": "Main Church",
-"note": "Every 3rd Saturday"
+"note": ""
 },
 {
 "d": 0,
@@ -6462,6 +6430,15 @@
 "note": "Intercessory prayers"
 },
 {
+"k": "r",
+"date": "2026-12-13",
+"type": "Mass",
+"t": "15:15",
+"lang": "Tagalog",
+"loc": "Main Church",
+"note": ""
+},
+{
 "k": "o",
 "date": "2026-12-24",
 "type": "Mass",
@@ -6631,6 +6608,15 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas · Christmas Midnight Mass"
+},
+{
+"k": "a",
+"date": "2026-12-13",
+"type": "Mass",
+"t": "13:30",
+"lang": "Tagalog",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "2": [
@@ -6878,6 +6864,539 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Solemnity of Mary, Mother of God"
+}
+],
+"4": [
+{
+"k": "r",
+"date": "2026-12-21",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-26",
+"type": "Mass",
+"t": "20:00",
+"lang": "Tagalog",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "r",
+"date": "2027-01-02",
+"type": "Mass",
+"t": "20:00",
+"lang": "Tagalog",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "r",
+"date": "2026-12-05",
+"type": "Mass",
+"t": "20:00",
+"lang": "Tagalog",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "r",
+"date": "2026-12-12",
+"type": "Mass",
+"t": "20:00",
+"lang": "Tagalog",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "r",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "09:00",
+"lang": "English",
+"loc": "Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-10",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-01",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-01",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-14",
+"type": "Confession",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-15",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2026-12-16",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2026-12-17",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2026-12-18",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2026-12-20",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2026-12-21",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-21",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2026-12-22",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2026-12-23",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "21:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "23:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "11:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "08:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-01",
+"type": "Adoration",
+"t": "11:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-05",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-12",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-19",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-26",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-05",
+"type": "Mass",
+"t": "16:00",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "08:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "10:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-10",
+"type": "Mass",
+"t": "12:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-10",
+"type": "Mass",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-12",
+"type": "Devotion",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-19",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-26",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-12",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-19",
+"type": "Devotion",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-26",
+"type": "Devotion",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-18",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-18",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-04",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-11",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-04",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-11",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "09:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-02",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-02",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-19",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2027-01-08",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-15",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-22",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-29",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-08",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
 }
 ],
 "5": [
@@ -9333,15 +9852,6 @@
 "15": [
 {
 "k": "r",
-"date": "2026-11-30",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-27",
 "type": "Mass",
 "t": "15:00",
@@ -9409,15 +9919,6 @@
 "type": "Mass",
 "t": "20:00",
 "lang": "Bahasa Indonesia",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-11-30",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
 "loc": "Main Church",
 "note": ""
 },
@@ -10149,7 +10650,7 @@
 "t": "23:59",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas · Christmas Gala starts at 11pm"
+"note": "Christmas · Christmas Pageant starts at 11pm"
 },
 {
 "k": "a",
