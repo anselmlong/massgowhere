@@ -2,9 +2,9 @@
  "id": 31,
  "name": "Church of Sts Peter and Paul",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2611281111_1128_2026.pdf?alt=media&token=80526714-e991-4e66-853a-872cd63cb9cd"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2612021800_1206_2026.pdf?alt=media&token=7a8d9a51-2de0-4a3d-984f-3e051289cb23"
  ],
- "fetched_at": "2026-11-28T12:32+08:00",
+ "fetched_at": "2026-12-03T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -38,7 +38,7 @@
    "type": "Devotion",
    "lang": "Mandarin",
    "loc": "",
-   "note": "Divine Mercy Devotion"
+   "note": "Divine Mercy Devotion, 11.00am-12.30pm"
   },
   {
    "d": 0,
@@ -62,23 +62,13 @@
   },
   {
    "d": 1,
-   "t": "07:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Morning Prayer"
-  },
-  {
-   "d": 1,
    "t": "07:20",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "preceded by morning prayer at 7.00am"
   },
   {
    "d": 1,
@@ -88,7 +78,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Divine Mercy Devotion"
+   "note": "Divine Mercy Devotion, 3.00pm-4.00pm"
   },
   {
    "d": 1,
@@ -102,23 +92,13 @@
   },
   {
    "d": 2,
-   "t": "07:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Morning Prayer"
-  },
-  {
-   "d": 2,
    "t": "07:20",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "preceded by morning prayer at 7.00am"
   },
   {
    "d": 2,
@@ -128,7 +108,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Divine Mercy Devotion"
+   "note": "Divine Mercy Devotion, 3.00pm-4.00pm"
   },
   {
    "d": 2,
@@ -142,23 +122,13 @@
   },
   {
    "d": 3,
-   "t": "07:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Morning Prayer"
-  },
-  {
-   "d": 3,
    "t": "07:20",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "preceded by morning prayer at 7.00am"
   },
   {
    "d": 3,
@@ -168,7 +138,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Divine Mercy Devotion"
+   "note": "Divine Mercy Devotion, 3.00pm-4.00pm"
   },
   {
    "d": 3,
@@ -184,23 +154,13 @@
   },
   {
    "d": 4,
-   "t": "07:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Morning Prayer"
-  },
-  {
-   "d": 4,
    "t": "07:20",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "preceded by morning prayer at 7.00am"
   },
   {
    "d": 4,
@@ -210,7 +170,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Divine Mercy Devotion"
+   "note": "Divine Mercy Devotion, 3.00pm-4.00pm"
   },
   {
    "d": 4,
@@ -220,7 +180,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Infant Jesus Devotion"
+   "note": "Infant Jesus of Prague Novena, followed by Mass"
   },
   {
    "d": 4,
@@ -234,23 +194,13 @@
   },
   {
    "d": 5,
-   "t": "07:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Morning Prayer"
-  },
-  {
-   "d": 5,
    "t": "07:20",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "preceded by morning prayer at 7.00am"
   },
   {
    "d": 5,
@@ -260,7 +210,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Divine Mercy Devotion"
+   "note": "Divine Mercy Devotion, 3.00pm-4.00pm"
   },
   {
    "d": 5,
@@ -274,23 +224,13 @@
   },
   {
    "d": 6,
-   "t": "07:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Morning Prayer"
-  },
-  {
-   "d": 6,
    "t": "07:20",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "preceded by morning prayer at 7.00am"
   },
   {
    "d": 6,
@@ -300,7 +240,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "",
-   "note": "Sion Adorers Holy Hour"
+   "note": "Sion Adorers Holy Hour, 4.00pm-5.00pm"
   },
   {
    "d": 6,
@@ -326,38 +266,143 @@
  "dated": [
   {
    "type": "Confession",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "language": "English",
+   "location": "Church of St Alphonsus Ligouri (Novena)",
+   "title": "Advent Penitential Service (City District)",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "language": "English",
+   "location": "Church of the Sacred Heart",
+   "title": "Advent Penitential Service (City District)",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
    "date": "2026-12-10",
    "time": "20:00",
-   "language": "",
+   "language": "English",
    "location": "Church of St Joseph, Victoria Street (combined with SPP and OLOL)",
-   "title": "Advent Penitential Service",
+   "title": "Advent Penitential Service (City District)",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "language": "English",
+   "location": "Church of St Michael",
+   "title": "Advent Penitential Service (City District)",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "language": "English",
+   "location": "Church of St Teresa",
+   "title": "Advent Penitential Service (City District)",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "language": "English",
+   "location": "Church of St Bernadette",
+   "title": "Advent Penitential Service (City District)",
+   "action": "add"
+  },
+  {
+   "type": "Other",
+   "date": "2026-12-24",
+   "time": "21:20",
+   "language": "English",
+   "location": "",
+   "title": "Office of Readings with Carols",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "22:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "08:30",
+   "language": "Mandarin",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "language": "Cantonese",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "10:00",
+   "language": "English",
+   "location": "",
+   "title": "Mary, the Holy Mother of God",
    "action": "add"
   }
  ],
- "no_weekday_mass_on_public_holidays": true,
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "08:00"
  ],
  "notes": [
-  "No evening Mass on public holidays that fall on a weekday.",
-  "No evening Mass every 3rd Wednesday of the month.",
-  "No Devotions/Prayers on public holidays."
+  "No evening Mass every 3rd Wednesday of the month (Carmelite Friars' Community Day of Recollection).",
+  "No evening Mass on a public holiday that falls on a weekday.",
+  "No devotions or prayers on public holidays."
  ],
  "info": {
-  "adoration": "Chapel of the Incarnation: Mon-Fri 08:00-21:00, Sat-Sun 08:00-18:00; closed on public holidays.",
-  "confession": "Confessions are heard half an hour before weekday evening and weekend Masses, except Thursday evenings and before the Sunday 08:30 Mandarin Mass.",
+  "adoration": "Sion Adorers Holy Hour: Saturdays 4.00pm-5.00pm.",
+  "confession": "Confessions are heard half an hour before weekday evening and weekend Masses. Not available on Thursday evenings (Infant Jesus devotion) or before the Sunday 8.30am Mandarin Mass.",
   "devotions": [
-   "No Devotions/Prayers on public holidays."
+   "Infant Jesus of Prague Novena: Thursdays 5.30pm, followed by Mass",
+   "Rosary: Saturdays 4.30pm",
+   "Divine Mercy Devotion: Mondays-Fridays 3.00pm-4.00pm, English",
+   "Divine Mercy Devotion: Sundays 11.00am-12.30pm, Mandarin"
   ],
+  "office_hours": "Mon-Fri 9.30am-7.30pm; Sat 9.00am-5.00pm; Sun 9.00am-12.00pm; closed on public holidays.",
   "good_to_know": [
-   "No evening Mass on public holidays that fall on a weekday.",
-   "No evening Mass every 3rd Wednesday of the month."
+   "Chapel of the Incarnation open Mon-Fri 8.00am-9.00pm, Sat-Sun 8.00am-6.00pm; closed on public holidays.",
+   "Car park open Mon-Fri 7.00am-7.00pm, Sat-Sun 7.00am-5.00pm; closed on public holidays.",
+   "Please do not give money to people begging in or around the church; refer them to Catholic Welfare Services or leave their details at the parish office.",
+   "Infant Jesus booklets are on sale at the church office for $5."
   ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2611281111_1128_2026.pdf?alt=media&token=80526714-e991-4e66-853a-872cd63cb9cd",
-  "date": "2026-11-28"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2612021800_1206_2026.pdf?alt=media&token=7a8d9a51-2de0-4a3d-984f-3e051289cb23",
+  "date": "2026-12-02"
  },
  "disputes": [],
  "vs_mycatholic": {
