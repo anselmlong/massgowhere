@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-02",
+"asOf": "2026-12-03",
 "rules": {
 "1": [
 {
@@ -3810,15 +3810,13 @@
 },
 {
 "d": 5,
-"weeks": [
-1
-],
+"weeks": [],
 "except": [],
-"type": "Adoration",
+"type": "Devotion",
 "t": "19:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Begins immediately after 6.30pm Mass"
+"note": "Begins immediately after the 6.30pm Mass"
 }
 ],
 "20": [
@@ -7397,6 +7395,33 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
+},
+{
+"k": "a",
+"date": "2027-01-15",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-22",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-29",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
 }
 ],
 "5": [
@@ -8467,15 +8492,6 @@
 "note": "Christmas"
 },
 {
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:55",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Midnight Mass"
-},
-{
 "k": "a",
 "date": "2026-12-03",
 "type": "Mass",
@@ -8489,6 +8505,15 @@
 "date": "2026-12-25",
 "type": "Mass",
 "t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "23:59",
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
@@ -9665,6 +9690,33 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
+},
+{
+"k": "a",
+"date": "2026-12-10",
+"type": "Confession",
+"t": "10:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-10",
+"type": "Confession",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-15",
+"type": "Mass",
+"t": "20:00",
+"lang": "English / Tagalog",
+"loc": "Main Church",
+"note": "Simbang Gabi"
 }
 ],
 "13": [
@@ -10280,6 +10332,87 @@
 ],
 "14": [
 {
+"k": "r",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "06:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-25",
+"type": "Adoration",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Begins immediately after 6.30pm Mass"
+},
+{
+"k": "r",
+"date": "2026-12-11",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Begins immediately after 6.30pm Mass"
+},
+{
+"k": "r",
+"date": "2026-12-25",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Begins immediately after the 6.30pm Mass"
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "06:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Begins immediately after the 6.30pm Mass"
+},
+{
+"k": "a",
+"date": "2027-03-03",
+"type": "Other",
+"t": "06:45",
+"lang": "English",
+"loc": "Main Church",
+"note": "Service · Communion Service (Priest on Annual Retreat)"
+},
+{
 "k": "a",
 "date": "2026-12-10",
 "type": "Confession",
@@ -10287,6 +10420,78 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Penitential Service"
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas · Christmas Eve Mass - Pageant starts at 7.15pm"
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "22:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas · Christmas Eve Mass - Carolling starts at 10pm"
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "07:30",
+"lang": "Mandarin",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "09:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "11:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-11",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Begins immediately after the 6.30pm Mass"
+},
+{
+"k": "a",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "08:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "This is the Year-End Thanksgiving Mass"
 }
 ],
 "20": [
@@ -10554,6 +10759,15 @@
 "note": "Christmas"
 },
 {
+"k": "o",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "18:30",
+"lang": "English, Mandarin, Tamil, Malayalam, Tagalog",
+"loc": "Main Church",
+"note": "Year-End Thanksgiving Mass"
+},
+{
 "k": "a",
 "date": "2026-12-14",
 "type": "Confession",
@@ -10647,7 +10861,7 @@
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
-"t": "23:59",
+"t": "23:45",
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas · Christmas Pageant starts at 11pm"
@@ -10833,6 +11047,17 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year · Celebrating Mary, the Holy Mother of God. Only 1 mass as it's a Public Holiday."
+}
+],
+"23": [
+{
+"k": "a",
+"date": "2026-12-17",
+"type": "Confession",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "24": [
@@ -11057,15 +11282,6 @@
 ],
 "26": [
 {
-"k": "a",
-"date": "2026-12-08",
-"type": "Adoration",
-"t": "11:15",
-"lang": "English",
-"loc": "Main Church",
-"note": "Observing the Hour of Grace on Feast of the Immaculate Conception"
-},
-{
 "k": "r",
 "date": "2026-12-08",
 "type": "Mass",
@@ -11075,13 +11291,85 @@
 "note": ""
 },
 {
-"k": "a",
-"date": "2026-12-08",
+"k": "r",
+"date": "2026-12-24",
 "type": "Mass",
-"t": "17:30",
+"t": "18:30",
 "lang": "English",
 "loc": "Main Church",
-"note": "Invitation to Celebrate Diaconate Ordination of Friar Marvin Voo, OFM"
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 },
 {
 "k": "o",
@@ -11091,6 +11379,24 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Mass followed by prayer and reflection as we build our Nativity Crib @ Piazza"
+},
+{
+"k": "a",
+"date": "2026-12-08",
+"type": "Adoration",
+"t": "11:15",
+"lang": "English",
+"loc": "Main Church",
+"note": "Observing the Hour of Grace on Feast of the Immaculate Conception"
+},
+{
+"k": "a",
+"date": "2026-12-08",
+"type": "Mass",
+"t": "17:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Invitation to Celebrate Diaconate Ordination of Friar Marvin Voo, OFM"
 },
 {
 "k": "a",
@@ -11111,22 +11417,13 @@
 "note": ""
 },
 {
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "17:30",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas Crib Service followed by Children's mass at 6pm"
+"note": "Christmas · Christmas Crib Service followed by Children's mass at 6pm"
 },
 {
 "k": "a",
@@ -11135,7 +11432,7 @@
 "t": "20:30",
 "lang": "English",
 "loc": "Main Church",
-"note": "Cantare followed by mass at 9pm"
+"note": "Christmas · Cantare followed by mass at 9pm"
 },
 {
 "k": "a",
@@ -11153,25 +11450,16 @@
 "t": "23:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas · Cantare followed by midnight mass"
+"note": "Christmas · Cantare at 11.10pm followed by midnight mass"
 },
 {
 "k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "07:15",
-"lang": "English",
+"lang": "Mandarin",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "r",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "a",
@@ -11181,24 +11469,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "r",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "12:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "a",
@@ -11219,46 +11489,10 @@
 "note": ""
 },
 {
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
 "k": "a",
 "date": "2026-12-31",
 "type": "Mass",
 "t": "19:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2027-01-01",
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2027-01-01",
-"type": "Mass",
-"t": "12:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2027-01-01",
-"type": "Mass",
-"t": "18:30",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -11291,13 +11525,13 @@
 "note": "Mary Mother of God"
 },
 {
-"k": "r",
-"date": "2026-12-24",
+"k": "a",
+"date": "2026-12-25",
 "type": "Mass",
-"t": "12:15",
+"t": "09:00",
 "lang": "English",
 "loc": "Main Church",
-"note": ""
+"note": "Christmas"
 }
 ],
 "27": [
@@ -11511,6 +11745,42 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-17",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Morning lauds followed by Mass"
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
@@ -11530,15 +11800,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "11:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
 "date": "2026-12-27",
 "type": "Mass",
 "t": "11:00",
@@ -11554,6 +11815,51 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Combine with SJC & OLOL @ SJC (VictoriaStreet)"
+},
+{
+"k": "a",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "No IJ Devotion"
+},
+{
+"k": "a",
+"date": "2026-12-17",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "No IJ Devotion"
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "11:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "14:00",
+"lang": "Cantonese",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "10:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Mary, The Holy Mother of God"
 }
 ],
 "28": [
