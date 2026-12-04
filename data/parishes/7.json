@@ -2,9 +2,9 @@
  "id": 7,
  "name": "Church of the Holy Spirit",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2611270930_CHS_Interactive%20Bulletin%2020261129.pdf?alt=media&token=082eca55-e8e9-4455-b006-1069a97c5262"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612040841_CHS_Interactive%20Bulletin%2020261206.pdf?alt=media&token=458765a4-95c8-4f97-9b97-0274362fb4c2"
  ],
- "fetched_at": "2026-11-27T12:31+08:00",
+ "fetched_at": "2026-12-04T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -173,21 +173,12 @@
  ],
  "dated": [
   {
-   "type": "Adoration",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Holy Hour",
-   "action": "add"
-  },
-  {
    "type": "Confession",
    "date": "2026-12-08",
    "time": "10:30",
    "language": "English",
    "location": "",
-   "title": "Advent Penitential Service (North District, at Holy Spirit)",
+   "title": "Advent Penitential Service",
    "action": "add"
   },
   {
@@ -196,16 +187,16 @@
    "time": "20:00",
    "language": "English",
    "location": "",
-   "title": "Advent Penitential Service (North District, at Holy Spirit)",
+   "title": "Advent Penitential Service",
    "action": "add"
   },
   {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "16:30",
+   "type": "Mass",
+   "date": "2026-12-15",
+   "time": "20:00",
    "language": "English",
-   "location": "",
-   "title": "Children's Christmas Pageant",
+   "location": "Main Church",
+   "title": "Simbang Gabi (Night Mass)",
    "action": "add"
   },
   {
@@ -214,7 +205,7 @@
    "time": "17:00",
    "language": "English",
    "location": "",
-   "title": "Children's Christmas Mass",
+   "title": "Christmas Eve Children's Mass",
    "action": "add"
   },
   {
@@ -258,24 +249,27 @@
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [
-  "On public holidays the weekday Masses give way to the public holiday Mass.",
-  "The 9am Christmas Day Mass is not the usual Sunday schedule."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Adoration Room open daily 8am-9.30pm. Holy Hour: Fri 4 Dec, 7pm, Main Church, Mass followed by Eucharistic adoration.",
-  "office_hours": "Parish office: Monday-Friday 8am-4pm; Saturday 8am-12nn; Sunday 8am-1pm; closed on public holidays.",
+  "adoration": "Adoration Room open daily 8am–9.30pm.",
+  "office_hours": "Monday–Friday 8am–4pm; Saturday 8am–12nn; Sunday 8am–1pm. Closed on public holidays.",
   "good_to_know": [
-   "Chapel open Monday-Friday 8am-6.30pm and Saturday 8am-12nn; closed Sundays and public holidays.",
-   "Oratory open Monday-Friday 10am-10pm, Saturday-Sunday 1pm-10pm.",
-   "Columbarium open daily 8am-9.30pm.",
-   "7Gifts Bookshop open Tuesday and Thursday 8am-12nn, Saturday 4pm-6.15pm, Sunday 8am-12.45pm and 4.30-6.15pm."
+   "Chapel open Monday–Friday 8am–6.30pm and Saturday 8am–12nn; closed on Sundays and public holidays.",
+   "Columbarium open daily 8am–9.30pm.",
+   "7Gifts bookshop open Tuesday and Thursday 8am–12nn, Saturday 4–6.15pm, Sunday 8am–12.45pm and 4.30–6.15pm."
   ]
  },
- "events": [],
+ "events": [
+  {
+   "date": "2026-12-12",
+   "time": "",
+   "title": "ACMI Roadshow",
+   "text": "The Archdiocesan Commission for the Pastoral Care of Migrants and Itinerant People will be at the parish foyer at all weekend Masses on 12–13 Dec; do give them your generous support."
+  }
+ ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2611270930_CHS_Interactive%20Bulletin%2020261129.pdf?alt=media&token=082eca55-e8e9-4455-b006-1069a97c5262",
-  "date": "2026-11-27"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612040841_CHS_Interactive%20Bulletin%2020261206.pdf?alt=media&token=458765a4-95c8-4f97-9b97-0274362fb4c2",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {

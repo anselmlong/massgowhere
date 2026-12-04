@@ -2,9 +2,9 @@
  "id": 19,
  "name": "Church of St Anthony",
  "source_urls": [
-  "https://saint-anthony.org/wp-content/uploads/2026/11/Voice-2026_11_29.pdf"
+  "https://saint-anthony.org/wp-content/uploads/2026/12/Voice-2026_12_06.pdf"
  ],
- "fetched_at": "2026-11-27T12:32+08:00",
+ "fetched_at": "2026-12-04T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -80,7 +80,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "St Agnes Room",
-   "note": "Divine Mercy Devotion"
+   "note": ""
   },
   {
    "d": 3,
@@ -132,26 +132,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Sunset Mass"
   }
  ],
  "dated": [
-  {
-   "type": "Devotion",
-   "date": "2026-12-01",
-   "time": "20:00",
-   "language": "English",
-   "location": "St Agnes",
-   "title": "Divine Mercy Devotion",
-   "action": "add"
-  },
   {
    "type": "Mass",
    "date": "2026-12-05",
    "time": "19:30",
    "language": "Malayalam",
    "location": "",
-   "title": "",
+   "title": "Malayalam Mass",
    "action": "add"
   },
   {
@@ -160,7 +151,7 @@
    "time": "19:30",
    "language": "Tamil",
    "location": "",
-   "title": "",
+   "title": "Tamil Mass",
    "action": "add"
   },
   {
@@ -169,7 +160,7 @@
    "time": "07:30",
    "language": "Mandarin",
    "location": "",
-   "title": "",
+   "title": "Mandarin Mass",
    "action": "add"
   },
   {
@@ -177,17 +168,17 @@
    "date": "2026-12-15",
    "time": "20:00",
    "language": "English",
-   "location": "",
-   "title": "Advent reconciliation service at our parish",
+   "location": "Church of St Anthony",
+   "title": "North District Advent Penitential Service – Reconciliation Service",
    "action": "add"
   },
   {
    "type": "Mass",
-   "date": "2026-12-26",
+   "date": "2026-12-18",
    "time": "19:30",
    "language": "Tagalog",
    "location": "",
-   "title": "",
+   "title": "Simbang Gabi Tagalog Mass",
    "action": "add"
   }
  ],
@@ -195,24 +186,19 @@
  "public_holiday_masses": [],
  "notes": [],
  "info": {
-  "confession": "Confessions: 15 mins before Mass.",
+  "confession": "15 minutes before every Mass.",
   "devotions": [
-   "Devotion to St Anthony: Tuesday after 6.30pm Mass.",
-   "Devotion to the Sacred Heart of Jesus: First Friday, after the 6.30pm Mass."
+   "Devotion to St Anthony: Tuesdays after the 6.30pm Mass",
+   "Devotion to the Sacred Heart of Jesus: First Fridays after the 6.30pm Mass",
+   "Divine Mercy Devotion: Fridays 6pm (except first Friday) and Sundays 5pm",
+   "Devotion at St Agnes Room: 1st Tuesday of the month, 8pm"
   ],
-  "office_hours": "Monday to Saturday: 9am to 5pm. Sunday: 9am to 1pm. Public Holidays: Closed."
+  "office_hours": "Monday to Saturday 9am-5pm; Sunday 9am-1pm; closed on public holidays."
  },
- "events": [
-  {
-   "date": "2026-12-05",
-   "time": "09:00",
-   "title": "Church Cleaning Day",
-   "text": "The Church is inviting parishioners to join the ministries to clean our parish. Gather at the Auditorium at Level 1 for a briefing at 9am before we start cleaning. Please bring along cleaning materials as we may not have sufficient."
-  }
- ],
+ "events": [],
  "bulletin": {
-  "url": "https://saint-anthony.org/wp-content/uploads/2026/11/Voice-2026_11_29.pdf",
-  "date": "2026-11-29"
+  "url": "https://saint-anthony.org/wp-content/uploads/2026/12/Voice-2026_12_06.pdf",
+  "date": "2026-12-06"
  },
  "disputes": [],
  "vs_mycatholic": {

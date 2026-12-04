@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-03T12:31+08:00",
+ "fetchedAt": "2026-12-04T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -11,9 +11,9 @@
   },
   "2": {
    "from": "myCatholicSG",
-   "title": "29 November 2026",
-   "date": "2026-11-27",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2611271728_Bulletin_20261129.pdf?alt=media&token=7ac09799-48af-4ea4-945c-4a5194bcafff",
+   "title": "6 December 2026",
+   "date": "2026-12-04",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612040940_Bulletin_20261206.pdf?alt=media&token=364d4625-955b-4cc5-8e36-4c0f8270f971",
    "page": "https://mycatholic.sg/bulletin/cathedral"
   },
   "3": {
@@ -39,16 +39,16 @@
   },
   "6": {
    "from": "myCatholicSG",
-   "title": "1st Sunday Of Advent",
-   "date": "2026-11-26",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2611261931_1st_Sunday%20Of%20Advent.pdf?alt=media&token=44515e71-e053-41b5-96c6-35ec420d3a1e",
+   "title": "2nd Sunday Of Advent",
+   "date": "2026-12-03",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612032018_2nd_Sunday%20Of%20Advent.pdf?alt=media&token=6974ea80-9308-4410-829e-0d6b9a9e09f8",
    "page": "https://mycatholic.sg/bulletin/holyfamily"
   },
   "7": {
    "from": "myCatholicSG",
-   "title": "1st Sunday of Advent",
-   "date": "2026-11-27",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2611270930_CHS_Interactive%20Bulletin%2020261129.pdf?alt=media&token=082eca55-e8e9-4455-b006-1069a97c5262",
+   "title": "2nd Sunday of Advent",
+   "date": "2026-12-04",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612040841_CHS_Interactive%20Bulletin%2020261206.pdf?alt=media&token=458765a4-95c8-4f97-9b97-0274362fb4c2",
    "page": "https://mycatholic.sg/bulletin/holyspirit"
   },
   "8": {
@@ -116,9 +116,9 @@
   },
   "17": {
    "from": "myCatholicSG",
-   "title": "Bulletin 29th November till 5th December 2026",
-   "date": "2026-11-25",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2611251629_5._Novena%2029%20November%20to%205%20December%20OMPH%20-%20.pdf?alt=media&token=9fa82ca9-9b9a-4648-a59f-326da8c9b2ca",
+   "title": "Bulletin 6th December till 12th December 2026",
+   "date": "2026-12-03",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612031750_1._Novena%206%20December%20%20to%2012%20December%20EVAN.pdf?alt=media&token=d12cf049-34bd-43a0-a795-ee31e0bb6130",
    "page": "https://mycatholic.sg/bulletin/novena"
   },
   "18": {
@@ -131,8 +131,8 @@
   "19": {
    "from": "website",
    "title": "",
-   "date": "2026-11-29",
-   "url": "https://saint-anthony.org/wp-content/uploads/2026/11/Voice-2026_11_29.pdf",
+   "date": "2026-12-06",
+   "url": "https://saint-anthony.org/wp-content/uploads/2026/12/Voice-2026_12_06.pdf",
    "page": "https://saint-anthony.org/bulletin/"
   },
   "20": {
@@ -165,9 +165,9 @@
   },
   "24": {
    "from": "myCatholicSG",
-   "title": "29 November 2026 : First Sunday of Advent",
-   "date": "2026-11-27",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2611271231_20261129_SJCBT%20Bulletin%20v3.pdf?alt=media&token=67550214-2a6d-4d77-822d-f0f13b36fb3b",
+   "title": "06 December 2026 : Second Sunday of Advent",
+   "date": "2026-12-04",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612041013_20261206_SJCBT%20Bulletin.pdf?alt=media&token=4db00cef-5d91-4421-92d2-eb5a723db4c2",
    "page": "https://mycatholic.sg/bulletin/stjosephbukittimah"
   },
   "25": {
@@ -222,9 +222,9 @@
   },
   "32": {
    "from": "myCatholicSG",
-   "title": "1st Advent Sunday - 29th Nov 2026",
-   "date": "2026-11-27",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2611271633_29_Nov%202026.pdf?alt=media&token=9775096e-ff75-4bd2-9627-b26717549a45",
+   "title": "4th Advent Sunday - 20th Dec 2026",
+   "date": "2026-12-03",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612031923_20_Dec%202026.pdf?alt=media&token=52a7c0b3-4027-4fa8-a3a4-c577b0e71680",
    "page": "https://mycatholic.sg/bulletin/transfiguration"
   }
  }

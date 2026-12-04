@@ -2,9 +2,9 @@
  "id": 17,
  "name": "Church of St Alphonsus (Novena Church)",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2611251629_5._Novena%2029%20November%20to%205%20December%20OMPH%20-%20.pdf?alt=media&token=9fa82ca9-9b9a-4648-a59f-326da8c9b2ca"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612031750_1._Novena%206%20December%20%20to%2012%20December%20EVAN.pdf?alt=media&token=d12cf049-34bd-43a0-a795-ee31e0bb6130"
  ],
- "fetched_at": "2026-11-26T12:32+08:00",
+ "fetched_at": "2026-12-04T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -228,17 +228,26 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset"
+   "note": "Sunset Mass"
   }
  ],
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-06",
-   "time": "14:30",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "language": "English",
+   "location": "Church",
+   "title": "Simbang Gabi Mass",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2026-12-07",
+   "time": "19:45",
    "language": "English",
    "location": "",
-   "title": "Children Mass",
+   "title": "Advent Penitential Service",
    "action": "add"
   }
  ],
@@ -251,23 +260,16 @@
  "info": {
   "confession": "Confession is 30 minutes before Mass.",
   "devotions": [
-   "Novena devotions on Saturday: 08:00, 10:00, 12:00, 14:00 (Mandarin), 16:00, 17:30."
+   "Novena Devotions on Saturday: 08:00, 10:00, 12:00, 14:00 (Mandarin), 16:00, 17:30."
   ],
   "good_to_know": [
    "No booking is required. There will not be standing room allowed in the main church."
   ]
  },
- "events": [
-  {
-   "date": "2026-12-06",
-   "time": "14:00",
-   "title": "Children Mass formation",
-   "text": "Formation before the Children Mass at 14:30."
-  }
- ],
+ "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2611251629_5._Novena%2029%20November%20to%205%20December%20OMPH%20-%20.pdf?alt=media&token=9fa82ca9-9b9a-4648-a59f-326da8c9b2ca",
-  "date": "2026-11-25"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612031750_1._Novena%206%20December%20%20to%2012%20December%20EVAN.pdf?alt=media&token=d12cf049-34bd-43a0-a795-ee31e0bb6130",
+  "date": "2026-12-03"
  },
  "disputes": [],
  "vs_mycatholic": {

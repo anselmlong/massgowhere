@@ -2,9 +2,9 @@
  "id": 6,
  "name": "Church of the Holy Family",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2611261931_1st_Sunday%20Of%20Advent.pdf?alt=media&token=44515e71-e053-41b5-96c6-35ec420d3a1e"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612032018_2nd_Sunday%20Of%20Advent.pdf?alt=media&token=6974ea80-9308-4410-829e-0d6b9a9e09f8"
  ],
- "fetched_at": "2026-11-27T12:31+08:00",
+ "fetched_at": "2026-12-04T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -215,15 +215,6 @@
  ],
  "dated": [
   {
-   "type": "Devotion",
-   "date": "2026-12-05",
-   "time": "15:45",
-   "language": "English",
-   "location": "Grotto",
-   "title": "Monthly Rosary Prayer at the Grotto",
-   "action": "add"
-  },
-  {
    "type": "Mass",
    "date": "2026-12-08",
    "time": "18:30",
@@ -238,7 +229,7 @@
    "time": "19:15",
    "language": "English",
    "location": "Main Church",
-   "title": "The Hour of Grace – Eucharistic Adoration & Benediction",
+   "title": "The Hour of Grace (Eucharistic Adoration & Benediction)",
    "action": "add"
   },
   {
@@ -257,6 +248,15 @@
    "language": "English",
    "location": "",
    "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "language": "English",
+   "location": "Adoration Room",
+   "title": "Intercessory Prayer Session",
    "action": "add"
   },
   {
@@ -319,75 +319,64 @@
   ],
   "office_hours": "Weekdays 9am–1pm and 2–8pm; Saturdays 9am–1pm and 2–5pm; Sundays 8.30am–1pm.",
   "good_to_know": [
-   "For Last Rites or urgent care for the seriously ill, call 6344 0046 to reach the priest on duty.",
-   "Columbarium open daily 6am–10pm; lift hours daily 9am–7pm, public holidays 8.30am–12 noon."
+   "Columbarium open daily 6am–10pm; lift hours daily 9am–7pm, public holidays 8.30am–12 noon.",
+   "Katong Catholic Shop: Tue–Fri 12 noon–6.30pm, Sat–Sun 8.30am–5.30pm; closed Mondays and public holidays.",
+   "For Last Rites or urgent care of the seriously ill, call 6344 0046 to reach the priest on duty."
   ]
  },
  "events": [
   {
-   "date": "2026-11-30",
-   "time": "09:30",
-   "title": "Video: “Adventus – A Spiritual Pilgrimage” (Morning Session)",
-   "text": "Screening of the FORMED documentary with discussion and prayer, at Church Level 4 Function Hall Dome. All are welcome."
-  },
-  {
-   "date": "2026-12-01",
-   "time": "19:45",
-   "title": "Advent Reflection 2026",
-   "text": "Reflection on the Advent scripture readings followed by a sharing session, at Holy Family Church Pastoral Centre Level 3 (St Ephrem room). Come with family and friends."
-  },
-  {
-   "date": "2026-12-02",
-   "time": "20:00",
-   "title": "“Opening the Word of Life” – Reading & Reflecting on the Sunday Readings",
-   "text": "Read, reflect and share on the coming Sunday's Eucharistic readings, at Pastoral Centre Level 1 Multi-Purpose Hall. All are welcome."
-  },
-  {
-   "date": "2026-12-03",
-   "time": "20:00",
-   "title": "Video: “Adventus – A Spiritual Pilgrimage” (Evening Session)",
-   "text": "Screening of the FORMED documentary with discussion and prayer, at Pastoral Centre Level 1 Multi-Purpose Hall. All are welcome."
-  },
-  {
    "date": "2026-12-07",
    "time": "19:30",
    "title": "Cancer Support Group",
-   "text": "Meets every 1st Monday of the month at the Holy Family Adoration Room. Cancer patients, survivors, caregivers, family and friends are welcome."
+   "text": "Monthly session at the Holy Family Adoration Room for cancer patients, survivors, caregivers, families and friends. Next session Monday 7 December 2026, 7.30pm."
   },
   {
    "date": "2026-12-08",
    "time": "",
    "title": "YCS December Camp",
-   "text": "For youths aged 12 to 18, running 8–12 December at the Church of Divine Mercy; $80 per person. Sign up via the QR code or the bulletin."
+   "text": "Young Christian Students' camp for youths aged 12 to 18, 8–12 December at the Church of Divine Mercy, $80 per person. Sign up via the QR code or the bulletin."
   },
   {
    "date": "2026-12-08",
    "time": "19:45",
    "title": "Advent Reflection 2026",
-   "text": "Reflection on the Advent scripture readings followed by a sharing session, at Holy Family Church Pastoral Centre Level 3 (St Ephrem room). Come with family and friends."
+   "text": "Reflection on the Advent scripture readings followed by a sharing session, at Pastoral Centre Level 3 (St Ephrem room), 7.45pm–9.30pm. Also on 15 December. WhatsApp Helen at 98389767 for details."
   },
   {
    "date": "2026-12-09",
    "time": "20:00",
-   "title": "“Opening the Word of Life” – Reading & Reflecting on the Sunday Readings",
-   "text": "Read, reflect and share on the coming Sunday's Eucharistic readings, at Pastoral Centre Level 1 Multi-Purpose Hall. All are welcome."
+   "title": "Opening the Word of Life",
+   "text": "Reading, reflecting and sharing on the coming Sunday's Eucharistic readings, 8pm–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall. Also on 16 December."
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:30",
+   "title": "Migrant Christmas Party",
+   "text": "Fellowship and Christmas cheer for all migrant workers at The Chat Corner, Church of the Holy Family. Free admission, but registration is required by Tuesday 8 December."
   },
   {
    "date": "2026-12-15",
    "time": "19:45",
    "title": "Advent Reflection 2026",
-   "text": "Reflection on the Advent scripture readings followed by a sharing session, at Holy Family Church Pastoral Centre Level 3 (St Ephrem room). Come with family and friends."
+   "text": "Reflection on the Advent scripture readings followed by a sharing session, at Pastoral Centre Level 3 (St Ephrem room), 7.45pm–9.30pm. WhatsApp Helen at 98389767 for details."
   },
   {
    "date": "2026-12-16",
    "time": "20:00",
-   "title": "“Opening the Word of Life” – Reading & Reflecting on the Sunday Readings",
-   "text": "Read, reflect and share on the coming Sunday's Eucharistic readings, at Pastoral Centre Level 1 Multi-Purpose Hall. All are welcome."
+   "title": "Opening the Word of Life",
+   "text": "Reading, reflecting and sharing on the coming Sunday's Eucharistic readings, 8pm–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall."
+  },
+  {
+   "date": "2027-01-24",
+   "time": "",
+   "title": "Infant Baptism (January 2027)",
+   "text": "Preparation on 24 January and Baptism on 31 January. Apply by 10 January at holyfamily.org.sg/infant-baptism."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2611261931_1st_Sunday%20Of%20Advent.pdf?alt=media&token=44515e71-e053-41b5-96c6-35ec420d3a1e",
-  "date": "2026-11-26"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612032018_2nd_Sunday%20Of%20Advent.pdf?alt=media&token=6974ea80-9308-4410-829e-0d6b9a9e09f8",
+  "date": "2026-12-03"
  },
  "disputes": [],
  "vs_mycatholic": {

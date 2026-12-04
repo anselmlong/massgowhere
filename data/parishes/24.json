@@ -2,9 +2,9 @@
  "id": 24,
  "name": "St Joseph's Church (Bukit Timah)",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2611271231_20261129_SJCBT%20Bulletin%20v3.pdf?alt=media&token=67550214-2a6d-4d77-822d-f0f13b36fb3b"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612041013_20261206_SJCBT%20Bulletin.pdf?alt=media&token=4db00cef-5d91-4421-92d2-eb5a723db4c2"
  ],
- "fetched_at": "2026-11-27T21:05+08:00",
+ "fetched_at": "2026-12-04T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -18,7 +18,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": ""
+   "note": "15 mins before 07:30 Mass"
   },
   {
    "d": 0,
@@ -38,7 +38,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": ""
+   "note": "15 mins before 09:30 Mass"
   },
   {
    "d": 0,
@@ -58,7 +58,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": ""
+   "note": "15 mins before 11:30 Mass"
   },
   {
    "d": 0,
@@ -78,7 +78,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": ""
+   "note": "15 mins before 17:30 Mass"
   },
   {
    "d": 0,
@@ -256,7 +256,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": ""
+   "note": "15 mins before 17:30 Mass"
   },
   {
    "d": 6,
@@ -269,74 +269,26 @@
    "note": "Sunset Mass"
   }
  ],
- "dated": [
-  {
-   "type": "Devotion",
-   "date": "2026-12-12",
-   "time": "13:30",
-   "language": "English",
-   "location": "",
-   "title": "Pro-life Rosary",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-12",
-   "time": "14:00",
-   "language": "English",
-   "location": "",
-   "title": "Our Lady of Guadalupe Feast Day Mass",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room: Mon-Fri 07:00-21:00; Sat 09:30-19:00; Sun 08:00-19:00; Public Holidays 08:00-16:00.",
-  "confession": "Confessions: 15 mins before all weekend Masses in the Reconciliation Rooms in Church.",
-  "devotions": [
-   "Holy Hour: First Friday @ 8.00pm in Main Church (unless otherwise stated).",
-   "Mass in Honour of St Joseph: First Wednesday @ 8.00pm in Main Church.",
-   "Divine Mercy: Every Friday @ 8.00pm (except First Fri) in the Chapel of St Joseph.",
-   "Holy Hour for Vocations: Every Third Thursday of the month in the Chapel of St Joseph @ 8.00pm."
-  ]
+  "adoration": "Adoration Room is open Mon–Fri 07:00–21:00, Sat 09:30–19:00, Sun 08:00–19:00, and public holidays 08:00–16:00.",
+  "confession": "Confessions are 15 minutes before all weekend Masses in the Reconciliation Rooms in Church.",
+  "office_hours": "Gate opening hours: 6:00am to 10:00pm."
  },
  "events": [
-  {
-   "date": "2026-11-28",
-   "time": "13:30",
-   "title": "Conversations that Matter",
-   "text": "What if your teen questions their sexuality or expresses views on identity that seem at odds with your Catholic faith? How can you guide them in the Church’s teachings without making them feel rejected? Join Fr David Garcia, OP and Nicholas Gabriel Lim as they explore identity, attraction and morali"
-  },
-  {
-   "date": "2026-12-01",
-   "time": "",
-   "title": "Advent Reflection Series",
-   "text": "Join the Faith and Bible Reflections Community (FAB) for weekly Advent Reflections based on the ONE Advent booklet. Sessions are every Tuesday night and Wednesday morning. The first sessions next week (1 Dec & 2 Dec) will be held face-to-face at St Joseph AVA Room. Come reflect on Scripture and prep"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "title": "Courage : The Lord is Near",
-   "text": "4 – 6 Dec"
-  },
   {
    "date": "2026-12-05",
    "time": "",
    "title": "OYP NS Community Outreach",
-   "text": "The NS community (CAYA: Come As You Are) warmly invites all National Servicemen (NSFs) to a morning of fellowship, worship and prayer. Come and connect with fellow brothers, build meaningful friendships, and grow together in faith. Whether you are seeking a deeper relationship with God, hoping to fi"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:45",
-   "title": "Prayer thru Music",
    "text": ""
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2611271231_20261129_SJCBT%20Bulletin%20v3.pdf?alt=media&token=67550214-2a6d-4d77-822d-f0f13b36fb3b",
-  "date": "2026-11-27"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612041013_20261206_SJCBT%20Bulletin.pdf?alt=media&token=4db00cef-5d91-4421-92d2-eb5a723db4c2",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {
