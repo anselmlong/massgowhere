@@ -2,9 +2,9 @@
  "id": 18,
  "name": "St Anne's Church",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2611261038_Nov_28%20%26%2029%202026.pdf?alt=media&token=8f97e845-6b8e-463c-ad51-1889e64f8882"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612041514_Dec_5%20%26%206%202026.pdf?alt=media&token=f683b3f3-25b7-47cf-bf7e-3df908a1e55d"
  ],
- "fetched_at": "2026-11-26T12:32+08:00",
+ "fetched_at": "2026-12-04T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -17,7 +17,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -27,7 +27,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -37,7 +37,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -49,9 +49,9 @@
    ],
    "except": [],
    "type": "Mass",
-   "lang": "Chinese",
-   "loc": "St Anne's Church",
-   "note": ""
+   "lang": "Mandarin",
+   "loc": "",
+   "note": "Chinese Mass"
   },
   {
    "d": 0,
@@ -62,8 +62,8 @@
    "except": [],
    "type": "Mass",
    "lang": "Tamil",
-   "loc": "St Anne's Church",
-   "note": ""
+   "loc": "",
+   "note": "Tamil Mass"
   },
   {
    "d": 0,
@@ -72,7 +72,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -82,7 +82,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -92,7 +92,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -102,7 +102,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -112,7 +112,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -122,7 +122,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -132,7 +132,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -142,7 +142,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -152,19 +152,19 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
    "d": 4,
-   "t": "20:15",
+   "t": "19:15",
    "weeks": [
     1
    ],
    "except": [],
    "type": "Adoration",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "Church",
    "note": "Holy Hour"
   },
   {
@@ -174,7 +174,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -184,7 +184,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -194,8 +194,20 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 6,
+   "t": "15:15",
+   "weeks": [
+    2
+   ],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Main Church",
+   "note": "Divine Mercy"
   },
   {
    "d": 6,
@@ -204,39 +216,35 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "St Anne's Church",
+   "loc": "",
    "note": "Sunset Mass"
   }
  ],
- "dated": [
-  {
-   "action": "add",
-   "date": "2026-12-17",
-   "language": "English",
-   "location": "St Anne's Church",
-   "time": "20:00",
-   "title": "Advent Penitential Service",
-   "type": "Confession"
-  }
- ],
- "no_weekday_mass_on_public_holidays": false,
+ "dated": [],
+ "no_weekday_mass_on_public_holidays": true,
  "public_holiday_masses": [
   "08:00"
  ],
  "notes": [
-  "No evening Mass on public holidays."
+  "Christmas Day is a Day of Obligation.",
+  "No evening Mass on public holidays.",
+  "Registration for the Milestone Wedding Anniversary Mass closes on 14 December 2026."
  ],
  "info": {
-  "adoration": "Holy Hour: 1st Thursday of the month at 8.15pm in Church.",
   "confession": "Confessions: 30 mins before English weekend Masses in Church.",
-  "good_to_know": [
-   "Church opening hours: Mon–Sat 6am–10pm; Sun 6am–6pm; Public Holidays on weekdays 7am–1pm."
-  ]
+  "office_hours": "Church opening hours: Mon–Sat 06:00–22:00; Sun 06:00–18:00; public holidays on weekdays 07:00–13:00. Children Liturgy every Sunday at the 11:30am Mass. Columbarium prayers on the last Sunday of the month after the 11:30am Mass."
  },
- "events": [],
+ "events": [
+  {
+   "date": "2026-12-19",
+   "time": "09:00",
+   "title": "Advent Day of Recollection",
+   "text": "Advent Day of Recollection"
+  }
+ ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2611261038_Nov_28%20%26%2029%202026.pdf?alt=media&token=8f97e845-6b8e-463c-ad51-1889e64f8882",
-  "date": "2026-11-26"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612041514_Dec_5%20%26%206%202026.pdf?alt=media&token=f683b3f3-25b7-47cf-bf7e-3df908a1e55d",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {

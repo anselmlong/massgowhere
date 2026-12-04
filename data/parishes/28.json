@@ -2,9 +2,9 @@
  "id": 28,
  "name": "Church of St Stephen",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2611271250_St_StephenBulletin_29112026.pdf?alt=media&token=03f2ccf5-ec1a-41a6-99ed-559a21bcee97"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612041253_St_StephenBulletin_06122026.pdf?alt=media&token=94ac2bec-ef5b-40f0-9ce2-8c691ee09d01"
  ],
- "fetched_at": "2026-11-27T21:06+08:00",
+ "fetched_at": "2026-12-04T21:04+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -28,7 +28,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Divine Mercy Devotion"
+   "note": "Divine Mercy"
   },
   {
    "d": 0,
@@ -50,7 +50,7 @@
    "type": "Mass",
    "lang": "Malayalam",
    "loc": "",
-   "note": "2nd Sunday only"
+   "note": ""
   },
   {
    "d": 0,
@@ -62,7 +62,7 @@
    "type": "Mass",
    "lang": "Tagalog",
    "loc": "",
-   "note": "1st Sunday only"
+   "note": ""
   },
   {
    "d": 0,
@@ -132,7 +132,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary Devotion"
+   "note": "Rosary"
   },
   {
    "d": 6,
@@ -142,10 +142,28 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": ""
   }
  ],
  "dated": [
+  {
+   "type": "Confession",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Adoration",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Advent Holy Hour",
+   "action": "add"
+  },
   {
    "type": "Mass",
    "date": "2026-12-19",
@@ -193,29 +211,20 @@
   },
   {
    "type": "Mass",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Thanksgiving Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
    "date": "2027-01-01",
    "time": "10:00",
    "language": "English",
    "location": "",
    "title": "Day of Recollection Mass",
-   "action": "add"
-  },
-  {
-   "type": "Adoration",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "language": "",
-   "location": "",
-   "title": "Advent Holy Hour",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "language": "",
-   "location": "",
-   "title": "Penitential Service",
    "action": "add"
   }
  ],
@@ -233,88 +242,51 @@
   "office_hours": "Monday to Friday 09:00 to 17:00",
   "good_to_know": [
    "Weekday Masses: 06:30 (07:30 on Public Holidays)",
-   "Saturday Sunset Mass: 17:30",
-   "Sunday Masses: 09:00, 11:00, 17:30",
-   "1st Sunday: 15:00 (Tagalog)"
+   "1st Sunday: 15:00 (Tagalog)",
+   "2nd Sunday: 14:00 (Malayalam)"
   ]
  },
  "events": [
   {
-   "date": "2026-12-05",
-   "time": "",
-   "title": "Christmas Carolling",
-   "text": "Jubilate Choir house-to-house carolling. Contact Germain @98882666 or scan QR code or approach our choir after Mass."
-  },
-  {
-   "date": "2026-12-05",
-   "time": "10:30",
-   "title": "OYP NS Community Outreach",
-   "text": "For National Servicemen (NSFs). Venue: Level 8, Catholic Centre, 55 Waterloo Street. Registration: tinyurl.com/CAYADECOUTREACH"
-  },
-  {
-   "date": "2026-12-06",
-   "time": "",
-   "title": "Christmas Carolling",
-   "text": "Jubilate Choir house-to-house carolling. Contact Germain @98882666 or scan QR code or approach our choir after Mass."
-  },
-  {
    "date": "2026-12-12",
-   "time": "",
-   "title": "CHARIS IN THANKSGIVING with MASS",
-   "text": "Venue: Catholic Centre, Level 3, 55 Waterloo Street. Keynote by Fr Matthieu Dauchez. Register by Fri, 27 November: https://go.charis-singapore.org/In-thanks-rsvp"
-  },
-  {
-   "date": "2026-12-12",
-   "time": "",
+   "time": "17:00",
    "title": "Christmas Carolling",
-   "text": "Jubilate Choir house-to-house carolling. Contact Germain @98882666 or scan QR code or approach our choir after Mass."
-  },
-  {
-   "date": "2026-12-13",
-   "time": "",
-   "title": "Christmas Carolling",
-   "text": "Jubilate Choir house-to-house carolling. Contact Germain @98882666 or scan QR code or approach our choir after Mass."
+   "text": "Jubilate Choir house-to-house carolling. Also 13, 19, 20 Dec at 5pm or 8pm. Contact Germain @98882666 to book a slot."
   },
   {
    "date": "2026-12-16",
    "time": "",
    "title": "BREATHE Youth Retreat",
-   "text": "Stay-in retreat for 16-30yos. Organised by Catholic Spirituality Centre. Registration at bit.ly/breathe4 and closes on 30 Nov."
-  },
-  {
-   "date": "2026-12-19",
-   "time": "",
-   "title": "Christmas Carolling",
-   "text": "Jubilate Choir house-to-house carolling. Contact Germain @98882666 or scan QR code or approach our choir after Mass."
-  },
-  {
-   "date": "2026-12-20",
-   "time": "",
-   "title": "Christmas Carolling",
-   "text": "Jubilate Choir house-to-house carolling. Contact Germain @98882666 or scan QR code or approach our choir after Mass."
+   "text": "16-20 Dec. Youth and young adults 16-30yo. Registration at bit.ly/breathe4."
   },
   {
    "date": "2026-12-24",
    "time": "23:00",
    "title": "A Light in the Darkness",
-   "text": "Musical play. Followed by Christmas Carolling at 23:40 and Christmas Mass at 12 midnight."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "23:40",
-   "title": "Christmas Carolling",
-   "text": "After A Light in the Darkness, before Christmas Mass."
+   "text": "Musical play. Followed by Christmas Carolling at 23:40 and Christmas Mass at midnight."
   },
   {
    "date": "2027-01-01",
    "time": "",
+   "title": "ELISHA Leadership Journey 2027",
+   "text": "January to July 2027. Five courses and one stay-in retreat. Registration at www.catholicleader.sg."
+  },
+  {
+   "date": "2027-01-01",
+   "time": "10:00",
    "title": "A New Year, A Fresh Start with God",
-   "text": "Day of Recollection. Includes Mass at 10am, two reflection sessions and Eucharistic Adoration. Bento lunch sets $2 (cash only). Meal tickets at booth on 12,13,19 or 20 December or at church office on weekdays."
+   "text": "Day of Recollection 10am-4pm. Includes Mass at 10am, two reflection sessions and Eucharistic Adoration. Bento lunch sets $2 (cash only)."
+  },
+  {
+   "date": "2027-01-16",
+   "time": "09:00",
+   "title": "Lead Like Jesus (LLJ)",
+   "text": "16 & 23 Jan 2027, 9am-5:30pm. Agape Village, 7A Lor 8 Toa Payoh, MPR1 (#03-09). Cost $280. Register at www.catholicleader.sg."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2611271250_St_StephenBulletin_29112026.pdf?alt=media&token=03f2ccf5-ec1a-41a6-99ed-559a21bcee97",
-  "date": "2026-11-27"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612041253_St_StephenBulletin_06122026.pdf?alt=media&token=94ac2bec-ef5b-40f0-9ce2-8c691ee09d01",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {

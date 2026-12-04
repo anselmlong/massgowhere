@@ -2,9 +2,9 @@
  "id": 22,
  "name": "Church of St Francis Xavier",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2611271537_Bulletin_2026_11_29.pdf?alt=media&token=12f5ae24-4859-42a8-a291-fbf1c8dcd99d"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612041717_Bulletin_2026_12_06.pdf?alt=media&token=af8e0ea4-c74f-44e0-815e-b4fac8d90a9c"
  ],
- "fetched_at": "2026-11-27T21:04+08:00",
+ "fetched_at": "2026-12-04T21:06+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -17,7 +17,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -27,7 +27,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -37,7 +37,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -47,7 +47,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -57,7 +57,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -67,7 +67,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -77,7 +77,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -87,7 +87,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -97,7 +97,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -107,7 +107,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -117,7 +117,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -127,7 +127,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -137,8 +137,8 @@
    "except": [],
    "type": "Confession",
    "lang": "English",
-   "loc": "Main Church",
-   "note": ""
+   "loc": "",
+   "note": "until 18:00"
   },
   {
    "d": 5,
@@ -147,7 +147,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -157,7 +157,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -167,8 +167,8 @@
    "except": [],
    "type": "Confession",
    "lang": "English",
-   "loc": "Main Church",
-   "note": ""
+   "loc": "",
+   "note": "until 12:00"
   },
   {
    "d": 6,
@@ -177,37 +177,109 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   }
  ],
  "dated": [
   {
-   "action": "add",
-   "date": "2026-11-30",
-   "language": "English",
-   "location": "Hosea room (Parish Centre, Level 2)",
+   "type": "Devotion",
+   "date": "2026-12-07",
    "time": "20:00",
-   "title": "Charismatic Prayer Meeting",
-   "type": "Devotion"
+   "language": "English",
+   "location": "Mount Tabor Adoration Room",
+   "title": "A New Beginning Intercessory Prayer",
+   "action": "add"
   },
   {
-   "action": "add",
+   "type": "Devotion",
    "date": "2026-12-08",
+   "time": "12:00",
    "language": "English",
    "location": "Main Church",
-   "time": "12:00",
-   "title": "Solemnity of the Immaculate Conception of the Blessed Virgin Mary",
-   "type": "Devotion"
+   "title": "Solemnity of the Immaculate Conception - special hour of prayer",
+   "action": "add"
   },
   {
-   "action": "add",
+   "type": "Devotion",
+   "date": "2026-12-13",
+   "time": "18:30",
+   "language": "English",
+   "location": "Meet in JPII Hall; procession within church grounds",
+   "title": "Candlelight Rosary Procession",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
    "date": "2026-12-16",
+   "time": "20:00",
    "language": "English",
    "location": "Church of St Francis Xavier",
-   "time": "20:00",
-   "title": "Advent Penitential Service (Serangoon District)",
-   "type": "Confession"
+   "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "17:30",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "21:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "23:59",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "09:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "23:00",
+   "language": "English",
+   "location": "",
+   "title": "New Year's Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "09:00",
+   "language": "English",
+   "location": "",
+   "title": "New Year's Day Mass - Mary, Mother of God",
+   "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
@@ -215,36 +287,43 @@
   "09:00"
  ],
  "notes": [
-  "No Confession before Mass."
+  "No Confession before Mass.",
+  "Adoration Room is closed on public holidays.",
+  "New Year's Day has only one Mass."
  ],
  "info": {
-  "adoration": "Adoration Room: Mon-Sun 7am-11pm. Closed on Public Holidays.",
-  "confession": "Contact Parish Office to make an appointment.",
-  "office_hours": "Parish Office: Mon-Fri 9.30am-6.30pm; Sat-Sun 8.30am-1pm. Closed on Public Holidays."
+  "adoration": "Adoration Room: Mon-Sun 7am-11pm; closed on public holidays.",
+  "confession": "Confession by appointment: contact the Parish Office."
  },
  "events": [
-  {
-   "date": "2026-11-27",
-   "time": "",
-   "title": "520th Birth Anniversary of St Francis Xavier",
-   "text": "From 25 Nov to 6 Dec outside JPII Hall. Celebrating his life and missionary journeys. Bring the family along! Children can enjoy stamping and craft activities, or dress up as St Francis Xavier or King John III of Portugal."
-  },
-  {
-   "date": "2026-12-02",
-   "time": "20:00",
-   "title": "Sunday Mass Readings Explained (SMRE)",
-   "text": "Every Wed, starting 2 Dec 2026, 8pm – 9.45pm, Zoom. Register at https://bit.ly/SFXBATSMRE."
-  },
   {
    "date": "2026-12-12",
    "time": "20:00",
    "title": "A Light of Hope – Christmas Concert",
-   "text": "Auditorium (Parish Centre, Level 3). Register at https://tinyurl.com/SFXLOF2026. Registration will close by 6 Dec."
+   "text": "A Light of Hope – Christmas Concert at Auditorium (Parish Centre, Level 3), 8pm – 9.30pm."
+  },
+  {
+   "date": "2026-12-19",
+   "time": "19:30",
+   "title": "Christmas Carols with SFX Youth Choir",
+   "text": "Christmas Carols with SFX Youth Choir at myVillage (in front of Little Farms) 1 Maju Ave, S556679, 7.30pm."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "09:00",
+   "title": "The Bible Apostolate Team: The Tongue is a Fire",
+   "text": "The Bible Apostolate Team: The Tongue is a Fire at Jeremiah (Parish Centre, Level 2), 9am – 10.30am."
+  },
+  {
+   "date": "2027-01-23",
+   "time": "09:00",
+   "title": "Little Shepherds’ Schoolhouse Open House 2027",
+   "text": "Little Shepherds’ Schoolhouse Open House 2027, 9am to 12pm."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2611271537_Bulletin_2026_11_29.pdf?alt=media&token=12f5ae24-4859-42a8-a291-fbf1c8dcd99d",
-  "date": "2026-11-27"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612041717_Bulletin_2026_12_06.pdf?alt=media&token=af8e0ea4-c74f-44e0-815e-b4fac8d90a9c",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {

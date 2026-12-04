@@ -2,9 +2,9 @@
  "id": 8,
  "name": "Church of the Holy Trinity",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2611301343_29.11.26_1st%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=55fe2388-7f65-4318-bdd5-f192152432ec"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612041524_06.12.26_2nd%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=0d5b87c3-7107-4869-a841-c273aba22d5d"
  ],
- "fetched_at": "2026-12-01T12:32+08:00",
+ "fetched_at": "2026-12-04T21:02+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -58,7 +58,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": ""
+   "note": "Rosary"
   },
   {
    "d": 0,
@@ -88,7 +88,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": ""
+   "note": "Rosary"
   },
   {
    "d": 1,
@@ -118,7 +118,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": ""
+   "note": "Prayer for Priests"
   },
   {
    "d": 2,
@@ -128,7 +128,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": ""
+   "note": "Rosary"
   },
   {
    "d": 2,
@@ -158,7 +158,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": ""
+   "note": "Rosary"
   },
   {
    "d": 3,
@@ -188,7 +188,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": ""
+   "note": "Rosary"
   },
   {
    "d": 4,
@@ -218,7 +218,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": ""
+   "note": "Rosary"
   },
   {
    "d": 5,
@@ -248,7 +248,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": ""
+   "note": "Rosary"
   },
   {
    "d": 6,
@@ -261,92 +261,143 @@
    "note": ""
   }
  ],
- "dated": [],
- "no_weekday_mass_on_public_holidays": false,
- "public_holiday_masses": [
-  "09:00"
+ "dated": [
+  {
+   "type": "Confession",
+   "date": "2026-12-09",
+   "time": "10:30",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "language": "English",
+   "location": "",
+   "title": "Neocatechumenal Way Eucharist",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2026-12-24",
+   "time": "22:00",
+   "language": "English",
+   "location": "",
+   "title": "Carolling",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "22:30",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Nighttime Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "06:45",
+   "language": "English",
+   "location": "",
+   "title": "Mass of the Day",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "08:30",
+   "language": "Mandarin",
+   "location": "",
+   "title": "Mass in Mandarin (evening)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "10:15",
+   "language": "English",
+   "location": "",
+   "title": "Mass of the Day",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "12:00",
+   "language": "English",
+   "location": "",
+   "title": "Mass of the Day",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "17:30",
+   "language": "English",
+   "location": "",
+   "title": "Mass of the Day (Evening)",
+   "action": "add"
+  }
  ],
- "notes": [],
+ "no_weekday_mass_on_public_holidays": false,
+ "public_holiday_masses": [],
+ "notes": [
+  "No 6.00pm Mass on Christmas Eve (24 December 2026); carolling at 10.00pm followed by the nighttime Mass at 10.30pm.",
+  "Advent Penitential Service on 9 December 2026 is at 10.30am and 8.00pm in the Main Church (3rd floor).",
+  "The 8.30pm Christmas Day Mass is in Mandarin."
+ ],
  "info": {
-  "office_hours": "Monday - Friday 9am - 6pm; Saturday/Sunday 9am - 1pm; Public Holidays Closed"
+  "devotions": [
+   "Rosary before Mass: weekdays 17:25 at the Chapel; weekends 16:55 at the Main Church.",
+   "Prayer for Priests: Tuesdays 16:50 at the Chapel.",
+   "Divine Mercy Devotion is on a December break and resumes 8 January 2027.",
+   "Christian Meditation is on a December break and resumes 5 January 2027."
+  ],
+  "office_hours": "Parish Office: Monday-Friday 9am-6pm; Saturday/Sunday 9am-1pm; closed on public holidays. Columbarium: daily 6.30am-6pm.",
+  "good_to_know": [
+   "Wedding bookings must be made 1 year in advance; enquire at the Parish Office.",
+   "Advent Penitential Service (9 December, 10.30am and 8pm) is held in the Main Church, 3rd floor.",
+   "Penitential services at neighbouring parishes: Church of Our Lady of Perpetual Succour 10 Dec, Church of the Holy Family 11 Dec, Church of Divine Mercy 14 Dec, Church of Our Lady Queen of Peace 15 Dec, Church of St Stephen 16 Dec.",
+   "Faith Formation Session on the Liturgy by Father Kenson Koh: 13 Jan, 27 Jan and 24 Feb 2027, 8.00pm-9.00pm at the Parish Hall."
+  ]
  },
  "events": [
   {
-   "date": "2026-12-01",
-   "time": "",
-   "title": "Legion of Mary (Mandarin)",
-   "text": "19:30-21:30"
+   "date": "2027-01-13",
+   "time": "20:00",
+   "title": "Faith Formation Session on the Liturgy by Father Kenson Koh",
+   "text": "8.00pm - 9.00pm at the Parish Hall. Discover the highest prayer of the Church. Register via the QR code or https://forms.gle/TPNQ65SEg1YD2ksY8."
   },
   {
-   "date": "2026-12-02",
-   "time": "",
-   "title": "JOY Ministry, for the Elderly",
-   "text": "10:00-12:00"
+   "date": "2027-01-27",
+   "time": "20:00",
+   "title": "Faith Formation Session on the Liturgy by Father Kenson Koh",
+   "text": "8.00pm - 9.00pm at the Parish Hall."
   },
   {
-   "date": "2026-12-02",
-   "time": "",
-   "title": "Neocatechumenal Way Word Celebration",
-   "text": "20:00-21:30"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "title": "Legion of Mary",
-   "text": "10:00-12:00"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "title": "Legion of Mary",
-   "text": "19:30-21:30"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "title": "RCIA",
-   "text": "19:45-21:30"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "title": "Legion of Mary",
-   "text": "20:00-21:30"
-  },
-  {
-   "date": "2026-12-03",
-   "time": "",
-   "title": "Lector Breaking of the Word",
-   "text": "20:00-21:30"
-  },
-  {
-   "date": "2026-12-04",
-   "time": "",
-   "title": "Catholic Praying Mothers",
-   "text": "09:30-11:30"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "",
-   "title": "Society of St Vincent de Paul – Rations Day",
-   "text": "09:00-13:00"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "",
-   "title": "Legion of Mary",
-   "text": "11:00-12:30"
-  },
-  {
-   "date": "2026-12-05",
-   "time": "",
-   "title": "Legion of Mary",
-   "text": "15:00-17:00"
+   "date": "2027-02-24",
+   "time": "20:00",
+   "title": "Faith Formation Session on the Liturgy by Father Kenson Koh",
+   "text": "8.00pm - 9.00pm at the Parish Hall."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2611301343_29.11.26_1st%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=55fe2388-7f65-4318-bdd5-f192152432ec",
-  "date": "2026-11-30"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612041524_06.12.26_2nd%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=0d5b87c3-7107-4869-a841-c273aba22d5d",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {

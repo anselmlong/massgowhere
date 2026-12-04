@@ -2,9 +2,9 @@
  "id": 15,
  "name": "Church of the Risen Christ",
  "source_urls": [
-  "https://drive.google.com/file/d/1hcFNAfVyfC2Q-KWH4rbBPZp17OWAw905/view"
+  "https://drive.google.com/file/d/1WiJVxUoEpPH6STTnWsGaStGdPKSE5X6W/view"
  ],
- "fetched_at": "2026-11-27T21:03+08:00",
+ "fetched_at": "2026-12-04T21:02+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -60,7 +60,7 @@
    "type": "Mass",
    "lang": "Tagalog",
    "loc": "",
-   "note": "4th Sunday"
+   "note": ""
   },
   {
    "d": 0,
@@ -82,7 +82,7 @@
    "type": "Mass",
    "lang": "Tamil",
    "loc": "",
-   "note": "2nd Sunday"
+   "note": ""
   },
   {
    "d": 1,
@@ -204,7 +204,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": "1st Friday"
+   "note": ""
   },
   {
    "d": 6,
@@ -233,7 +233,7 @@
    "date": "2026-12-11",
    "time": "10:30",
    "language": "English",
-   "location": "Risen Christ",
+   "location": "Church of the Risen Christ",
    "title": "Advent Penitential Service",
    "action": "add"
   },
@@ -242,65 +242,59 @@
    "date": "2026-12-11",
    "time": "20:00",
    "language": "English",
-   "location": "Risen Christ",
+   "location": "Church of the Risen Christ",
    "title": "Advent Penitential Service",
    "action": "add"
   }
  ],
- "no_weekday_mass_on_public_holidays": false,
- "public_holiday_masses": [
-  "07:30",
-  "17:30"
- ],
+ "no_weekday_mass_on_public_holidays": true,
+ "public_holiday_masses": [],
  "notes": [
-  "Weekday Mass times differ on public holidays."
+  "On public holidays, the usual weekday Mass schedule does not apply."
  ],
  "info": {
   "devotions": [
-   "Divine Mercy Devotion: Fridays 3pm in the Parish Hall"
+   "Divine Mercy Devotion: Friday 15:00 in the Parish Hall"
+  ],
+  "good_to_know": [
+   "Canteen will be closed from 6 Dec 26 to 3 Jan 27."
   ]
  },
  "events": [
   {
-   "date": "2026-12-03",
-   "time": "20:00",
-   "title": "Breaking of the Word for Advent",
-   "text": "Parish Hall. All are welcome; join us to prepare our hearts for our Lord's Nativity."
-  },
-  {
-   "date": "2026-12-06",
-   "time": "",
-   "title": "Advent/Christmas Project",
-   "text": "Runs from 6 Dec 2026 to 3 Jan 2027. Pray for someone who has left the faith or stopped going to Mass, write their name on a prayer card and hang the top portion on the Christmas tree at the right side of the Sanctuary, then invite them to Christmas Mass and the Christmas Fiesta on 27 Dec."
-  },
-  {
    "date": "2026-12-10",
    "time": "20:00",
    "title": "Breaking of the Word for Advent",
-   "text": "Parish Hall. All are welcome; join us to prepare our hearts for our Lord's Nativity."
+   "text": "All are welcome. Join us to prepare our hearts for our Lord’s Nativity. At Parish Hall."
+  },
+  {
+   "date": "2026-12-12",
+   "time": "",
+   "title": "Christmas Carolling at Toa Payoh Bus interchange",
+   "text": "CLVC performs."
+  },
+  {
+   "date": "2026-12-13",
+   "time": "",
+   "title": "Christmas Carolling at Toa Payoh Bus interchange",
+   "text": "CDC performs."
   },
   {
    "date": "2026-12-17",
    "time": "20:00",
    "title": "Breaking of the Word for Advent",
-   "text": "Parish Hall. All are welcome; join us to prepare our hearts for our Lord's Nativity."
+   "text": "All are welcome. Join us to prepare our hearts for our Lord’s Nativity. At Parish Hall."
   },
   {
    "date": "2026-12-27",
    "time": "",
    "title": "Christmas Fiesta 2026",
-   "text": "Volunteers are needed to decorate, host games, welcome guests and serve food. Sign up at tinyurl.com/CFVOL2026."
-  },
-  {
-   "date": "2027-01-05",
-   "time": "",
-   "title": "Keryma 27: Discipleship School for Young Adults",
-   "text": "For young adults aged 18-25. Opening stay-in retreat 5-15 Jan 2027, five weeks of Christian Living on 23 and 30 Jan and 13 and 20 Feb, closing retreat 25 Feb - 1 Mar 2027. Sign up at bit.ly/keryma2027."
+   "text": "Be part of the joy at Christmas Fiesta ‘26 on 27 Dec! Volunteers needed to decorate, host games, welcome guests and serve food and more. Sign up at tinyurl.com/CFVOL2026 or scan the QR code."
   }
  ],
  "bulletin": {
-  "url": "https://drive.google.com/file/d/1hcFNAfVyfC2Q-KWH4rbBPZp17OWAw905/view",
-  "date": "2026-11-29"
+  "url": "https://drive.google.com/file/d/1WiJVxUoEpPH6STTnWsGaStGdPKSE5X6W/view",
+  "date": "2026-12-06"
  },
  "disputes": [],
  "vs_mycatholic": {

@@ -2,9 +2,9 @@
  "id": 13,
  "name": "Church of Our Lady Queen of Peace",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2611271534_2026_11%2029%20-%201st%20Sunday%20of%20Advent.pdf?alt=media&token=80431bd7-c78b-42ba-b5d8-0ee243e84649"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612041713_2026_12%2006%20-%202nd%20Sunday%20of%20Advent.pdf?alt=media&token=4316dadb-7a30-448c-8ba1-556c88717aee"
  ],
- "fetched_at": "2026-11-27T21:03+08:00",
+ "fetched_at": "2026-12-04T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -140,7 +140,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Sacred Heart Devotion"
+   "note": "Sacred Heart Devotion (1st Friday of the month)"
   },
   {
    "d": 5,
@@ -198,8 +198,8 @@
    "type": "Confession",
    "date": "2026-12-15",
    "time": "20:00",
-   "language": "",
-   "location": "Church of Our Lady Queen of Peace",
+   "language": "English",
+   "location": "",
    "title": "Advent Penitential Service",
    "action": "add"
   },
@@ -209,7 +209,7 @@
    "time": "20:00",
    "language": "Mandarin",
    "location": "",
-   "title": "",
+   "title": "Christmas Eve Mass",
    "action": "add"
   },
   {
@@ -218,7 +218,7 @@
    "time": "23:00",
    "language": "English",
    "location": "",
-   "title": "",
+   "title": "Christmas Eve Mass",
    "action": "add"
   },
   {
@@ -227,7 +227,7 @@
    "time": "08:00",
    "language": "Mandarin",
    "location": "",
-   "title": "",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -236,7 +236,7 @@
    "time": "10:00",
    "language": "English",
    "location": "",
-   "title": "",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -245,7 +245,7 @@
    "time": "12:00",
    "language": "English",
    "location": "",
-   "title": "",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -254,7 +254,7 @@
    "time": "17:00",
    "language": "English",
    "location": "",
-   "title": "",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -263,7 +263,7 @@
    "time": "16:00",
    "language": "English",
    "location": "",
-   "title": "",
+   "title": "New Year's Eve Mass",
    "action": "add"
   },
   {
@@ -272,7 +272,7 @@
    "time": "08:00",
    "language": "Mandarin",
    "location": "",
-   "title": "",
+   "title": "New Year's Day Mass",
    "action": "add"
   },
   {
@@ -281,7 +281,7 @@
    "time": "10:00",
    "language": "English",
    "location": "",
-   "title": "",
+   "title": "New Year's Day Mass",
    "action": "add"
   }
  ],
@@ -289,45 +289,44 @@
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [],
+ "notes": [
+  "Silent meditation is held before all weekend Masses during Advent, starting 20 minutes before Mass."
+ ],
  "info": {
-  "adoration": "Adoration Room: 10am to 9pm."
+  "adoration": "Adoration Room is open 10am to 9pm.",
+  "good_to_know": [
+   "Silent meditation is held 20 minutes before all weekend Masses during Advent; come early for meditation in silence and stillness."
+  ]
  },
  "events": [
   {
-   "date": "2026-11-28",
-   "time": "10:00",
-   "title": "Seeds of Growth",
-   "text": "For A-levels/IB students; prayer, sharing, and fellowship. Venue: L8, Catholic Centre, 55 Waterloo Street. Sign up at tinyurl.com/OYPSOGNOV26."
+   "date": "2026-12-09",
+   "time": "",
+   "title": "East District Advent Penitential Services",
+   "text": "9 Dec – Church of the Holy Trinity (10.30am and 8.00pm); 10 Dec – Church of Our Lady of Perpetual Succour (10.30am and 8.00pm); 11 Dec – Church of the Holy Family (10.30am and 8.00pm); 14 Dec – Church of Divine Mercy (8.00pm); 16 Dec – Church of St Stephen (8.00pm)."
   },
   {
-   "date": "2026-12-04",
-   "time": "14:00",
-   "title": "Seeds of Growth",
-   "text": "For A-levels/IB students; prayer, sharing, and fellowship. Venue: L8, Catholic Centre, 55 Waterloo Street. Sign up at tinyurl.com/OYPSOGNOV26."
-  },
-  {
-   "date": "2026-12-05",
-   "time": "09:00",
-   "title": "Our Parish Advent Recollection",
-   "text": "A morning of reflections, prayer and encouragement to prepare for Christ. All are welcome. Venue: House of Mary (2nd floor). Led by Br. Joel Tan. Register via QR Code."
-  },
-  {
-   "date": "2026-12-05",
-   "time": "10:30",
-   "title": "OYP NS Community Outreach",
-   "text": "For National Servicemen (NSFs); fellowship, worship and prayer. Venue: Level 8, Catholic Centre, 55 Waterloo Street. Registration: tinyurl.com/CAYADECOUTREACH."
+   "date": "2026-12-24",
+   "time": "19:30",
+   "title": "Carolling in Mandarin",
+   "text": "Carolling in Mandarin at 7.30pm, followed by Mandarin Mass at 8.00pm."
   },
   {
    "date": "2026-12-24",
    "time": "22:00",
    "title": "Nativity Play (English)",
-   "text": "At Church of Our Lady Queen of Peace."
+   "text": "Nativity Play in English at 10.00pm, followed by English Mass at 11.00pm."
+  },
+  {
+   "date": "2027-01-09",
+   "time": "",
+   "title": "Infant Baptism",
+   "text": "Next scheduled infant baptism is on Saturday, 9 January 2027. Submit the application form with the required documents to the Parish Office by 20 December 2026."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2611271534_2026_11%2029%20-%201st%20Sunday%20of%20Advent.pdf?alt=media&token=80431bd7-c78b-42ba-b5d8-0ee243e84649",
-  "date": "2026-11-27"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612041713_2026_12%2006%20-%202nd%20Sunday%20of%20Advent.pdf?alt=media&token=4316dadb-7a30-448c-8ba1-556c88717aee",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {

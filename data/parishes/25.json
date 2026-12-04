@@ -2,9 +2,9 @@
  "id": 25,
  "name": "St Joseph's Church (Victoria Street)",
  "source_urls": [
-  "https://drive.google.com/file/d/1upR8ruKLOJDHtB5jFORi4TiEoi-hgfHt/view?usp=sharing"
+  "https://drive.google.com/file/d/10bOHoq6b7mk6g1-4UoDawlcO3ik5bWsu/view?usp=sharing"
  ],
- "fetched_at": "2026-11-27T21:05+08:00",
+ "fetched_at": "2026-12-04T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -38,7 +38,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "",
-   "note": "30 minutes before Spanish Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -158,7 +158,17 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "",
-   "note": "Eucharistic Adoration and the Sacred Heart Devotion"
+   "note": ""
+  },
+  {
+   "d": 5,
+   "t": "17:30",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": ""
   },
   {
    "d": 5,
@@ -207,11 +217,15 @@
   "10:00"
  ],
  "notes": [],
- "info": {},
+ "info": {
+  "adoration": "Eucharistic Adoration and the Sacred Heart Devotion are held on Fridays at 5:30pm.",
+  "confession": "Confessions are 45 minutes before Mass. For the Spanish Mass, confessions are 30 minutes before.",
+  "office_hours": "Monday to Friday: 10:00 to 19:30. Public Holidays: 09:00 to 11:00. Saturday: 09:00 to 19:00. Sunday: 09:00 to 19:00."
+ },
  "events": [],
  "bulletin": {
-  "url": "https://drive.google.com/file/d/1upR8ruKLOJDHtB5jFORi4TiEoi-hgfHt/view?usp=sharing",
-  "date": "2026-11-28"
+  "url": "https://drive.google.com/file/d/10bOHoq6b7mk6g1-4UoDawlcO3ik5bWsu/view?usp=sharing",
+  "date": "2026-12-06"
  },
  "disputes": [],
  "vs_mycatholic": {

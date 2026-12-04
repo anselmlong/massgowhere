@@ -2,9 +2,9 @@
  "id": 3,
  "name": "Church of Christ the King",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2611271553_CTK_LEAVEN%20%2029%20Nov%20Final.pdf?alt=media&token=e573e3c3-ef95-4344-a90e-6cd2ae860575"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612041704_CTK_LEAVEN%20%206%20Dec%20Final.pdf?alt=media&token=f89ca374-b5c9-4dcf-b47c-6fddb18983cc"
  ],
- "fetched_at": "2026-11-27T21:02+08:00",
+ "fetched_at": "2026-12-04T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -12,10 +12,30 @@
  "rules": [
   {
    "d": 0,
+   "t": "06:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
    "t": "07:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
+   "t": "08:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -32,10 +52,30 @@
   },
   {
    "d": 0,
+   "t": "09:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
    "t": "10:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
+   "t": "11:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -52,10 +92,32 @@
   },
   {
    "d": 0,
+   "t": "16:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
    "t": "17:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
+   "t": "18:00",
+   "weeks": [
+    4
+   ],
+   "except": [],
+   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -244,13 +306,23 @@
   },
   {
    "d": 6,
+   "t": "16:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 6,
    "t": "17:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": ""
   },
   {
    "d": 6,
@@ -265,13 +337,103 @@
  ],
  "dated": [
   {
+   "type": "Confession",
+   "date": "2026-12-09",
+   "time": "10:30",
+   "language": "English",
+   "location": "Christ the King Church",
+   "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
+   "date": "2026-12-09",
+   "time": "20:00",
+   "language": "English",
+   "location": "Christ the King Church",
+   "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "language": "English",
+   "location": "",
+   "title": "Rosary recitation",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Simbang Gabi Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Vigil Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "23:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Vigil Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "07:00",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of the Nativity of the Lord",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "08:30",
+   "language": "Mandarin",
+   "location": "",
+   "title": "Solemnity of the Nativity of the Lord",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of the Nativity of the Lord",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "11:30",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of the Nativity of the Lord",
+   "action": "add"
+  },
+  {
    "type": "Mass",
    "date": "2026-12-31",
    "time": "18:00",
    "language": "English",
    "location": "",
-   "title": "Vigil Mass for Solemnity of Mary, Mother of God",
-   "action": "cancel"
+   "title": "Vigil Mass for Mary, Mother of God",
+   "action": "add"
   },
   {
    "type": "Mass",
@@ -280,7 +442,16 @@
    "language": "English",
    "location": "",
    "title": "Solemnity of Mary, Mother of God",
-   "action": "cancel"
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "09:00",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
+   "action": "add"
   },
   {
    "type": "Mass",
@@ -290,6 +461,15 @@
    "location": "",
    "title": "No 6pm Mass",
    "action": "cancel"
+  },
+  {
+   "type": "Other",
+   "date": "2027-01-03",
+   "time": "15:00",
+   "language": "English",
+   "location": "",
+   "title": "Infant Baptism",
+   "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
@@ -299,43 +479,49 @@
  ],
  "notes": [],
  "info": {
-  "adoration": "The Adoration Room is open Mon-Sun 7am to 9.30pm; on public holidays 7am to 12 noon.",
-  "confession": "The Sacrament of Reconciliation is available half an hour before all weekend Masses.",
+  "adoration": "Adoration Room: Mon-Sun 7am to 9.30pm; public holidays 7am to 12 noon.",
+  "confession": "Available half hour before all weekend Masses.",
   "devotions": [
-   "Sacred Heart Devotion is held every Friday after the 6pm evening Mass in the Main Church.",
-   "Nightly Rosary is via Zoom at 8.30pm except Tuesdays. Zoom ID: 862 1111 7348, Passcode: nccctk."
+   "Divine Mercy: every Tuesday at 8pm in the Main Church.",
+   "Nightly Rosary: via Zoom at 8.30pm (except Tuesdays).",
+   "Sacred Heart Devotion: every Friday after 6pm evening Mass in the Main Church."
   ],
-  "office_hours": "Parish Office: Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; Public Holidays closed.",
+  "office_hours": "Parish Office: Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; public holidays closed.",
   "good_to_know": [
-   "Address: 2221 Ang Mo Kio Ave 8 S(569809).",
-   "Telephone: 6459 9958.",
-   "Email: christthekingchurch@catholic.org.sg.",
-   "Website: https://www.christtheking.com.sg"
+   "Canteen closed on 13, 20 and 27 December 2026.",
+   "No Legal Clinic session in December 2026; resumes January 2027.",
+   "Mass Intentions for 23 Dec 2026 to 8 Jan 2027 due by 20 Dec 2026."
   ]
  },
  "events": [
   {
+   "date": "2026-12-10",
+   "time": "10:00",
+   "title": "CTK Joyful Seniors",
+   "text": "Sessions for seniors. Organised by FamilyLife Ministry. 10am to 12.30pm."
+  },
+  {
    "date": "2026-12-16",
    "time": "19:30",
-   "title": "Cantata as part of Simbang Gabi",
-   "text": "Cantata as part of Simbang Gabi."
+   "title": "Cantata",
+   "text": "Cantata at 7.30pm."
   },
   {
    "date": "2026-12-24",
    "time": "17:30",
-   "title": "Cantata before Christmas Vigil Mass",
-   "text": "Cantata before Christmas Vigil Mass."
+   "title": "Cantata",
+   "text": "Cantata at 5.30pm."
   },
   {
    "date": "2026-12-24",
    "time": "22:30",
-   "title": "Cantata before Christmas Vigil Mass",
-   "text": "Cantata before Christmas Vigil Mass."
+   "title": "Cantata",
+   "text": "Cantata at 10.30pm."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2611271553_CTK_LEAVEN%20%2029%20Nov%20Final.pdf?alt=media&token=e573e3c3-ef95-4344-a90e-6cd2ae860575",
-  "date": "2026-11-27"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612041704_CTK_LEAVEN%20%206%20Dec%20Final.pdf?alt=media&token=f89ca374-b5c9-4dcf-b47c-6fddb18983cc",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {

@@ -2,9 +2,9 @@
  "id": 20,
  "name": "Church of St Bernadette",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2611271144_01_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%B8%80%E4%B8%BB%E6%97%A5%20%EF%BC%8811%E6%9C%8829%E6%97%A5%EF%BC%89.pdf?alt=media&token=3b7be397-d66e-4804-8886-eef68176abd4"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612041714_02_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%BA%8C%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%886%E6%97%A5%EF%BC%89.pdf?alt=media&token=90ad66c7-44d0-41e3-9d0b-8b64b1da945f"
  ],
- "fetched_at": "2026-11-27T12:32+08:00",
+ "fetched_at": "2026-12-04T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -50,7 +50,7 @@
    "type": "Mass",
    "lang": "Filipino",
    "loc": "",
-   "note": ""
+   "note": "4th Sunday of the month"
   },
   {
    "d": 0,
@@ -63,7 +63,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": ""
+   "note": "1st and 3rd Sunday of the month"
   },
   {
    "d": 0,
@@ -202,42 +202,42 @@
   "09:00"
  ],
  "notes": [],
- "info": {},
+ "info": {
+  "confession": "Advent city-wide penance services at 8pm; at St Bernadette's on 17 December. Indonesian confession on 20 December, after the 3pm Indonesian Mass, in the parish hall.",
+  "devotions": [
+   "O Antiphons: 15 minutes before the Sunday Masses, from 7/8 November to 19/20 December"
+  ],
+  "office_hours": "Mon-Fri 9.30am-6.30pm; Sat 9.30am-7.30pm; Sun 7.30am-7.30pm; closed on public holidays",
+  "good_to_know": [
+   "Canteen: Sundays 8.30am-12pm.",
+   "Media centre (religious goods): Saturdays 5.00pm-7.30pm, Sundays 8.30am-1.00pm; closed on public holidays.",
+   "St Bernadette Exhibition Hall: Tuesdays 4pm-6pm, Saturdays 10am-12pm and 3.30pm-5.30pm, Sundays 9.00am-1.00pm and 3.00pm-5.00pm; closed on public holidays.",
+   "Thrift shop: Thursdays 10.30am-3.00pm, Saturdays 9.00am-4.00pm, and the last Sunday of the month 9.00am-1.00pm."
+  ]
+ },
  "events": [
   {
-   "date": "2026-12-05",
-   "time": "",
-   "title": "Christmas Market at Media Centre",
-   "text": "Buy meaningful Christmas gifts and items at the parish Media Centre. Runs 5–6 December."
-  },
-  {
-   "date": "2026-12-05",
-   "time": "14:00",
-   "title": "Christmas caroling at Great World",
-   "text": "Church choir shares Christmas joy with the wider community."
-  },
-  {
    "date": "2026-12-13",
    "time": "14:00",
-   "title": "Christmas caroling at Great World",
-   "text": "Church choir shares Christmas joy with the wider community."
+   "title": "Christmas Caroling at Great World City",
+   "text": "The parish Christmas caroling choir sings at Great World City at 2.00pm and 3.45pm. Come and support them as they share the joy of Christmas with the wider community."
   },
   {
-   "date": "2026-12-13",
-   "time": "15:45",
-   "title": "Christmas caroling at Great World",
-   "text": "Church choir shares Christmas joy with the wider community."
+   "date": "2026-12-19",
+   "time": "10:00",
+   "title": "Advent Church Cleaning",
+   "text": "10.00am-1.00pm. Help clean the church as we prepare to welcome Christ at Christmas. All are welcome."
   },
   {
    "date": "2027-03-27",
    "time": "",
-   "title": "Adult Confirmation preparation course",
-   "text": "Registration open; preparation for the sacrament on 27 March 2027. Register at https://tinyurl.com/mr3ubjsb."
+   "title": "Adult Confirmation 2027",
+   "text": "Adults who are baptised but not yet confirmed are invited to the preparation course for the sacrament on Saturday 27 March 2027. Sign up at https://tinyurl.com/mr3ubjsb."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2611271144_01_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%B8%80%E4%B8%BB%E6%97%A5%20%EF%BC%8811%E6%9C%8829%E6%97%A5%EF%BC%89.pdf?alt=media&token=3b7be397-d66e-4804-8886-eef68176abd4",
-  "date": "2026-11-27"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612041714_02_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%BA%8C%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%886%E6%97%A5%EF%BC%89.pdf?alt=media&token=90ad66c7-44d0-41e3-9d0b-8b64b1da945f",
+  "date": "2026-12-04"
  },
  "disputes": [],
  "vs_mycatholic": {
