@@ -7326,24 +7326,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-02",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-02",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-19",
 "type": "Mass",
 "t": "20:00",
@@ -10909,7 +10891,7 @@
 "t": "08:00",
 "lang": "Tamil",
 "loc": "Main Church",
-"note": "New Year · Mary, Mother of God"
+"note": "New Year · Mary, the Holy Mother of God"
 },
 {
 "k": "a",
@@ -10918,19 +10900,10 @@
 "t": "10:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "New Year · Mary, Mother of God"
+"note": "New Year · Mary, the Holy Mother of God"
 }
 ],
 "22": [
-{
-"k": "r",
-"date": "2026-12-02",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Triduum Mass by Fr Marcus Chew"
-},
 {
 "k": "r",
 "date": "2026-12-24",
@@ -11061,15 +11034,6 @@
 }
 ],
 "24": [
-{
-"k": "r",
-"date": "2026-12-02",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Chapel Of St Joseph",
-"note": ""
-},
 {
 "k": "r",
 "date": "2026-12-04",
