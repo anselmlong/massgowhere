@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-03",
+"asOf": "2026-12-04",
 "rules": {
 "1": [
 {
@@ -6974,6 +6974,15 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
 "k": "a",
 "date": "2026-12-14",
 "type": "Confession",
@@ -7404,6 +7413,24 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "10:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "5": [
@@ -7538,15 +7565,6 @@
 "date": "2027-01-01",
 "type": "Mass",
 "t": "07:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-03",
-"type": "Mass",
-"t": "12:15",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -8367,15 +8385,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-03",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "07:00",
@@ -8472,15 +8481,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-03",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "a",
@@ -10131,15 +10131,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-03",
-"type": "Adoration",
-"t": "19:45",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "08:00",
@@ -10873,7 +10864,7 @@
 "t": "21:00",
 "lang": "Mandarin",
 "loc": "Main Church",
-"note": "Christmas · Christmas carols start at 8.30pm"
+"note": "Christmas · Christmas carols start at 8.45pm"
 },
 {
 "k": "a",
