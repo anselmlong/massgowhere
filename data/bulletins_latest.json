@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-04T21:01+08:00",
+ "fetchedAt": "2026-12-05T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -25,16 +25,16 @@
   },
   "4": {
    "from": "myCatholicSG",
-   "title": "28/29 November - Vol 48 - 1st Sunday of Advent",
-   "date": "2026-11-28",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2611280915_CDM_Parish%20Bulletin%20Vol2026.48%E2%80%93%2028-29%20Nov_v2.1.pdf?alt=media&token=0c811af3-44a2-4d6b-b8e0-0a4eb0bb9114",
+   "title": "05/06 December 2026 - Vol 49 - 2nd Sunday of Advent",
+   "date": "2026-12-05",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612050919_CDM_Parish%20Bulletin%20Vol2026.49%E2%80%93%205-6%20Dec%20v2.pdf?alt=media&token=dce8f477-d6a3-44cd-891a-8900952c71dd",
    "page": "https://mycatholic.sg/bulletin/divinemercy"
   },
   "5": {
    "from": "myCatholicSG",
-   "title": "First Sunday of Advent",
-   "date": "2026-11-28",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2611280947_English_Bulletin%2029%20Nov.pdf?alt=media&token=a10e591e-7fc8-4730-a4a0-a2056a34c304",
+   "title": "2nd Sunday of Advent",
+   "date": "2026-12-05",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612050646_English_Bulletin%206%20Dec.pdf?alt=media&token=1d8f9e5f-8b9c-4a23-adb1-7a6a7c07940b",
    "page": "https://mycatholic.sg/bulletin/holycross"
   },
   "6": {
@@ -81,9 +81,9 @@
   },
   "12": {
    "from": "myCatholicSG",
-   "title": "OLPS Weekly Bulletin 29 Nov 2026",
-   "date": "2026-11-28",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2611280906_1st_Sunday%20of%20Advent%2029%20Nov%202026.pdf?alt=media&token=6f3e65b6-e03f-4570-8b5a-6d46e893ad1c",
+   "title": "OLPS Weekly Bulletin 6 Dec 2026",
+   "date": "2026-12-05",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612050909_2nd_Sunday%20of%20Advent%20%206%20Dec%202026.pdf?alt=media&token=db5eff7e-e0a7-4538-9792-2c35e859e5f9",
    "page": "https://mycatholic.sg/bulletin/perpertualsuccour"
   },
   "13": {
@@ -188,8 +188,8 @@
   "27": {
    "from": "website",
    "title": "",
-   "date": "2026-11-29",
-   "url": "https://sh1.sendinblue.com/mk/sc/PwA0LmFrd2ZLtNm4W-3UoLylYqBabqDmWhqLvz23jkF5I7wBLrIrtpBR9aqJ0WZ3MUdB2O8FdzHUxd0pdSPE6ZDzXbKgQD0?t=1795791220616",
+   "date": "2026-12-06",
+   "url": "https://sh1.sendinblue.com/mk/sc/jSxRVnt0fgcr1dsNYwDEgNv6QEGy3RYa1TYWZm0J2LnMTsI0xhMdm6sZd6nvhmSqrwnJ7Uj-_GJureXGgQJMXTD5RsZWKg4?t=1796442040545",
    "page": "https://stmichael.catholic.sg/bulletins/"
   },
   "28": {

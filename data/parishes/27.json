@@ -2,9 +2,9 @@
  "id": 27,
  "name": "Church of St Michael",
  "source_urls": [
-  "https://sh1.sendinblue.com/mk/sc/PwA0LmFrd2ZLtNm4W-3UoLylYqBabqDmWhqLvz23jkF5I7wBLrIrtpBR9aqJ0WZ3MUdB2O8FdzHUxd0pdSPE6ZDzXbKgQD0?t=1795791220616"
+  "https://sh1.sendinblue.com/mk/sc/jSxRVnt0fgcr1dsNYwDEgNv6QEGy3RYa1TYWZm0J2LnMTsI0xhMdm6sZd6nvhmSqrwnJ7Uj-_GJureXGgQJMXTD5RsZWKg4?t=1796442040545"
  ],
- "fetched_at": "2026-11-28T12:32+08:00",
+ "fetched_at": "2026-12-05T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -208,21 +208,84 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Anticipatory Mass for Sunday"
+   "note": "Anticipated Sunday Mass"
   }
  ],
  "dated": [
   {
-   "type": "Adoration",
-   "date": "2026-12-04",
-   "time": "19:00",
+   "type": "Confession",
+   "date": "2026-12-11",
+   "time": "20:00",
    "language": "English",
-   "location": "Worship Hall",
-   "title": "Holy Hour: Hope in Christ",
+   "location": "Church of St Michael",
+   "title": "City District Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Other",
+   "date": "2026-12-24",
+   "time": "19:30",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Caroling",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Family Mass",
+   "action": "add"
+  },
+  {
+   "type": "Other",
+   "date": "2026-12-24",
+   "time": "22:30",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Caroling",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "23:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "07:45",
+   "language": "Mandarin",
+   "location": "",
+   "title": "Christmas Day Mass (Mandarin)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "09:30",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "11:30",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
    "action": "add"
   }
  ],
- "no_weekday_mass_on_public_holidays": true,
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "07:30"
  ],
@@ -231,63 +294,46 @@
  ],
  "info": {
   "confession": "30 minutes before the weekend Masses: Saturdays 5pm; Sundays 9am, 11am and 5pm.",
-  "devotions": [
-   "Chaplet of Divine Mercy: Tuesdays after the 6pm Mass, Worship Hall"
+  "good_to_know": [
+   "Church of St Michael, 17 St Michael's Road, Singapore 327976.",
+   "Parish contact: 6291 9272, csm.secretariat@catholic.org.sg."
   ]
  },
  "events": [
   {
-   "date": "2026-12-02",
-   "time": "09:00",
-   "title": "CSM Workout & Breakfast",
-   "text": "At Church of St Michael, 9am to 11am, with KWSC @ St. George. Open to older adults above 60 staying in St. George's and St. Michael's estate."
-  },
-  {
-   "date": "2026-12-03",
-   "time": "20:00",
-   "title": "RCIA session: The Call to Love (Marriage and the Priesthood)",
-   "text": "At St Michael's Room in CSM, 8pm. An open invitation to any Catholic who wants to rediscover the faith; just drop by."
-  },
-  {
    "date": "2026-12-10",
    "time": "20:00",
-   "title": "RCIA session: Catholicism and Christianity",
-   "text": "At St Michael's Room in CSM, 8pm. An open invitation to any Catholic who wants to rediscover the faith; just drop by."
-  },
-  {
-   "date": "2026-12-16",
-   "time": "09:00",
-   "title": "CSM Workout & Breakfast",
-   "text": "At Church of St Michael, 9am to 11am, with KWSC @ St. George. Open to older adults above 60 staying in St. George's and St. Michael's estate."
+   "title": "RCIA: Catholicism and Christianity",
+   "text": "St Michael's Room, Church of St Michael, 8pm. An open invitation to any Catholic who wants to rediscover the faith — just drop by."
   },
   {
    "date": "2026-12-17",
    "time": "20:00",
-   "title": "RCIA session: The Communion of Saints",
-   "text": "At St Michael's Room in CSM, 8pm. An open invitation to any Catholic who wants to rediscover the faith; just drop by."
+   "title": "RCIA: The Communion of Saints",
+   "text": "St Michael's Room, Church of St Michael, 8pm. An open invitation to any Catholic who wants to rediscover the faith — just drop by."
   },
   {
-   "date": "2026-12-30",
-   "time": "09:00",
-   "title": "CSM Workout & Breakfast",
-   "text": "At Church of St Michael, 9am to 11am, with KWSC @ St. George. Open to older adults above 60 staying in St. George's and St. Michael's estate."
+   "date": "2026-12-19",
+   "time": "20:00",
+   "title": "Encounter: Praise and Worship — 'Come, Lord!'",
+   "text": "Worship Hall, 8pm. An evening of praise and worship for the parish."
   },
   {
    "date": "2027-01-16",
    "time": "09:00",
-   "title": "Lead Like Jesus (session 1)",
-   "text": "At Agape Village, 9am to 5.30pm. A foundational leadership module on heart-centred, servant leadership grounded in the teachings of Jesus Christ. Register at www.catholicleader.sg."
+   "title": "Lead Like Jesus (session 1 of 2)",
+   "text": "Agape Village, 9am-5.30pm. A leadership module on heart-centred, servant leadership; register at www.catholicleader.sg. Second session on 23 Jan 2027."
   },
   {
    "date": "2027-01-23",
    "time": "09:00",
-   "title": "Lead Like Jesus (session 2)",
-   "text": "At Agape Village, 9am to 5.30pm. A foundational leadership module on heart-centred, servant leadership grounded in the teachings of Jesus Christ. Register at www.catholicleader.sg."
+   "title": "Lead Like Jesus (session 2 of 2)",
+   "text": "Agape Village, 9am-5.30pm. Second session of the leadership module; register at www.catholicleader.sg."
   }
  ],
  "bulletin": {
-  "url": "https://sh1.sendinblue.com/mk/sc/PwA0LmFrd2ZLtNm4W-3UoLylYqBabqDmWhqLvz23jkF5I7wBLrIrtpBR9aqJ0WZ3MUdB2O8FdzHUxd0pdSPE6ZDzXbKgQD0?t=1795791220616",
-  "date": "2026-11-29"
+  "url": "https://sh1.sendinblue.com/mk/sc/jSxRVnt0fgcr1dsNYwDEgNv6QEGy3RYa1TYWZm0J2LnMTsI0xhMdm6sZd6nvhmSqrwnJ7Uj-_GJureXGgQJMXTD5RsZWKg4?t=1796442040545",
+  "date": "2026-12-06"
  },
  "disputes": [],
  "vs_mycatholic": {
