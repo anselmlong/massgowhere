@@ -2,9 +2,9 @@
  "id": 1,
  "name": "Blessed Sacrament Church",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611290902_Spotlight_Dec%2026.pdf?alt=media&token=328a3480-27e7-4f61-a06f-712b6ac65393"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612061143_CHURCH_BULLETIN%20%206%20Dec%20-12%20Dec%202026.pdf?alt=media&token=cda6ca8d-3973-43bc-9edf-dcbecbe0752b"
  ],
- "fetched_at": "2026-11-29T12:32+08:00",
+ "fetched_at": "2026-12-06T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -16,7 +16,7 @@
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "Mandarin",
+   "lang": "Chinese",
    "loc": "",
    "note": ""
   },
@@ -48,7 +48,7 @@
    ],
    "except": [],
    "type": "Mass",
-   "lang": "Bahasa Indonesia",
+   "lang": "Indonesian",
    "loc": "",
    "note": ""
   },
@@ -237,11 +237,67 @@
    "note": ""
   },
   {
+   "d": 5,
+   "t": "19:00",
+   "weeks": [
+    1
+   ],
+   "except": [],
+   "type": "Adoration",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 5,
+   "t": "19:45",
+   "weeks": [
+    2
+   ],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 5,
+   "t": "20:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
    "d": 6,
    "t": "08:30",
    "weeks": [],
    "except": [],
    "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 6,
+   "t": "09:00",
+   "weeks": [
+    1
+   ],
+   "except": [],
+   "type": "Adoration",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 6,
+   "t": "17:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -269,37 +325,37 @@
    "note": ""
   }
  ],
- "dated": [
+ "dated": [],
+ "no_weekday_mass_on_public_holidays": false,
+ "public_holiday_masses": [],
+ "notes": [],
+ "info": {
+  "confession": "Confession is available 15 minutes before Masses.",
+  "office_hours": "Parish Office: Tel: 64740582 | Opening Hours: 10am-6pm"
+ },
+ "events": [
   {
-   "type": "Adoration",
-   "date": "2026-12-08",
-   "time": "11:30",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of the Immaculate Conception",
-   "action": "add"
+   "date": "2026-12-06",
+   "time": "00:00",
+   "title": "交流坊：携手同心 迎主圣诞 (线上平台)",
+   "text": "After Mass on 6 Dec, join the workshop at Damien Hall. Enjoy breakfast and fellowship as we prepare for Christmas."
+  },
+  {
+   "date": "2026-12-12",
+   "time": "13:30",
+   "title": "Feast of Our Lady of Guadalupe at Church of Our Lady of Lourdes",
+   "text": "Pro-Life Rosary at 1:30pm, followed by Mass at 2:00pm. Healing Prayer and Blessing of Pregnant Women after Mass."
+  },
+  {
+   "date": "2027-01-16",
+   "time": "15:00",
+   "title": "Chinese Children's Catechism Class at Holy Cross Church",
+   "text": "Starts 16 Jan 2027, every Saturday 3pm-4:15pm, in person or via Zoom. Registration: 谢瑞云 85012959, 李玉华 81136087, email chc.secretariat@catholic.org.sg. No fee (donations welcome)."
   }
  ],
- "no_weekday_mass_on_public_holidays": true,
- "public_holiday_masses": [
-  "08:30"
- ],
- "notes": [
-  "Weekday Mass schedule changes on public holidays."
- ],
- "info": {
-  "office_hours": "10am-6pm, Lunch Hours 1pm-2pm",
-  "good_to_know": [
-   "Infant Baptism: Every 2nd Sunday of the month @5.30pm Mass. For schedule of next baptism for children please contact Parish Office.",
-   "Anointing of the Sick: Please make an appointment with the Secretariat for a priest to minister.",
-   "Holy Matrimony: Couples must inform the Priest at least 6 months before booking the Church for the Wedding Mass/Service.",
-   "Adult Baptism or Confirmation: Please contact rcia.bsc@gmail.com for more information."
-  ]
- },
- "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611290902_Spotlight_Dec%2026.pdf?alt=media&token=328a3480-27e7-4f61-a06f-712b6ac65393",
-  "date": "2026-11-29"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612061143_CHURCH_BULLETIN%20%206%20Dec%20-12%20Dec%202026.pdf?alt=media&token=cda6ca8d-3973-43bc-9edf-dcbecbe0752b",
+  "date": "2026-12-06"
  },
  "disputes": [],
  "vs_mycatholic": {

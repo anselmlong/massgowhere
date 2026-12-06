@@ -1,12 +1,13 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-05T21:01+08:00",
+ "fetchedAt": "2026-12-06T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
-   "title": "29th Nov - 5th Dec 2026",
-   "date": "2026-11-29",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2611290902_Spotlight_Dec%2026.pdf?alt=media&token=328a3480-27e7-4f61-a06f-712b6ac65393",
+   "title": "6th Dec - 12 Dec 2026",
+   "date": "2026-12-06",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612061143_CHURCH_BULLETIN%20%206%20Dec%20-12%20Dec%202026.pdf?alt=media&token=cda6ca8d-3973-43bc-9edf-dcbecbe0752b",
+   "for": "2012-12-06",
    "page": "https://mycatholic.sg/bulletin/blessedsacrament"
   },
   "2": {
@@ -60,9 +61,9 @@
   },
   "9": {
    "from": "myCatholicSG",
-   "title": "49. 2nd Sunday of Advent - 06 Dec 2026",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612041451_2nd_Sun%20of%20Advent%206Dec2026.pdf?alt=media&token=962e7a99-0291-420c-8f3b-921227729551",
+   "title": "49. 2nd Sun of Advent 6 Dec 2026",
+   "date": "2026-12-06",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612060932_2nd_Sun%20of%20Advent%206Dec2026.pdf?alt=media&token=a670f4a2-16a8-40f8-aa91-2e44ecc1de39",
    "page": "https://mycatholic.sg/bulletin/immaculateheartofmary"
   },
   "10": {

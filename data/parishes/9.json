@@ -2,9 +2,9 @@
  "id": 9,
  "name": "Church of the Immaculate Heart of Mary",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612041451_2nd_Sun%20of%20Advent%206Dec2026.pdf?alt=media&token=962e7a99-0291-420c-8f3b-921227729551"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612060932_2nd_Sun%20of%20Advent%206Dec2026.pdf?alt=media&token=a670f4a2-16a8-40f8-aa91-2e44ecc1de39"
  ],
- "fetched_at": "2026-12-04T21:02+08:00",
+ "fetched_at": "2026-12-06T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -171,7 +171,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion after Mass"
+   "note": "Novena Devotion after Mass."
   },
   {
    "d": 6,
@@ -181,7 +181,7 @@
    "type": "Mass",
    "lang": "Mandarin",
    "loc": "",
-   "note": "Anticipatory Mass"
+   "note": "Anticipatory Mass."
   },
   {
    "d": 6,
@@ -191,7 +191,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Anticipatory Mass"
+   "note": "Anticipatory Mass."
   }
  ],
  "dated": [],
@@ -199,30 +199,21 @@
  "public_holiday_masses": [],
  "notes": [],
  "info": {
-  "confession": "Walk-in confession available.",
+  "confession": "Walk-in confession is available.",
+  "devotions": [
+   "Novena Devotion after the Saturday 7:00 am Mass."
+  ],
   "good_to_know": [
    "Address: 24 Highland Road, Singapore 549115.",
-   "Phone: 6288 9140. Email: info@ihm.sg.",
+   "Phone: 6288 9140.",
+   "Email: info@ihm.sg.",
    "Website: https://ihm.sg."
   ]
  },
- "events": [
-  {
-   "date": "2027-02-27",
-   "time": "",
-   "title": "Infant Baptism Briefing",
-   "text": "Briefing for Infant Baptism."
-  },
-  {
-   "date": "2027-03-06",
-   "time": "",
-   "title": "Infant Baptism Day",
-   "text": "Infant Baptism Day."
-  }
- ],
+ "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612041451_2nd_Sun%20of%20Advent%206Dec2026.pdf?alt=media&token=962e7a99-0291-420c-8f3b-921227729551",
-  "date": "2026-12-04"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612060932_2nd_Sun%20of%20Advent%206Dec2026.pdf?alt=media&token=a670f4a2-16a8-40f8-aa91-2e44ecc1de39",
+  "date": "2026-12-06"
  },
  "disputes": [],
  "vs_mycatholic": {
