@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-04",
+"asOf": "2026-12-05",
 "rules": {
 "1": [
 {
@@ -7281,27 +7281,9 @@
 },
 {
 "k": "a",
-"date": "2026-12-04",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-11",
 "type": "Mass",
 "t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-04",
-"type": "Mass",
-"t": "18:15",
 "lang": "English",
 "loc": "Chapel",
 "note": ""
@@ -7579,15 +7561,6 @@
 "note": ""
 },
 {
-"k": "a",
-"date": "2026-12-04",
-"type": "Adoration",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
 "k": "r",
 "date": "2027-01-07",
 "type": "Mass",
@@ -7655,24 +7628,6 @@
 {
 "k": "r",
 "date": "2027-01-01",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-04",
-"type": "Adoration",
-"t": "09:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-04",
 "type": "Mass",
 "t": "18:30",
 "lang": "English",
@@ -7849,15 +7804,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Pre-Mass Carolling 5.00pm"
-},
-{
-"k": "a",
-"date": "2026-12-04",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "a",
@@ -8376,15 +8322,6 @@
 "7": [
 {
 "k": "r",
-"date": "2026-12-04",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "CHAPEL",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "07:00",
@@ -8418,15 +8355,6 @@
 "lang": "English",
 "loc": "CHAPEL",
 "note": ""
-},
-{
-"k": "o",
-"date": "2026-12-04",
-"type": "Mass",
-"t": "19:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Mass followed by Parish Holy Hour"
 },
 {
 "k": "o",
@@ -8978,15 +8906,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-04",
-"type": "Confession",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Every Friday from 730pm to 830pm."
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Confession",
 "t": "19:30",
@@ -8997,15 +8916,6 @@
 {
 "k": "r",
 "date": "2027-01-01",
-"type": "Adoration",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Exposition of the Blessed Sacrament from 7.30pm to 8.30pm. Concurrent with Confession."
-},
-{
-"k": "r",
-"date": "2026-12-04",
 "type": "Adoration",
 "t": "19:30",
 "lang": "English",
@@ -9108,15 +9018,6 @@
 "type": "Mass",
 "t": "15:00",
 "lang": "Vietnamese",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-04",
-"type": "Confession",
-"t": "19:30",
-"lang": "English",
 "loc": "Main Church",
 "note": ""
 },
@@ -11027,15 +10928,6 @@
 "24": [
 {
 "k": "r",
-"date": "2026-12-04",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-17",
 "type": "Adoration",
 "t": "20:00",
@@ -11990,6 +11882,15 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year"
+},
+{
+"k": "a",
+"date": "2026-12-21",
+"type": "Mass",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Simbang Gabi"
 }
 ],
 "32": [
