@@ -2,9 +2,9 @@
  "id": 30,
  "name": "Church of St Vincent de Paul",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2611281811_1ST_SUNDAY%20OF%20ADVENT%20-%2029%20November%202026.pdf?alt=media&token=1d8b71ed-475d-435c-8348-2ab2512ebb1e"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612071106_2ND_SUNDAY%20OF%20ADVENT%20-%206%20December%202026.pdf?alt=media&token=3512de41-0578-4ac0-99fb-2598716905d8"
  ],
- "fetched_at": "2026-11-28T21:02+08:00",
+ "fetched_at": "2026-12-07T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -50,7 +50,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": "Indonesian Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -70,7 +70,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 1,
@@ -90,7 +90,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
-   "note": "Liturgy of the Hours (Divine Office)"
+   "note": ""
   },
   {
    "d": 1,
@@ -100,7 +100,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 1,
@@ -120,7 +120,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 2,
@@ -140,7 +140,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
-   "note": "Liturgy of the Hours (Divine Office)"
+   "note": ""
   },
   {
    "d": 2,
@@ -150,7 +150,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 2,
@@ -170,7 +170,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 3,
@@ -190,7 +190,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
-   "note": "Liturgy of the Hours (Divine Office)"
+   "note": ""
   },
   {
    "d": 3,
@@ -200,7 +200,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
-   "note": "Divine Mercy"
+   "note": ""
   },
   {
    "d": 3,
@@ -210,7 +210,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 3,
@@ -230,7 +230,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 4,
@@ -250,7 +250,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
-   "note": "Liturgy of the Hours (Divine Office)"
+   "note": ""
   },
   {
    "d": 4,
@@ -260,7 +260,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 4,
@@ -280,7 +280,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 5,
@@ -300,7 +300,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
-   "note": "Liturgy of the Hours (Divine Office)"
+   "note": ""
   },
   {
    "d": 5,
@@ -310,7 +310,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 5,
@@ -330,7 +330,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 6,
@@ -350,7 +350,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Rosary"
+   "note": ""
   },
   {
    "d": 6,
@@ -368,52 +368,20 @@
  "public_holiday_masses": [],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room open every day from 7am to 6pm. Closed on public holidays.",
-  "confession": "30 minutes before to 10 minutes before Mass, weekend Masses only.",
-  "devotions": [
-   "Rosary: Monday-Saturday 6.15am and 5.30pm.",
-   "Rosary: Sundays 30 minutes before Mass.",
-   "Divine Mercy: Wednesdays 5pm in St Faustina Room.",
-   "Sacred Heart of Jesus: Fridays after the 6pm Mass.",
-   "Liturgy of the Hours (Divine Office): Monday-Friday 7.45am in St Faustina Room."
-  ],
-  "office_hours": "Weekdays 9am-6pm; Saturday 9am-12pm and 5pm-6pm; Sunday 8am-12pm and 5pm-6pm; closed on public holidays.",
-  "good_to_know": [
-   "Carpark gate at Jalan Resak closes immediately after Mass; exit via the autogate to Yio Chu Kang Road.",
-   "Do not park in front of the priests' parking lots.",
-   "Alternative parking: Yio Chu Kang Road between Lamppost 156 and 166 on Saturdays 6pm-7.15pm; Jalan Kelulut between Lamppost 4 and 9 on Sundays 9am-12.15pm; HDB carparks at Blk 988 Buangkok Green opposite Esso are free on Sundays and public ",
-   "Strictly no parking along 1 to 19 Jalan Jarak."
-  ]
+  "adoration": "Adoration Room open every day from 7am to 6pm; closed on Public Holidays.",
+  "confession": "Confession: 30 mins before to 10 mins before Mass (weekend Masses only)."
  },
  "events": [
   {
    "date": "2026-12-17",
-   "time": "09:30",
+   "time": "",
    "title": "Church Cleaning Day",
-   "text": "Help the SVDP Laudato Si' Ministry prepare the church for Christmas; volunteers are welcome to come to the church from 9.30am to 11.30am."
-  },
-  {
-   "date": "2026-12-17",
-   "time": "19:30",
-   "title": "Go Deeper Evening Talk with Fr Laurence Freeman OSB",
-   "text": "Discover Christian meditation with Fr Laurence Freeman OSB at the Church of Our Lady Queen of Peace, 7.30pm-9.30pm. Organised by the World Community for Christian Meditation (Singapore); register via the QR code or wccmsingapore.org."
-  },
-  {
-   "date": "2026-12-18",
-   "time": "09:00",
-   "title": "Go Deeper Retreat (Day 1)",
-   "text": "Non-staying Christian meditation retreat with Fr Laurence Freeman OSB at La Salle House, St Patrick's School, 9am-4pm. Register via the QR code or wccmsingapore.org."
-  },
-  {
-   "date": "2026-12-19",
-   "time": "09:00",
-   "title": "Go Deeper Retreat (Day 2)",
-   "text": "Non-staying Christian meditation retreat with Fr Laurence Freeman OSB at La Salle House, St Patrick's School, 9am-4pm. Register via the QR code or wccmsingapore.org."
+   "text": "09:00-11:30"
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2611281811_1ST_SUNDAY%20OF%20ADVENT%20-%2029%20November%202026.pdf?alt=media&token=1d8b71ed-475d-435c-8348-2ab2512ebb1e",
-  "date": "2026-11-28"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612071106_2ND_SUNDAY%20OF%20ADVENT%20-%206%20December%202026.pdf?alt=media&token=3512de41-0578-4ac0-99fb-2598716905d8",
+  "date": "2026-12-07"
  },
  "disputes": [],
  "vs_mycatholic": {
