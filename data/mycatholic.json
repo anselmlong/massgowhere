@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-05",
+"asOf": "2026-12-09",
 "rules": {
 "1": [
 {
@@ -6605,7 +6605,7 @@
 "t": "23:59",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas · Christmas Midnight Mass"
+"note": "Christmas Midnight Mass"
 },
 {
 "k": "a",
@@ -9220,15 +9220,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "o",
-"date": "2026-12-07",
-"type": "Confession",
-"t": "19:45",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 }
 ],
 "12": [
@@ -9591,6 +9582,15 @@
 "lang": "English / Tagalog",
 "loc": "Main Church",
 "note": "Simbang Gabi"
+},
+{
+"k": "a",
+"date": "2027-03-10",
+"type": "Mass",
+"t": "08:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "13": [
@@ -11694,10 +11694,10 @@
 "k": "a",
 "date": "2027-01-01",
 "type": "Mass",
-"t": "10:00",
+"t": "08:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Mary, The Holy Mother of God"
+"note": "Mary, the Holy Mother of God"
 }
 ],
 "28": [
