@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-09T12:31+08:00",
+ "fetchedAt": "2026-12-10T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -117,9 +117,9 @@
   },
   "17": {
    "from": "myCatholicSG",
-   "title": "Bulletin 6th December till 12th December 2026",
-   "date": "2026-12-03",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612031750_1._Novena%206%20December%20%20to%2012%20December%20EVAN.pdf?alt=media&token=d12cf049-34bd-43a0-a795-ee31e0bb6130",
+   "title": "Bulletin 13th December till 19th December 2026",
+   "date": "2026-12-09",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612091626_2._Novena%2013%20December%20%20to%2019%20December%20ROSE.pdf?alt=media&token=530aacff-ff0f-431d-a93f-9628d2439db6",
    "page": "https://mycatholic.sg/bulletin/novena"
   },
   "18": {
@@ -138,9 +138,9 @@
   },
   "20": {
    "from": "myCatholicSG",
-   "title": "堂区周报 2026年12月6日 - 2026年12月12日",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612041714_02_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%BA%8C%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%886%E6%97%A5%EF%BC%89.pdf?alt=media&token=90ad66c7-44d0-41e3-9d0b-8b64b1da945f",
+   "title": "堂区周报 2026年12月13日 - 2026年12月19日",
+   "date": "2026-12-09",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612091632_03_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%B8%89%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%8813%E6%97%A5%EF%BC%89%20(1).pdf?alt=media&token=b244b4a2-2203-4443-95c6-39814b96a847",
    "page": "https://mycatholic.sg/bulletin/stbernadette"
   },
   "21": {
