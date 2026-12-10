@@ -8358,24 +8358,6 @@
 },
 {
 "k": "o",
-"date": "2026-12-08",
-"type": "Confession",
-"t": "10:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-12-08",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "17:00",
@@ -8638,15 +8620,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas · Christmas 2026"
-},
-{
-"k": "a",
-"date": "2026-12-08",
-"type": "Devotion",
-"t": "12:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Hour of Grace: Prayer & Reflection"
 },
 {
 "k": "a",
@@ -11121,15 +11094,6 @@
 "26": [
 {
 "k": "r",
-"date": "2026-12-08",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "18:30",
@@ -11217,24 +11181,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Mass followed by prayer and reflection as we build our Nativity Crib @ Piazza"
-},
-{
-"k": "a",
-"date": "2026-12-08",
-"type": "Adoration",
-"t": "11:15",
-"lang": "English",
-"loc": "Main Church",
-"note": "Observing the Hour of Grace on Feast of the Immaculate Conception"
-},
-{
-"k": "a",
-"date": "2026-12-08",
-"type": "Mass",
-"t": "17:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Invitation to Celebrate Diaconate Ordination of Friar Marvin Voo, OFM"
 },
 {
 "k": "a",
