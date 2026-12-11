@@ -2,9 +2,9 @@
  "id": 13,
  "name": "Church of Our Lady Queen of Peace",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612041713_2026_12%2006%20-%202nd%20Sunday%20of%20Advent.pdf?alt=media&token=4316dadb-7a30-448c-8ba1-556c88717aee"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612111214_2026_12%2013%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=b699387b-473d-4f0f-ab6c-db341e862fb9"
  ],
- "fetched_at": "2026-12-04T21:01+08:00",
+ "fetched_at": "2026-12-11T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -140,7 +140,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Sacred Heart Devotion (1st Friday of the month)"
+   "note": "Sacred Heart Devotion; also held after the evening Mass"
   },
   {
    "d": 5,
@@ -161,6 +161,18 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 5,
+   "t": "18:30",
+   "weeks": [
+    -1
+   ],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Divine Mercy Chaplet, recited after the 6.30pm Mass"
   },
   {
    "d": 6,
@@ -200,7 +212,16 @@
    "time": "20:00",
    "language": "English",
    "location": "",
-   "title": "Advent Penitential Service",
+   "title": "Advent Penitential Service (East District)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Simbang Gabi (Christmas caroling from 7.30pm)",
    "action": "add"
   },
   {
@@ -209,7 +230,7 @@
    "time": "20:00",
    "language": "Mandarin",
    "location": "",
-   "title": "Christmas Eve Mass",
+   "title": "Christmas Eve Mass (Mandarin caroling from 7.30pm)",
    "action": "add"
   },
   {
@@ -218,7 +239,7 @@
    "time": "23:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Eve Mass",
+   "title": "Christmas Eve Midnight Mass (Nativity Play at 10pm)",
    "action": "add"
   },
   {
@@ -272,7 +293,7 @@
    "time": "08:00",
    "language": "Mandarin",
    "location": "",
-   "title": "New Year's Day Mass",
+   "title": "New Year's Day Mass (Mary, Mother of God)",
    "action": "add"
   },
   {
@@ -281,7 +302,7 @@
    "time": "10:00",
    "language": "English",
    "location": "",
-   "title": "New Year's Day Mass",
+   "title": "New Year's Day Mass (Mary, Mother of God)",
    "action": "add"
   }
  ],
@@ -289,44 +310,37 @@
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [
-  "Silent meditation is held before all weekend Masses during Advent, starting 20 minutes before Mass."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Adoration Room is open 10am to 9pm.",
+  "adoration": "Adoration Room open 10am to 9pm.",
+  "devotions": [
+   "Novena Devotion: Saturdays 4.15pm",
+   "Sacred Heart Devotion: 1st Friday of the month at 12.00 noon and after the evening Mass",
+   "Divine Mercy Chaplet: recited after the 6.30pm Mass on the last Friday of the month",
+   "Silent Meditation: 20 minutes before all weekend Masses during Advent"
+  ],
   "good_to_know": [
-   "Silent meditation is held 20 minutes before all weekend Masses during Advent; come early for meditation in silence and stillness."
+   "Wedding arrangements should be made at least 12 months in advance; email admin@queenofpeace.sg.",
+   "Funeral Prayer Hall booking: WhatsApp 88493008, text only, no phone calls."
   ]
  },
  "events": [
   {
-   "date": "2026-12-09",
+   "date": "2027-01-05",
    "time": "",
-   "title": "East District Advent Penitential Services",
-   "text": "9 Dec – Church of the Holy Trinity (10.30am and 8.00pm); 10 Dec – Church of Our Lady of Perpetual Succour (10.30am and 8.00pm); 11 Dec – Church of the Holy Family (10.30am and 8.00pm); 14 Dec – Church of Divine Mercy (8.00pm); 16 Dec – Church of St Stephen (8.00pm)."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "19:30",
-   "title": "Carolling in Mandarin",
-   "text": "Carolling in Mandarin at 7.30pm, followed by Mandarin Mass at 8.00pm."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "22:00",
-   "title": "Nativity Play (English)",
-   "text": "Nativity Play in English at 10.00pm, followed by English Mass at 11.00pm."
+   "title": "Kerygma School 2027 – Opening Retreat",
+   "text": "Opening retreat 5–15 Jan 2027, then stay-out Weeks of Christian Living with full-day Saturday formations on 23, 30 Jan and 13, 20 Feb, and a closing retreat 25 Feb–1 Mar 2027. For ages 18–25; fee $381.50; register at bit.ly/kerygma2027."
   },
   {
    "date": "2027-01-09",
    "time": "",
    "title": "Infant Baptism",
-   "text": "Next scheduled infant baptism is on Saturday, 9 January 2027. Submit the application form with the required documents to the Parish Office by 20 December 2026."
+   "text": "Next scheduled infant baptism. Submit the application form with the required documents to the Parish Office by 20 December 2026."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612041713_2026_12%2006%20-%202nd%20Sunday%20of%20Advent.pdf?alt=media&token=4316dadb-7a30-448c-8ba1-556c88717aee",
-  "date": "2026-12-04"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612111214_2026_12%2013%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=b699387b-473d-4f0f-ab6c-db341e862fb9",
+  "date": "2026-12-11"
  },
  "disputes": [],
  "vs_mycatholic": {

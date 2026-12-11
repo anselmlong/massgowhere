@@ -2,9 +2,9 @@
  "id": 19,
  "name": "Church of St Anthony",
  "source_urls": [
-  "https://saint-anthony.org/wp-content/uploads/2026/12/Voice-2026_12_06.pdf"
+  "https://saint-anthony.org/wp-content/uploads/2026/12/Voice-2026_12_13.pdf"
  ],
- "fetched_at": "2026-12-04T12:32+08:00",
+ "fetched_at": "2026-12-11T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -80,7 +80,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "St Agnes Room",
-   "note": ""
+   "note": "Divine Mercy Devotion"
   },
   {
    "d": 3,
@@ -138,15 +138,6 @@
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-05",
-   "time": "19:30",
-   "language": "Malayalam",
-   "location": "",
-   "title": "Malayalam Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
    "date": "2026-12-12",
    "time": "19:30",
    "language": "Tamil",
@@ -168,8 +159,8 @@
    "date": "2026-12-15",
    "time": "20:00",
    "language": "English",
-   "location": "Church of St Anthony",
-   "title": "North District Advent Penitential Service – Reconciliation Service",
+   "location": "",
+   "title": "Advent Penitential Service (Reconciliation)",
    "action": "add"
   },
   {
@@ -180,6 +171,15 @@
    "location": "",
    "title": "Simbang Gabi Tagalog Mass",
    "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-02",
+   "time": "19:30",
+   "language": "Malayalam",
+   "location": "",
+   "title": "Malayalam Mass",
+   "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
@@ -189,16 +189,17 @@
   "confession": "15 minutes before every Mass.",
   "devotions": [
    "Devotion to St Anthony: Tuesdays after the 6.30pm Mass",
-   "Devotion to the Sacred Heart of Jesus: First Fridays after the 6.30pm Mass",
-   "Divine Mercy Devotion: Fridays 6pm (except first Friday) and Sundays 5pm",
-   "Devotion at St Agnes Room: 1st Tuesday of the month, 8pm"
+   "Devotion to the Sacred Heart of Jesus: First Friday after the 6.30pm Mass"
   ],
-  "office_hours": "Monday to Saturday 9am-5pm; Sunday 9am-1pm; closed on public holidays."
+  "office_hours": "Monday to Saturday 9am-5pm; Sunday 9am-1pm; closed on public holidays.",
+  "good_to_know": [
+   "Address: 25 Woodlands Ave 1, Singapore 739064."
+  ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://saint-anthony.org/wp-content/uploads/2026/12/Voice-2026_12_06.pdf",
-  "date": "2026-12-06"
+  "url": "https://saint-anthony.org/wp-content/uploads/2026/12/Voice-2026_12_13.pdf",
+  "date": "2026-12-13"
  },
  "disputes": [],
  "vs_mycatholic": {
