@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-09",
+"asOf": "2026-12-11",
 "rules": {
 "1": [
 {
@@ -2158,26 +2158,6 @@
 },
 {
 "d": 5,
-"weeks": [],
-"except": [],
-"type": "Adoration",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Every Friday (except 1st Fri of the month) after 6pm Mass"
-},
-{
-"d": 5,
-"weeks": [],
-"except": [],
-"type": "Confession",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Every Friday except 1st Fri of the month, after 6pm Mass"
-},
-{
-"d": 5,
 "weeks": [
 1
 ],
@@ -2186,7 +2166,7 @@
 "t": "18:30",
 "lang": "English",
 "loc": "Main Church",
-"note": "Devotion straight after 6pm Mass. No Confession"
+"note": "Devotion to the Sacred heart of Jesus. Immediately after 6pm Mass. No Confession."
 }
 ],
 "17": [
@@ -6775,24 +6755,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-09",
-"type": "Confession",
-"t": "10:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-09",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "23:00",
@@ -8441,24 +8403,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-09",
-"type": "Confession",
-"t": "10:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-09",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "06:45",
@@ -8959,6 +8903,33 @@
 "note": "Every Friday except 1st Fri of the month, after 6pm Mass"
 },
 {
+"k": "r",
+"date": "2026-12-18",
+"type": "Confession",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Every Friday except 1st Fri of the month, after 6pm Mass"
+},
+{
+"k": "r",
+"date": "2026-12-25",
+"type": "Confession",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Every Friday except 1st Fri of the month, after 6pm Mass"
+},
+{
+"k": "r",
+"date": "2027-01-08",
+"type": "Adoration",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Every Friday (except 1st Fri of the month) after 6pm Mass"
+},
+{
 "k": "a",
 "date": "2026-12-18",
 "type": "Confession",
@@ -9067,13 +9038,67 @@
 "note": ""
 },
 {
-"k": "r",
+"k": "a",
 "date": "2026-12-18",
+"type": "Adoration",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-11",
+"type": "Confession",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-11",
+"type": "Adoration",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-08",
 "type": "Confession",
 "t": "18:30",
 "lang": "English",
 "loc": "Main Church",
-"note": "Every Friday except 1st Fri of the month, after 6pm Mass"
+"note": "Confession and Adoration immediately after Mass"
+},
+{
+"k": "a",
+"date": "2027-01-15",
+"type": "Confession",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Confession and Adoration immediately after Mass"
+},
+{
+"k": "a",
+"date": "2027-01-22",
+"type": "Confession",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Confession and Adoration immediately after Mass"
+},
+{
+"k": "a",
+"date": "2027-01-29",
+"type": "Confession",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Confession and Adoration immediately after Mass"
 }
 ],
 "17": [
@@ -10047,15 +10072,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas Eve. Christmas Carol at 10.30pm."
-},
-{
-"k": "a",
-"date": "2026-12-09",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 }
 ],
 "19": [
@@ -10601,7 +10617,7 @@
 "date": "2026-12-31",
 "type": "Mass",
 "t": "18:30",
-"lang": "English, Mandarin, Tamil, Malayalam, Tagalog",
+"lang": "Multi-Lingual",
 "loc": "Main Church",
 "note": "Year-End Thanksgiving Mass"
 },
@@ -10655,7 +10671,7 @@
 "date": "2026-12-19",
 "type": "Mass",
 "t": "20:00",
-"lang": "English",
+"lang": "Tagalog",
 "loc": "Main Church",
 "note": "Simbang Gabi"
 },
@@ -11644,6 +11660,15 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Mary, the Holy Mother of God"
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Morning lauds followed by Mass"
 }
 ],
 "28": [
