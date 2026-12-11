@@ -2,9 +2,9 @@
  "id": 25,
  "name": "St Joseph's Church (Victoria Street)",
  "source_urls": [
-  "https://drive.google.com/file/d/10bOHoq6b7mk6g1-4UoDawlcO3ik5bWsu/view?usp=sharing"
+  "https://drive.google.com/file/d/1LgcrfRv86Q7J2LJLBxA2zE3yj4jBUdlw/view?usp=sharing"
  ],
- "fetched_at": "2026-12-04T21:03+08:00",
+ "fetched_at": "2026-12-11T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -12,30 +12,10 @@
  "rules": [
   {
    "d": 0,
-   "t": "09:15",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
    "t": "10:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
-   "t": "11:45",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -52,16 +32,6 @@
   },
   {
    "d": 0,
-   "t": "16:15",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
    "t": "17:00",
    "weeks": [],
    "except": [],
@@ -72,30 +42,10 @@
   },
   {
    "d": 1,
-   "t": "17:45",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 1,
    "t": "18:30",
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 2,
-   "t": "17:45",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -112,30 +62,10 @@
   },
   {
    "d": 3,
-   "t": "17:45",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 3,
    "t": "18:30",
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 4,
-   "t": "17:45",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -158,27 +88,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "",
-   "note": ""
-  },
-  {
-   "d": 5,
-   "t": "17:30",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 5,
-   "t": "17:45",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": ""
+   "note": "Eucharistic Adoration & Sacred Heart Devotion"
   },
   {
    "d": 5,
@@ -186,16 +96,6 @@
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 6,
-   "t": "16:15",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -212,20 +112,30 @@
   }
  ],
  "dated": [],
- "no_weekday_mass_on_public_holidays": false,
+ "no_weekday_mass_on_public_holidays": true,
  "public_holiday_masses": [
   "10:00"
  ],
- "notes": [],
+ "notes": [
+  "No weekday Mass on public holidays."
+ ],
  "info": {
-  "adoration": "Eucharistic Adoration and the Sacred Heart Devotion are held on Fridays at 5:30pm.",
-  "confession": "Confessions are 45 minutes before Mass. For the Spanish Mass, confessions are 30 minutes before.",
-  "office_hours": "Monday to Friday: 10:00 to 19:30. Public Holidays: 09:00 to 11:00. Saturday: 09:00 to 19:00. Sunday: 09:00 to 19:00."
+  "confession": "45 minutes before Mass. Confessions available 30 minutes before Spanish Mass.",
+  "devotions": [
+   "Eucharistic Adoration & Sacred Heart Devotion: Fridays at 17:30"
+  ],
+  "office_hours": "Mon-Fri 10:00-19:30; Public Holidays 09:00-11:00; Sat 09:00-19:00; Sun 09:00-19:00",
+  "good_to_know": [
+   "143 Victoria Street, Singapore 188020",
+   "Tel: 63383167",
+   "Website: www.sjcvs.org.sg",
+   "Facebook: www.facebook.com/StJosephVS"
+  ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://drive.google.com/file/d/10bOHoq6b7mk6g1-4UoDawlcO3ik5bWsu/view?usp=sharing",
-  "date": "2026-12-06"
+  "url": "https://drive.google.com/file/d/1LgcrfRv86Q7J2LJLBxA2zE3yj4jBUdlw/view?usp=sharing",
+  "date": "2026-12-13"
  },
  "disputes": [],
  "vs_mycatholic": {

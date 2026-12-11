@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-11T12:31+08:00",
+ "fetchedAt": "2026-12-11T21:01+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -19,9 +19,9 @@
   },
   "3": {
    "from": "myCatholicSG",
-   "title": "CTK LEAVEN 6 DECEMBER 2026",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612041704_CTK_LEAVEN%20%206%20Dec%20Final.pdf?alt=media&token=f89ca374-b5c9-4dcf-b47c-6fddb18983cc",
+   "title": "CTK LEAVEN 13 DECEMBER 2026",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612111643_CTK_LEAVEN%20%2013%20Dec%20Final.pdf?alt=media&token=e5dd8883-b3b7-45ac-92b0-3ce8ff598066",
    "page": "https://mycatholic.sg/bulletin/christtheking"
   },
   "4": {
@@ -47,23 +47,23 @@
   },
   "7": {
    "from": "myCatholicSG",
-   "title": "2nd Sunday of Advent",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612040841_CHS_Interactive%20Bulletin%2020261206.pdf?alt=media&token=458765a4-95c8-4f97-9b97-0274362fb4c2",
+   "title": "3rd Sunday of Advent",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612111727_CHS_Print%20Bulletin%2020261213.pdf?alt=media&token=9fe9191f-b36e-4c51-804b-139caf8f6940",
    "page": "https://mycatholic.sg/bulletin/holyspirit"
   },
   "8": {
    "from": "myCatholicSG",
-   "title": "2nd Sunday of Advent",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612041524_06.12.26_2nd%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=0d5b87c3-7107-4869-a841-c273aba22d5d",
+   "title": "3rd Sunday of Advent",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612111335_13.12.26_3rd%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=128132b8-29d6-4ce6-bcc3-157416b2bde9",
    "page": "https://mycatholic.sg/bulletin/holytrinity"
   },
   "9": {
    "from": "myCatholicSG",
-   "title": "49. 2nd Sun of Advent 6 Dec 2026",
-   "date": "2026-12-06",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612060932_2nd_Sun%20of%20Advent%206Dec2026.pdf?alt=media&token=a670f4a2-16a8-40f8-aa91-2e44ecc1de39",
+   "title": "50. 3rd Sun of Advent 13 Dec 2026",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612111549_3RD_SUN%20OF%20ADVENT%20-%2013Dec26.pdf?alt=media&token=a4ef77a4-5ef1-4572-b784-3eeabb37e66c",
    "page": "https://mycatholic.sg/bulletin/immaculateheartofmary"
   },
   "10": {
@@ -96,22 +96,22 @@
   },
   "14": {
    "from": "myCatholicSG",
-   "title": "Bulletin - 6 Dec 2026",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F14%2Fpublic%2Fpdf%2F2612041554_Bulletin_-%2006%20DEC%202026.pdf?alt=media&token=2f91dfbb-820e-409a-9529-c5033d7081c0",
+   "title": "Bulletin - 13 Dec 2026",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F14%2Fpublic%2Fpdf%2F2612111535_Bulletin_-%2013%20DEC%202026.pdf?alt=media&token=0942fa71-96a0-43d4-8f40-6b878aca081f",
    "page": "https://mycatholic.sg/bulletin/starofthesea"
   },
   "15": {
    "from": "website",
    "title": "",
-   "date": "2026-12-06",
-   "url": "https://drive.google.com/file/d/1WiJVxUoEpPH6STTnWsGaStGdPKSE5X6W/view",
+   "date": "2026-12-13",
+   "url": "https://drive.google.com/file/d/1LogGS0W4p5lZfBtUd5aJScRNXjKr-5f_/view",
    "page": "https://www.risenchrist.org.sg/bulletin"
   },
   "16": {
    "from": "website",
    "title": "",
-   "date": "2026-12-12",
+   "date": "2026-12-19",
    "url": "https://drive.google.com/file/d/10s-AiiOUOwCGxlq-ZTLe6dpVPham2iSE/view?usp=drive_link",
    "page": "https://www.churchofthesacredheart.sg/bulletin"
   },
@@ -124,9 +124,9 @@
   },
   "18": {
    "from": "myCatholicSG",
-   "title": "5 & 6 December 2026",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612041514_Dec_5%20%26%206%202026.pdf?alt=media&token=f683b3f3-25b7-47cf-bf7e-3df908a1e55d",
+   "title": "12 & 13 December 2026",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612111831_Dec_12%20%26%2013%202026.pdf?alt=media&token=44722e89-4c4c-40ac-81f0-70baeb143422",
    "page": "https://mycatholic.sg/bulletin/stanne"
   },
   "19": {
@@ -138,23 +138,23 @@
   },
   "20": {
    "from": "myCatholicSG",
-   "title": "堂区周报 2026年12月13日 - 2026年12月19日",
-   "date": "2026-12-09",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612091632_03_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%B8%89%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%8813%E6%97%A5%EF%BC%89%20(1).pdf?alt=media&token=b244b4a2-2203-4443-95c6-39814b96a847",
+   "title": "The Voice of St Bernadette 13 – 19 December 2026",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612111450_VOICE_13%20Dec%202026%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=8b2d5997-80ea-4a52-8733-d146248a5150",
    "page": "https://mycatholic.sg/bulletin/stbernadette"
   },
   "21": {
    "from": "myCatholicSG",
-   "title": "6 Dec 2026 - Yr B 2nd Sunday of Advent (Chinese)",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612041535_6_Dec%202026%20-%20Yr%20B%202nd%20Sunday%20of%20Advent%20Chinese.pdf?alt=media&token=a8e6613b-ec07-41ed-ac8d-af66fba5f1e1",
+   "title": "13 Dec 2026 - Yr B 3rd Sunday of Advent",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612111530_Dec_13%202026%20-%203rd%20Sunday%20of%20Advent%20(Year%20B).pdf?alt=media&token=57d0d64f-10a1-4090-8e8f-827d8d3287bb",
    "page": "https://mycatholic.sg/bulletin/stfrancisassisi"
   },
   "22": {
    "from": "myCatholicSG",
-   "title": "SFXBulletin_2026_12_06",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612041717_Bulletin_2026_12_06.pdf?alt=media&token=af8e0ea4-c74f-44e0-815e-b4fac8d90a9c",
+   "title": "SFXBulletin_2026_12_13",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612111659_Bulletin_2026_12_13.pdf?alt=media&token=5d9113ed-9bd3-46be-9e82-1e712bc15890",
    "page": "https://mycatholic.sg/bulletin/stfrancisxavier"
   },
   "23": {
@@ -166,16 +166,16 @@
   },
   "24": {
    "from": "myCatholicSG",
-   "title": "06 December 2026 : Second Sunday of Advent",
-   "date": "2026-12-04",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612041013_20261206_SJCBT%20Bulletin.pdf?alt=media&token=4db00cef-5d91-4421-92d2-eb5a723db4c2",
+   "title": "13 December 2026 : Third Sunday of Advent",
+   "date": "2026-12-11",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612111349_20261213_SJCBT%20Bulletin%20v2.pdf?alt=media&token=c811b2b3-53bd-4d12-8f43-cdd25b01b6bb",
    "page": "https://mycatholic.sg/bulletin/stjosephbukittimah"
   },
   "25": {
    "from": "website",
    "title": "",
-   "date": "2026-12-06",
-   "url": "https://drive.google.com/file/d/10bOHoq6b7mk6g1-4UoDawlcO3ik5bWsu/view?usp=sharing",
+   "date": "2026-12-13",
+   "url": "https://drive.google.com/file/d/1LgcrfRv86Q7J2LJLBxA2zE3yj4jBUdlw/view?usp=sharing",
    "page": "https://sjcvs.org.sg/"
   },
   "26": {

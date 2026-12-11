@@ -2,9 +2,9 @@
  "id": 22,
  "name": "Church of St Francis Xavier",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612041717_Bulletin_2026_12_06.pdf?alt=media&token=af8e0ea4-c74f-44e0-815e-b4fac8d90a9c"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612111659_Bulletin_2026_12_13.pdf?alt=media&token=5d9113ed-9bd3-46be-9e82-1e712bc15890"
  ],
- "fetched_at": "2026-12-04T21:06+08:00",
+ "fetched_at": "2026-12-11T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -138,7 +138,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "",
-   "note": "until 18:00"
+   "note": "Confession until 18:00."
   },
   {
    "d": 5,
@@ -168,7 +168,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "",
-   "note": "until 12:00"
+   "note": "Confession until 12:00."
   },
   {
    "d": 6,
@@ -184,29 +184,20 @@
  "dated": [
   {
    "type": "Devotion",
-   "date": "2026-12-07",
-   "time": "20:00",
-   "language": "English",
-   "location": "Mount Tabor Adoration Room",
-   "title": "A New Beginning Intercessory Prayer",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-08",
-   "time": "12:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Solemnity of the Immaculate Conception - special hour of prayer",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
    "date": "2026-12-13",
    "time": "18:30",
    "language": "English",
-   "location": "Meet in JPII Hall; procession within church grounds",
+   "location": "JPII Hall",
    "title": "Candlelight Rosary Procession",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2026-12-14",
+   "time": "20:00",
+   "language": "English",
+   "location": "Mount Tabor Adoration Room",
+   "title": "Intercessory Prayer",
    "action": "add"
   },
   {
@@ -221,10 +212,19 @@
   {
    "type": "Mass",
    "date": "2026-12-24",
-   "time": "17:30",
+   "time": "06:30",
    "language": "English",
    "location": "",
    "title": "Christmas Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "17:30",
+   "language": "English",
+   "location": "",
+   "title": "Children’s Pageant followed by Mass",
    "action": "add"
   },
   {
@@ -233,7 +233,7 @@
    "time": "21:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Eve Mass",
+   "title": "Carolling before Mass",
    "action": "add"
   },
   {
@@ -242,7 +242,7 @@
    "time": "23:59",
    "language": "English",
    "location": "",
-   "title": "Christmas Eve Mass",
+   "title": "Carolling before Mass",
    "action": "add"
   },
   {
@@ -251,7 +251,7 @@
    "time": "09:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Day Mass",
+   "title": "Christmas Day Mass; carolling before Mass",
    "action": "add"
   },
   {
@@ -260,7 +260,25 @@
    "time": "11:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Day Mass",
+   "title": "Christmas Day Mass; carolling before Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "06:30",
+   "language": "English",
+   "location": "",
+   "title": "New Year’s Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "18:30",
+   "language": "English",
+   "location": "",
+   "title": "New Year’s Eve Mass",
    "action": "add"
   },
   {
@@ -269,7 +287,7 @@
    "time": "23:00",
    "language": "English",
    "location": "",
-   "title": "New Year's Eve Mass",
+   "title": "Thanksgiving Reflection begins at 22:30",
    "action": "add"
   },
   {
@@ -278,7 +296,7 @@
    "time": "09:00",
    "language": "English",
    "location": "",
-   "title": "New Year's Day Mass - Mary, Mother of God",
+   "title": "Mary, Mother of God; one Mass only",
    "action": "add"
   }
  ],
@@ -287,43 +305,35 @@
   "09:00"
  ],
  "notes": [
-  "No Confession before Mass.",
-  "Adoration Room is closed on public holidays.",
-  "New Year's Day has only one Mass."
+  "There is currently no Confession before Mass."
  ],
  "info": {
-  "adoration": "Adoration Room: Mon-Sun 7am-11pm; closed on public holidays.",
-  "confession": "Confession by appointment: contact the Parish Office."
+  "adoration": "Adoration Room: Mon-Sun 7am-11pm; Closed on Public Holidays.",
+  "confession": "Contact the Parish Office to make an appointment for Confession."
  },
  "events": [
   {
-   "date": "2026-12-12",
-   "time": "20:00",
-   "title": "A Light of Hope – Christmas Concert",
-   "text": "A Light of Hope – Christmas Concert at Auditorium (Parish Centre, Level 3), 8pm – 9.30pm."
+   "date": "2026-12-15",
+   "time": "19:30",
+   "title": "PIETA Monthly Session",
+   "text": "PIETA monthly session for bereaved parents; 7.30pm-9.15pm at Catholic Archdiocesan Education Centre, 2 Highland Road, unit LG-01, S549102. Email pieta.singapore@gmail.com."
   },
   {
    "date": "2026-12-19",
    "time": "19:30",
    "title": "Christmas Carols with SFX Youth Choir",
-   "text": "Christmas Carols with SFX Youth Choir at myVillage (in front of Little Farms) 1 Maju Ave, S556679, 7.30pm."
+   "text": "Christmas Carols with SFX Youth Choir at myVillage (in front of Little Farms), 1 Maju Ave, S556679."
   },
   {
-   "date": "2026-12-27",
-   "time": "09:00",
-   "title": "The Bible Apostolate Team: The Tongue is a Fire",
-   "text": "The Bible Apostolate Team: The Tongue is a Fire at Jeremiah (Parish Centre, Level 2), 9am – 10.30am."
-  },
-  {
-   "date": "2027-01-23",
-   "time": "09:00",
-   "title": "Little Shepherds’ Schoolhouse Open House 2027",
-   "text": "Little Shepherds’ Schoolhouse Open House 2027, 9am to 12pm."
+   "date": "2026-12-23",
+   "time": "19:30",
+   "title": "A New Beginning",
+   "text": "Vocal recital featuring parish singers; 7.30pm-9pm at SFX Chapel. Tickets available at Parish Office during office hours, first-come, first-served, while stocks last."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612041717_Bulletin_2026_12_06.pdf?alt=media&token=af8e0ea4-c74f-44e0-815e-b4fac8d90a9c",
-  "date": "2026-12-04"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612111659_Bulletin_2026_12_13.pdf?alt=media&token=5d9113ed-9bd3-46be-9e82-1e712bc15890",
+  "date": "2026-12-11"
  },
  "disputes": [],
  "vs_mycatholic": {

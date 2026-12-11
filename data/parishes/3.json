@@ -2,9 +2,9 @@
  "id": 3,
  "name": "Church of Christ the King",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612041704_CTK_LEAVEN%20%206%20Dec%20Final.pdf?alt=media&token=f89ca374-b5c9-4dcf-b47c-6fddb18983cc"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612111643_CTK_LEAVEN%20%2013%20Dec%20Final.pdf?alt=media&token=e5dd8883-b3b7-45ac-92b0-3ce8ff598066"
  ],
- "fetched_at": "2026-12-04T21:03+08:00",
+ "fetched_at": "2026-12-11T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -12,30 +12,10 @@
  "rules": [
   {
    "d": 0,
-   "t": "06:30",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
    "t": "07:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
-   "t": "08:00",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -52,30 +32,10 @@
   },
   {
    "d": 0,
-   "t": "09:30",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
    "t": "10:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
-   "t": "11:00",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -92,32 +52,10 @@
   },
   {
    "d": 0,
-   "t": "16:30",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
    "t": "17:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
-   "t": "18:00",
-   "weeks": [
-    4
-   ],
-   "except": [],
-   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -132,7 +70,7 @@
    "type": "Mass",
    "lang": "Tamil",
    "loc": "Main Church",
-   "note": ""
+   "note": "4th Sunday of the month"
   },
   {
    "d": 0,
@@ -142,7 +80,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Nightly Rosary"
+   "note": "Nightly Rosary, via Zoom"
   },
   {
    "d": 1,
@@ -172,7 +110,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Nightly Rosary"
+   "note": "Nightly Rosary, via Zoom"
   },
   {
    "d": 2,
@@ -202,7 +140,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": "Divine Mercy"
+   "note": "Divine Mercy Devotion"
   },
   {
    "d": 3,
@@ -232,7 +170,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Nightly Rosary"
+   "note": "Nightly Rosary, via Zoom"
   },
   {
    "d": 4,
@@ -262,7 +200,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Nightly Rosary"
+   "note": "Nightly Rosary, via Zoom"
   },
   {
    "d": 5,
@@ -292,7 +230,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Nightly Rosary"
+   "note": "Nightly Rosary, via Zoom"
   },
   {
    "d": 6,
@@ -300,16 +238,6 @@
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 6,
-   "t": "16:30",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -322,7 +250,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Sunset Mass"
   },
   {
    "d": 6,
@@ -332,35 +260,26 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Nightly Rosary"
+   "note": "Nightly Rosary, via Zoom"
   }
  ],
  "dated": [
-  {
-   "type": "Confession",
-   "date": "2026-12-09",
-   "time": "10:30",
-   "language": "English",
-   "location": "Christ the King Church",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "language": "English",
-   "location": "Christ the King Church",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
   {
    "type": "Devotion",
    "date": "2026-12-16",
    "time": "19:00",
    "language": "English",
    "location": "",
-   "title": "Rosary recitation",
+   "title": "Simbang Gabi: Rosary Recitation",
+   "action": "add"
+  },
+  {
+   "type": "Other",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "language": "",
+   "location": "",
+   "title": "Simbang Gabi: Cantata",
    "action": "add"
   },
   {
@@ -373,12 +292,30 @@
    "action": "add"
   },
   {
+   "type": "Other",
+   "date": "2026-12-24",
+   "time": "17:30",
+   "language": "",
+   "location": "",
+   "title": "Christmas Cantata",
+   "action": "add"
+  },
+  {
    "type": "Mass",
    "date": "2026-12-24",
    "time": "18:00",
    "language": "English",
    "location": "",
    "title": "Christmas Eve Vigil Mass",
+   "action": "add"
+  },
+  {
+   "type": "Other",
+   "date": "2026-12-24",
+   "time": "22:30",
+   "language": "",
+   "location": "",
+   "title": "Christmas Cantata",
    "action": "add"
   },
   {
@@ -396,7 +333,7 @@
    "time": "07:00",
    "language": "English",
    "location": "",
-   "title": "Solemnity of the Nativity of the Lord",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -405,7 +342,7 @@
    "time": "08:30",
    "language": "Mandarin",
    "location": "",
-   "title": "Solemnity of the Nativity of the Lord",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -414,7 +351,7 @@
    "time": "10:00",
    "language": "English",
    "location": "",
-   "title": "Solemnity of the Nativity of the Lord",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -423,7 +360,7 @@
    "time": "11:30",
    "language": "English",
    "location": "",
-   "title": "Solemnity of the Nativity of the Lord",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -432,7 +369,7 @@
    "time": "18:00",
    "language": "English",
    "location": "",
-   "title": "Vigil Mass for Mary, Mother of God",
+   "title": "Vigil Mass for the Solemnity of Mary, Mother of God",
    "action": "add"
   },
   {
@@ -459,17 +396,8 @@
    "time": "18:00",
    "language": "English",
    "location": "",
-   "title": "No 6pm Mass",
+   "title": "No 6pm Mass on 1 January",
    "action": "cancel"
-  },
-  {
-   "type": "Other",
-   "date": "2027-01-03",
-   "time": "15:00",
-   "language": "English",
-   "location": "",
-   "title": "Infant Baptism",
-   "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
@@ -479,49 +407,20 @@
  ],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room: Mon-Sun 7am to 9.30pm; public holidays 7am to 12 noon.",
-  "confession": "Available half hour before all weekend Masses.",
+  "adoration": "Adoration Room open Mon-Sun 7am to 9.30pm; on public holidays 7am to 12 noon.",
+  "confession": "Half an hour before all weekend Masses.",
   "devotions": [
-   "Divine Mercy: every Tuesday at 8pm in the Main Church.",
-   "Nightly Rosary: via Zoom at 8.30pm (except Tuesdays).",
-   "Sacred Heart Devotion: every Friday after 6pm evening Mass in the Main Church."
+   "Devotion to the Sacred Heart: Fridays after the 6pm Mass in the Main Church"
   ],
-  "office_hours": "Parish Office: Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; public holidays closed.",
+  "office_hours": "Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; closed on public holidays.",
   "good_to_know": [
-   "Canteen closed on 13, 20 and 27 December 2026.",
-   "No Legal Clinic session in December 2026; resumes January 2027.",
-   "Mass Intentions for 23 Dec 2026 to 8 Jan 2027 due by 20 Dec 2026."
+   "The canteen is closed on 13, 20 and 27 December 2026."
   ]
  },
- "events": [
-  {
-   "date": "2026-12-10",
-   "time": "10:00",
-   "title": "CTK Joyful Seniors",
-   "text": "Sessions for seniors. Organised by FamilyLife Ministry. 10am to 12.30pm."
-  },
-  {
-   "date": "2026-12-16",
-   "time": "19:30",
-   "title": "Cantata",
-   "text": "Cantata at 7.30pm."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "17:30",
-   "title": "Cantata",
-   "text": "Cantata at 5.30pm."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "22:30",
-   "title": "Cantata",
-   "text": "Cantata at 10.30pm."
-  }
- ],
+ "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612041704_CTK_LEAVEN%20%206%20Dec%20Final.pdf?alt=media&token=f89ca374-b5c9-4dcf-b47c-6fddb18983cc",
-  "date": "2026-12-04"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612111643_CTK_LEAVEN%20%2013%20Dec%20Final.pdf?alt=media&token=e5dd8883-b3b7-45ac-92b0-3ce8ff598066",
+  "date": "2026-12-11"
  },
  "disputes": [],
  "vs_mycatholic": {

@@ -2,14 +2,24 @@
  "id": 7,
  "name": "Church of the Holy Spirit",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612040841_CHS_Interactive%20Bulletin%2020261206.pdf?alt=media&token=458765a4-95c8-4f97-9b97-0274362fb4c2"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612111727_CHS_Print%20Bulletin%2020261213.pdf?alt=media&token=9fe9191f-b36e-4c51-804b-139caf8f6940"
  ],
- "fetched_at": "2026-12-04T12:31+08:00",
+ "fetched_at": "2026-12-11T21:02+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
  ],
  "rules": [
+  {
+   "d": 0,
+   "t": "06:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before 07:00 Mass"
+  },
   {
    "d": 0,
    "t": "07:00",
@@ -19,6 +29,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 0,
+   "t": "09:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before 09:30 Mass"
   },
   {
    "d": 0,
@@ -32,6 +52,16 @@
   },
   {
    "d": 0,
+   "t": "11:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before 11:30 Mass"
+  },
+  {
+   "d": 0,
    "t": "11:30",
    "weeks": [],
    "except": [],
@@ -39,6 +69,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 0,
+   "t": "16:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before 17:00 Mass"
   },
   {
    "d": 0,
@@ -152,6 +192,16 @@
   },
   {
    "d": 6,
+   "t": "06:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before 07:00 Mass"
+  },
+  {
+   "d": 6,
    "t": "07:00",
    "weeks": [],
    "except": [],
@@ -159,6 +209,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 6,
+   "t": "16:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "30 minutes before 17:00 Mass"
   },
   {
    "d": 6,
@@ -173,39 +233,12 @@
  ],
  "dated": [
   {
-   "type": "Confession",
-   "date": "2026-12-08",
-   "time": "10:30",
-   "language": "English",
-   "location": "",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-08",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Simbang Gabi (Night Mass)",
-   "action": "add"
-  },
-  {
    "type": "Mass",
    "date": "2026-12-24",
    "time": "17:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Eve Children's Mass",
+   "title": "Children's Mass",
    "action": "add"
   },
   {
@@ -214,7 +247,7 @@
    "time": "07:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Day Mass",
+   "title": "The Nativity of the Lord",
    "action": "add"
   },
   {
@@ -223,7 +256,7 @@
    "time": "09:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Day Mass",
+   "title": "The Nativity of the Lord",
    "action": "add"
   },
   {
@@ -232,16 +265,34 @@
    "time": "11:30",
    "language": "English",
    "location": "",
-   "title": "Christmas Day Mass",
+   "title": "The Nativity of the Lord",
    "action": "add"
   },
   {
-   "type": "Other",
-   "date": "2027-01-09",
+   "type": "Adoration",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "language": "English",
+   "location": "",
+   "title": "Eucharistic Adoration",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "language": "English",
+   "location": "",
+   "title": "Year-end Thanksgiving Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
    "time": "09:00",
    "language": "English",
-   "location": "Main Church",
-   "title": "Infant Baptism",
+   "location": "",
+   "title": "Mary, the Holy Mother of God",
    "action": "add"
   }
  ],
@@ -249,27 +300,36 @@
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [],
+ "notes": [
+  "No evening Mass and no Holy Hour on New Year's Day."
+ ],
  "info": {
-  "adoration": "Adoration Room open daily 8am–9.30pm.",
-  "office_hours": "Monday–Friday 8am–4pm; Saturday 8am–12nn; Sunday 8am–1pm. Closed on public holidays.",
-  "good_to_know": [
-   "Chapel open Monday–Friday 8am–6.30pm and Saturday 8am–12nn; closed on Sundays and public holidays.",
-   "Columbarium open daily 8am–9.30pm.",
-   "7Gifts bookshop open Tuesday and Thursday 8am–12nn, Saturday 4–6.15pm, Sunday 8am–12.45pm and 4.30–6.15pm."
-  ]
+  "adoration": "Adoration Room: Daily 8am–9.30pm. Oratory: Mon–Fri 10am–10pm, Sat–Sun 1–10pm. Chapel: Mon–Fri 8am–6.30pm, Sat 8am–12nn, Sun & PH closed.",
+  "confession": "Confessions 30 minutes before each Mass."
  },
  "events": [
   {
-   "date": "2026-12-12",
-   "time": "",
-   "title": "ACMI Roadshow",
-   "text": "The Archdiocesan Commission for the Pastoral Care of Migrants and Itinerant People will be at the parish foyer at all weekend Masses on 12–13 Dec; do give them your generous support."
+   "date": "2026-12-24",
+   "time": "16:30",
+   "title": "Children's pageant",
+   "text": "Christmas Eve Children's pageant."
+  },
+  {
+   "date": "2027-01-02",
+   "time": "09:00",
+   "title": "Infant Baptism Preparation Session",
+   "text": "Compulsory for parents and godparents."
+  },
+  {
+   "date": "2027-01-06",
+   "time": "19:20",
+   "title": "Breaking of the Word",
+   "text": "Every Wednesday from 6 Jan. Join our Bible Apostolate Ministry for the Breaking of the Word!"
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612040841_CHS_Interactive%20Bulletin%2020261206.pdf?alt=media&token=458765a4-95c8-4f97-9b97-0274362fb4c2",
-  "date": "2026-12-04"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612111727_CHS_Print%20Bulletin%2020261213.pdf?alt=media&token=9fe9191f-b36e-4c51-804b-139caf8f6940",
+  "date": "2026-12-11"
  },
  "disputes": [],
  "vs_mycatholic": {

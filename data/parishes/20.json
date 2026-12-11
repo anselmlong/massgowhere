@@ -2,9 +2,9 @@
  "id": 20,
  "name": "Church of St Bernadette",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612091632_03_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%B8%89%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%8813%E6%97%A5%EF%BC%89%20(1).pdf?alt=media&token=b244b4a2-2203-4443-95c6-39814b96a847"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612111450_VOICE_13%20Dec%202026%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=8b2d5997-80ea-4a52-8733-d146248a5150"
  ],
- "fetched_at": "2026-12-10T12:31+08:00",
+ "fetched_at": "2026-12-11T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -16,7 +16,7 @@
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "Chinese",
+   "lang": "Mandarin",
    "loc": "",
    "note": ""
   },
@@ -42,15 +42,16 @@
   },
   {
    "d": 0,
-   "t": "14:00",
+   "t": "13:45",
    "weeks": [
-    4
+    4,
+    5
    ],
    "except": [],
    "type": "Mass",
    "lang": "Filipino",
    "loc": "",
-   "note": "4th Sunday of the month"
+   "note": "Filipino Mass"
   },
   {
    "d": 0,
@@ -63,7 +64,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": "1st and 3rd Sunday of the month"
+   "note": "Indonesian Mass"
   },
   {
    "d": 0,
@@ -87,6 +88,16 @@
   },
   {
    "d": 1,
+   "t": "07:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Parish Hall",
+   "note": "Morning Prayer (Lauds), until 24 Dec"
+  },
+  {
+   "d": 1,
    "t": "18:30",
    "weeks": [],
    "except": [],
@@ -104,6 +115,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 2,
+   "t": "07:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Parish Hall",
+   "note": "Morning Prayer (Lauds), until 24 Dec"
   },
   {
    "d": 2,
@@ -124,6 +145,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 3,
+   "t": "07:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Parish Hall",
+   "note": "Morning Prayer (Lauds), until 24 Dec"
   },
   {
    "d": 3,
@@ -144,6 +175,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 4,
+   "t": "07:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Parish Hall",
+   "note": "Morning Prayer (Lauds), until 24 Dec"
   },
   {
    "d": 4,
@@ -164,6 +205,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 5,
+   "t": "07:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Parish Hall",
+   "note": "Morning Prayer (Lauds), until 24 Dec"
   },
   {
    "d": 5,
@@ -193,59 +244,156 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunday Vigil Mass"
+   "note": ""
   }
  ],
- "dated": [],
- "no_weekday_mass_on_public_holidays": false,
+ "dated": [
+  {
+   "type": "Mass",
+   "date": "2026-12-15",
+   "time": "20:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Simbang Gabi (Filipino Advent Mass)",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "language": "English",
+   "location": "Church of St Teresa",
+   "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Confession",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "language": "English",
+   "location": "Church of St Bernadette",
+   "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-20",
+   "time": "20:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Simbang Gabi (Filipino Advent Mass)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "21:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Christmas Eve Vigil Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "23:30",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Christmas Midnight Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "08:30",
+   "language": "Mandarin",
+   "location": "Main Church",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "11:45",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "14:00",
+   "language": "Bahasa",
+   "location": "Main Church",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  }
+ ],
+ "no_weekday_mass_on_public_holidays": true,
  "public_holiday_masses": [
   "09:00"
  ],
  "notes": [
-  "The parish canteen will be closed on Sunday 20 December."
+  "No weekday Mass on public holidays.",
+  "Carolling starts 30 minutes before the Christmas Eve Masses."
  ],
  "info": {
-  "confession": "City district collective confessions at 8pm: St Teresa's on 16 December, St Bernadette's on 17 December. Indonesian-language confession at St Bernadette on 20 December, after the 3pm Indonesian Mass, in the parish hall.",
   "devotions": [
-   "O Antiphons: 15 minutes before the Sunday Masses, until 19/20 December"
+   "O Antiphons: 15 minutes before the Saturday 6pm and Sunday Masses, until 19-20 Dec"
   ],
-  "office_hours": "Mon-Fri 9.30am-6.30pm; Sat 9.30am-7.30pm; Sun 7.30am-7.30pm; closed on public holidays",
-  "good_to_know": [
-   "Media centre (religious goods): Saturdays 5.00pm-7.30pm, Sundays 8.30am-1.00pm; closed on public holidays.",
-   "St Bernadette Exhibition Hall: Tuesdays 4pm-6pm, Saturdays 10am-12pm and 3.30pm-5.30pm, Sundays 9am-1pm and 3pm-5pm; closed on public holidays.",
-   "Parish canteen: Sundays 8.30am-12pm.",
-   "Second-hand shop: Thursdays 10.30am-3pm, Saturdays 9am-4pm, and the last Sunday of the month 9am-1pm."
-  ]
+  "office_hours": "Mon-Fri 9.30am-6.30pm; Sat 9.30am-7.30pm; Sun 7.30am-7.30pm; closed on public holidays."
  },
  "events": [
   {
    "date": "2026-12-13",
    "time": "14:00",
-   "title": "Christmas caroling at Great World City",
-   "text": "The parish Christmas caroling choir sings at Great World City at 2pm and 3.45pm. Come and support them as they share the hope, peace and joy of Christmas with the wider community."
+   "title": "Christmas Carolling",
+   "text": "St Bern's Christmas carollers sing at Great World Atrium at 2pm and 3.45pm; come and support our parish singing groups."
+  },
+  {
+   "date": "2026-12-14",
+   "time": "19:30",
+   "title": "Silent Years, God Was Never Absent",
+   "text": "A time of prayerful meditation and reflection with Fr Joe Nathan, OFM, in the Parish Hall."
   },
   {
    "date": "2026-12-19",
    "time": "10:00",
-   "title": "Advent parish clean-up",
-   "text": "10am-1pm: help clean the church as we prepare our hearts and our parish home for Christmas. All are welcome."
+   "title": "Advent Spring Cleaning",
+   "text": "10am-1pm in the main Church; help prepare our parish home to welcome Christ."
   },
   {
-   "date": "2027-03-27",
+   "date": "2026-12-31",
    "time": "",
-   "title": "Adult Confirmation",
-   "text": "For adults who are baptised but not yet confirmed: a preparation course leads to the sacrament on Saturday 27 March 2027. Register at https://tinyurl.com/mr3ubjsb."
+   "title": "Language Classes with ACMI",
+   "text": "English, Mandarin and Cantonese for everyday life, held Jan-Jun 2027 at St Berns. Sign up by 31 Dec at acmi.org.sg/skills-development."
+  },
+  {
+   "date": "2027-02-25",
+   "time": "",
+   "title": "Silent Retreat: Quieting the Soul",
+   "text": "A 3-day silent, individually guided retreat at Majodi Retreat Centre, Johor Bahru, 25-28 Feb 2027, for those involved in parish ministries. Info: www.cenaclemission.com or the Cenacle Sisters at 65652895."
   },
   {
    "date": "2027-04-25",
-   "time": "09:00",
-   "title": "Food and Fun Carnival",
-   "text": "9am-2.30pm. The carnival needs your support: sign up for a stall, sponsor prizes or donate. Sponsors: https://forms.gle/9p7ejSycSz6FdNBNA; stalls: https://forms.gle/DCQwKTrxCRVRWUAE6."
+   "time": "",
+   "title": "St Bern Food & Funfair 2027",
+   "text": "The parish annual Food & Funfair; email csb.funfair@catholic.org.sg for enquiries."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612091632_03_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E4%B8%89%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%8813%E6%97%A5%EF%BC%89%20(1).pdf?alt=media&token=b244b4a2-2203-4443-95c6-39814b96a847",
-  "date": "2026-12-09"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612111450_VOICE_13%20Dec%202026%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=8b2d5997-80ea-4a52-8733-d146248a5150",
+  "date": "2026-12-11"
  },
  "disputes": [],
  "vs_mycatholic": {
@@ -253,9 +401,10 @@
    [
     "Mass",
     "Sunday",
-    "14:00",
+    "13:45",
     [
-     4
+     4,
+     5
     ],
     []
    ],
