@@ -2,9 +2,9 @@
  "id": 5,
  "name": "Church of the Holy Cross",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612112139_English_Bulletin%2013%20Dec.pdf?alt=media&token=289b53ad-702c-4284-b37b-1d69c9a592e0"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612121354_English_Bulletin%2013%20Dec.pdf?alt=media&token=e87b5ba9-c17a-47f4-9dfa-eb37a9536b6f"
  ],
- "fetched_at": "2026-12-12T12:31+08:00",
+ "fetched_at": "2026-12-12T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -55,30 +55,30 @@
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
-   "lang": "English",
-   "loc": "",
-   "note": "Lauds"
-  },
-  {
-   "d": 1,
-   "t": "06:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
    "note": ""
   },
   {
    "d": 1,
+   "t": "06:30",
+   "weeks": [],
+   "except": [],
+   "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 1,
    "t": "12:15",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 1,
@@ -88,17 +88,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 2,
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 2,
@@ -118,7 +118,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 2,
@@ -128,17 +128,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 3,
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 3,
@@ -158,7 +158,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 3,
@@ -168,17 +168,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 4,
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 4,
@@ -198,7 +198,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 4,
@@ -208,17 +208,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 5,
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 5,
@@ -238,7 +238,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 5,
@@ -248,7 +248,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 5,
@@ -290,7 +290,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": "Saturday Sunset Mass"
   },
   {
    "d": 6,
@@ -300,7 +300,7 @@
    "type": "Mass",
    "lang": "Mandarin",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": "Saturday Sunset Mass"
   }
  ],
  "dated": [
@@ -310,7 +310,25 @@
    "time": "20:00",
    "language": "English",
    "location": "Church of the Holy Cross",
-   "title": "Advent Penitential Service (West District)",
+   "title": "Advent Penitential Service",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-22",
+   "time": "06:30",
+   "language": "English",
+   "location": "",
+   "title": "",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "language": "English",
+   "location": "",
+   "title": "",
    "action": "add"
   },
   {
@@ -319,8 +337,17 @@
    "time": "12:15",
    "language": "English",
    "location": "",
-   "title": "No 12.15pm Mass - Clergy Advent Service",
+   "title": "No 12.15pm Mass",
    "action": "cancel"
+  },
+  {
+   "type": "Devotion",
+   "date": "2026-12-23",
+   "time": "20:00",
+   "language": "English",
+   "location": "Zoom",
+   "title": "Parish Rosary",
+   "action": "add"
   },
   {
    "type": "Mass",
@@ -369,12 +396,21 @@
   },
   {
    "type": "Mass",
-   "date": "2026-12-25",
+   "date": "2026-12-31",
+   "time": "06:30",
+   "language": "English",
+   "location": "",
+   "title": "",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
    "time": "12:15",
    "language": "English",
    "location": "",
-   "title": "No Noon Mass on Christmas Day",
-   "action": "cancel"
+   "title": "",
+   "action": "add"
   },
   {
    "type": "Mass",
@@ -382,7 +418,7 @@
    "time": "18:00",
    "language": "English",
    "location": "",
-   "title": "New Year's Eve Thanksgiving Mass",
+   "title": "Thanksgiving Mass",
    "action": "add"
   },
   {
@@ -397,82 +433,80 @@
   {
    "type": "Mass",
    "date": "2027-01-01",
-   "time": "12:15",
-   "language": "English",
-   "location": "",
-   "title": "No noon Mass on the public holiday",
-   "action": "cancel"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
    "time": "18:00",
    "language": "English",
    "location": "",
-   "title": "No evening Mass on the public holiday",
+   "title": "No Evening Mass",
    "action": "cancel"
   }
  ],
- "no_weekday_mass_on_public_holidays": false,
+ "no_weekday_mass_on_public_holidays": true,
  "public_holiday_masses": [
   "07:30"
  ],
  "notes": [
-  "On public holidays the usual weekday Masses give way to a single morning Mass."
+  "On public holidays, only the public holiday Mass is scheduled."
  ],
  "info": {
-  "adoration": "Adoration Room open daily until 10pm. Holy Hour: every 1st Friday at 8pm.",
+  "adoration": "Adoration Room: Daily till 10pm",
   "devotions": [
-   "Novena Devotion: every Saturday at 3.30pm"
+   "Holy Hour: Every 1st Friday at 8pm",
+   "Novena Devotion: Every Saturday at 3.30pm"
+  ],
+  "good_to_know": [
+   "Masses at 6.30am and 6pm will proceed as usual on 22 December 2026.",
+   "No 12.15pm Mass on Tuesday, 22 December 2026.",
+   "Christmas Day: No Noon Mass.",
+   "New Year's Eve: 6.30am, 12.15pm, Thanksgiving Mass 6pm followed by Year End Party (Ticket Holders)."
   ]
  },
  "events": [
   {
    "date": "2026-12-17",
    "time": "19:30",
-   "title": "Faith Enrichment - RCIA: The Eucharist",
-   "text": "Thursdays 7.30-9.30pm in All Saints Hall; this session is on the Eucharist. No pre-registration needed, all are welcome. No session on 24 and 31 December."
+   "title": "Faith Enrichment - RCIA",
+   "text": "The Eucharist. Thursdays 7.30-9.30pm, All Saints Hall. 24/31 Dec: No Session. Pre-registration is NOT required. All are welcome!"
   },
   {
    "date": "2026-12-26",
    "time": "20:00",
    "title": "Christmas Carols",
-   "text": "An evening of carols in the Auditorium. Register at tinyurl.com/holycross-carol or by scanning the QR code."
+   "text": "Auditorium. Christmas is a time of joy, love and togetherness! Register via tinyurl.com/holycross-carol."
   },
   {
    "date": "2026-12-31",
    "time": "18:00",
-   "title": "Year End Party - Ring in 2027",
-   "text": "Thanksgiving Mass at 6pm, then dinner at the canteen for ticket holders with games, singing and dancing till 1am. Tickets SGD 10 for adults, SGD 5 for children below 12, via tinyurl.com/CHC-YEP-2026."
+   "title": "Church of the Holy Cross Year End Party - Ring in 2027",
+   "text": "Mass at 6pm, dinner at canteen for ticket holders, games, singing and dancing till 1am. Tickets: Adults SGD 10; Children (below 12 years) SGD 5. Purchase via tinyurl.com/CHC-YEP-2026."
   },
   {
    "date": "2027-01-02",
    "time": "20:00",
    "title": "Movie Night - Good Sam",
-   "text": "Film screening in the Auditorium; free dinner at the canteen from 7pm. Register at tinyurl.com/movie-night-2Jan."
+   "text": "Auditorium. Free dinner at canteen from 7pm. Run time: 1h 29min. Register via tinyurl.com/movie-night-2Jan."
   },
   {
    "date": "2027-01-09",
    "time": "11:00",
    "title": "Catechism Ministry Briefing for Parents",
-   "text": "11am-12pm in the Auditorium, given by Fr Terence Pereira for parents of children new to Catechism (aged 5-7) and those who attended Catechism in 2026. Register at tinyurl.com/9Jan2027ParentsBriefing."
+   "text": "11am-12pm, Auditorium. For parents of children aged 5-7 new to Catechism, or children/teens who attended Catechism 2026 (aged 5-14). Fr Terence Pereira will give the briefing. Register via tinyurl.com/9Jan2027ParentsBriefing. Queries: holycrosscatechism@gmail.com."
   },
   {
    "date": "2027-01-16",
    "time": "19:30",
    "title": "Sizzle & Sauce @ Holy Cross",
-   "text": "BBQ fellowship at the Church Foyer. Tickets SGD 10 for adults, SGD 5 for children below 12; register at tinyurl.com/BBQ-16Jan and pay via PayNow to UEN T08CC4054D, reference BBQ0127-(Name)."
+   "text": "Church Foyer. BBQ fellowship. Tickets: Adults SGD 10, Children (below 12 years) SGD 5. Register via tinyurl.com/BBQ-16Jan. PayNow to Church of the Holy Cross UEN: T08CC4054D, Reference: BBQ0127 - (Name)."
   },
   {
    "date": "2027-01-29",
    "time": "20:00",
    "title": "Evening Discovery: Ask Our Priests Anything",
-   "text": "Open Q&A with the parish priests about the Catholic faith, in the Auditorium. Register at tinyurl.com/AMA-Jan2027."
+   "text": "Auditorium. Open Q&A about the Catholic faith. Register via tinyurl.com/AMA-Jan2027."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612112139_English_Bulletin%2013%20Dec.pdf?alt=media&token=289b53ad-702c-4284-b37b-1d69c9a592e0",
-  "date": "2026-12-11"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612121354_English_Bulletin%2013%20Dec.pdf?alt=media&token=e87b5ba9-c17a-47f4-9dfa-eb37a9536b6f",
+  "date": "2026-12-12"
  },
  "disputes": [],
  "vs_mycatholic": {

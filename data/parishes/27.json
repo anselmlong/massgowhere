@@ -2,9 +2,9 @@
  "id": 27,
  "name": "Church of St Michael",
  "source_urls": [
-  "https://sh1.sendinblue.com/mk/sc/jSxRVnt0fgcr1dsNYwDEgNv6QEGy3RYa1TYWZm0J2LnMTsI0xhMdm6sZd6nvhmSqrwnJ7Uj-_GJureXGgQJMXTD5RsZWKg4?t=1796442040545"
+  "https://sh1.sendinblue.com/mk/sc/AY8PWbpQnqdcy8P3A_t_zgeB3dBBHkVW56RdrfWrbhv7U5N9KqdkZXkbZW4-8Z7IRsE3AO1MUZ0DIADg662aVqm1pdSeCNw?t=1797056780328"
  ],
- "fetched_at": "2026-12-05T12:31+08:00",
+ "fetched_at": "2026-12-12T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -208,28 +208,10 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Anticipated Sunday Mass"
+   "note": "Anticipatory Mass for Sunday"
   }
  ],
  "dated": [
-  {
-   "type": "Confession",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of St Michael",
-   "title": "City District Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "19:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Caroling",
-   "action": "add"
-  },
   {
    "type": "Mass",
    "date": "2026-12-24",
@@ -237,15 +219,6 @@
    "language": "English",
    "location": "",
    "title": "Christmas Eve Family Mass",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "22:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Caroling",
    "action": "add"
   },
   {
@@ -283,6 +256,51 @@
    "location": "",
    "title": "Christmas Day Mass",
    "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "language": "English",
+   "location": "",
+   "title": "Thanksgiving Mass, followed by fellowship",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "07:30",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "09:30",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "06:30",
+   "language": "English",
+   "location": "",
+   "title": "No 6.30am Mass on the Solemnity of Mary, Mother of God",
+   "action": "cancel"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "language": "English",
+   "location": "",
+   "title": "No 6pm Mass on the Solemnity of Mary, Mother of God",
+   "action": "cancel"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
@@ -295,45 +313,56 @@
  "info": {
   "confession": "30 minutes before the weekend Masses: Saturdays 5pm; Sundays 9am, 11am and 5pm.",
   "good_to_know": [
-   "Church of St Michael, 17 St Michael's Road, Singapore 327976.",
-   "Parish contact: 6291 9272, csm.secretariat@catholic.org.sg."
+   "Church of St Michael, 17 St Michael's Road, Singapore 327976; tel 6291 9272."
   ]
  },
  "events": [
   {
-   "date": "2026-12-10",
+   "date": "2026-12-16",
    "time": "20:00",
-   "title": "RCIA: Catholicism and Christianity",
-   "text": "St Michael's Room, Church of St Michael, 8pm. An open invitation to any Catholic who wants to rediscover the faith — just drop by."
+   "title": "City District Advent Penitential Service",
+   "text": "At the Church of St Teresa; come punctually at 8pm."
   },
   {
    "date": "2026-12-17",
    "time": "20:00",
-   "title": "RCIA: The Communion of Saints",
-   "text": "St Michael's Room, Church of St Michael, 8pm. An open invitation to any Catholic who wants to rediscover the faith — just drop by."
+   "title": "City District Advent Penitential Service",
+   "text": "At the Church of St Bernadette; come punctually at 8pm."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "20:00",
+   "title": "RCIA: Catholics and Christians",
+   "text": "Open to any Catholic who wants to rediscover the faith; drop by St Michael's Room at 8pm on Thursdays."
   },
   {
    "date": "2026-12-19",
    "time": "20:00",
-   "title": "Encounter: Praise and Worship — 'Come, Lord!'",
-   "text": "Worship Hall, 8pm. An evening of praise and worship for the parish."
+   "title": "Encounter Praise and Worship",
+   "text": "Theme: Come, Lord! In the Worship Hall at 8pm."
+  },
+  {
+   "date": "2026-12-28",
+   "time": "09:30",
+   "title": "Christmas Fiesta for Seniors",
+   "text": "9.30am to 1pm, a morning of fun, friendship and festive cheer for all seniors. Register at https://tinyurl.com/CSMChristmasGathering."
   },
   {
    "date": "2027-01-16",
    "time": "09:00",
-   "title": "Lead Like Jesus (session 1 of 2)",
-   "text": "Agape Village, 9am-5.30pm. A leadership module on heart-centred, servant leadership; register at www.catholicleader.sg. Second session on 23 Jan 2027."
+   "title": "Lead Like Jesus",
+   "text": "Two sessions on 16 and 23 Jan 2027, 9am-5.30pm at Agape Village; a leadership module grounded in the teachings of Jesus Christ. Register at www.catholicleader.sg."
   },
   {
-   "date": "2027-01-23",
-   "time": "09:00",
-   "title": "Lead Like Jesus (session 2 of 2)",
-   "text": "Agape Village, 9am-5.30pm. Second session of the leadership module; register at www.catholicleader.sg."
+   "date": "2027-10-17",
+   "time": "",
+   "title": "Pilgrimage to South Korea 2027",
+   "text": "17-26 October 2027 with Spiritual Director Rev. Fr. Henry Siew; limited to 35 pax. Register at https://tinyurl.com/CSM-pilgrimage-2027 by 31 Jan 2027 or when slots fill up."
   }
  ],
  "bulletin": {
-  "url": "https://sh1.sendinblue.com/mk/sc/jSxRVnt0fgcr1dsNYwDEgNv6QEGy3RYa1TYWZm0J2LnMTsI0xhMdm6sZd6nvhmSqrwnJ7Uj-_GJureXGgQJMXTD5RsZWKg4?t=1796442040545",
-  "date": "2026-12-06"
+  "url": "https://sh1.sendinblue.com/mk/sc/AY8PWbpQnqdcy8P3A_t_zgeB3dBBHkVW56RdrfWrbhv7U5N9KqdkZXkbZW4-8Z7IRsE3AO1MUZ0DIADg662aVqm1pdSeCNw?t=1797056780328",
+  "date": "2026-12-13"
  },
  "disputes": [],
  "vs_mycatholic": {
