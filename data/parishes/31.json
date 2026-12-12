@@ -2,9 +2,9 @@
  "id": 31,
  "name": "Church of Sts Peter and Paul",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2612021800_1206_2026.pdf?alt=media&token=7a8d9a51-2de0-4a3d-984f-3e051289cb23"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2612121157_1213_2026.pdf?alt=media&token=89c88233-1365-4889-8df6-f9ba43c48950"
  ],
- "fetched_at": "2026-12-03T12:31+08:00",
+ "fetched_at": "2026-12-12T12:34+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -38,7 +38,7 @@
    "type": "Devotion",
    "lang": "Mandarin",
    "loc": "",
-   "note": "Divine Mercy Devotion, 11.00am-12.30pm"
+   "note": "Divine Mercy Devotion"
   },
   {
    "d": 0,
@@ -180,7 +180,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Infant Jesus of Prague Novena, followed by Mass"
+   "note": "Infant Jesus of Prague Novena and Adoration, followed by Mass"
   },
   {
    "d": 4,
@@ -265,60 +265,6 @@
  ],
  "dated": [
   {
-   "type": "Confession",
-   "date": "2026-12-07",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of St Alphonsus Ligouri (Novena)",
-   "title": "Advent Penitential Service (City District)",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-09",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of the Sacred Heart",
-   "title": "Advent Penitential Service (City District)",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-10",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of St Joseph, Victoria Street (combined with SPP and OLOL)",
-   "title": "Advent Penitential Service (City District)",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of St Michael",
-   "title": "Advent Penitential Service (City District)",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of St Teresa",
-   "title": "Advent Penitential Service (City District)",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of St Bernadette",
-   "title": "Advent Penitential Service (City District)",
-   "action": "add"
-  },
-  {
    "type": "Other",
    "date": "2026-12-24",
    "time": "21:20",
@@ -366,7 +312,7 @@
   {
    "type": "Mass",
    "date": "2027-01-01",
-   "time": "10:00",
+   "time": "08:00",
    "language": "English",
    "location": "",
    "title": "Mary, the Holy Mother of God",
@@ -378,31 +324,29 @@
   "08:00"
  ],
  "notes": [
-  "No evening Mass every 3rd Wednesday of the month (Carmelite Friars' Community Day of Recollection).",
   "No evening Mass on a public holiday that falls on a weekday.",
+  "No evening Mass every 3rd Wednesday of the month (Carmelite Friars' Community Day of Recollection).",
   "No devotions or prayers on public holidays."
  ],
  "info": {
-  "adoration": "Sion Adorers Holy Hour: Saturdays 4.00pm-5.00pm.",
-  "confession": "Confessions are heard half an hour before weekday evening and weekend Masses. Not available on Thursday evenings (Infant Jesus devotion) or before the Sunday 8.30am Mandarin Mass.",
+  "adoration": "Holy Hour (Sion Adorers): Saturdays 4.00pm-5.00pm. Chapel of the Incarnation open Monday to Friday 8.00am-9.00pm, Saturday and Sunday 8.00am-6.00pm; closed on public holidays.",
+  "confession": "Confessions are heard half an hour before weekday evening Masses and before weekend Masses. They are not available on Thursday evenings (Infant Jesus devotion) or before the Sunday 8.30am Mandarin Mass.",
   "devotions": [
-   "Infant Jesus of Prague Novena: Thursdays 5.30pm, followed by Mass",
+   "Infant Jesus of Prague Novena and Adoration: Thursdays 5.30pm, followed by Mass",
    "Rosary: Saturdays 4.30pm",
-   "Divine Mercy Devotion: Mondays-Fridays 3.00pm-4.00pm, English",
-   "Divine Mercy Devotion: Sundays 11.00am-12.30pm, Mandarin"
+   "Divine Mercy Devotion: Monday to Friday 3.00pm-4.00pm (English); Sundays 11.00am-12.30pm (Mandarin)"
   ],
-  "office_hours": "Mon-Fri 9.30am-7.30pm; Sat 9.00am-5.00pm; Sun 9.00am-12.00pm; closed on public holidays.",
+  "office_hours": "Monday to Friday 9.30am-7.30pm; Saturday 9.00am-5.00pm; Sunday 9.00am-12nn; closed on public holidays.",
   "good_to_know": [
-   "Chapel of the Incarnation open Mon-Fri 8.00am-9.00pm, Sat-Sun 8.00am-6.00pm; closed on public holidays.",
-   "Car park open Mon-Fri 7.00am-7.00pm, Sat-Sun 7.00am-5.00pm; closed on public holidays.",
-   "Please do not give money to people begging in or around the church; refer them to Catholic Welfare Services or leave their details at the parish office.",
-   "Infant Jesus booklets are on sale at the church office for $5."
+   "Church premises open Monday to Friday 7.00am-7.00pm, Saturday and Sunday 7.00am-5.00pm; car park closed on public holidays.",
+   "Parish office: 225-A Queen Street, Singapore 188551; tel +65 6337 2585.",
+   "Infant Jesus booklets are on sale at the Church office for $5."
   ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2612021800_1206_2026.pdf?alt=media&token=7a8d9a51-2de0-4a3d-984f-3e051289cb23",
-  "date": "2026-12-02"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2612121157_1213_2026.pdf?alt=media&token=89c88233-1365-4889-8df6-f9ba43c48950",
+  "date": "2026-12-12"
  },
  "disputes": [],
  "vs_mycatholic": {

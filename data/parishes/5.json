@@ -2,9 +2,9 @@
  "id": 5,
  "name": "Church of the Holy Cross",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612050646_English_Bulletin%206%20Dec.pdf?alt=media&token=1d8f9e5f-8b9c-4a23-adb1-7a6a7c07940b"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612112139_English_Bulletin%2013%20Dec.pdf?alt=media&token=289b53ad-702c-4284-b37b-1d69c9a592e0"
  ],
- "fetched_at": "2026-12-05T12:31+08:00",
+ "fetched_at": "2026-12-12T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -55,10 +55,10 @@
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 1,
@@ -95,10 +95,10 @@
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 2,
@@ -135,10 +135,10 @@
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 3,
@@ -175,10 +175,10 @@
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 4,
@@ -215,10 +215,10 @@
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 5,
@@ -305,24 +305,6 @@
  ],
  "dated": [
   {
-   "type": "Devotion",
-   "date": "2026-12-12",
-   "time": "13:30",
-   "language": "English",
-   "location": "Church of Our Lady of Lourdes",
-   "title": "Prolife Rosary (Feast of Our Lady of Guadalupe)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-12",
-   "time": "14:00",
-   "language": "English",
-   "location": "Church of Our Lady of Lourdes",
-   "title": "Feast of Our Lady of Guadalupe Mass",
-   "action": "add"
-  },
-  {
    "type": "Confession",
    "date": "2026-12-18",
    "time": "20:00",
@@ -337,7 +319,7 @@
    "time": "12:15",
    "language": "English",
    "location": "",
-   "title": "No 12.15pm Mass (Clergy Advent Service)",
+   "title": "No 12.15pm Mass - Clergy Advent Service",
    "action": "cancel"
   },
   {
@@ -391,7 +373,7 @@
    "time": "12:15",
    "language": "English",
    "location": "",
-   "title": "No noon Mass on Christmas Day",
+   "title": "No Noon Mass on Christmas Day",
    "action": "cancel"
   },
   {
@@ -400,7 +382,7 @@
    "time": "18:00",
    "language": "English",
    "location": "",
-   "title": "Thanksgiving Mass (New Year's Eve)",
+   "title": "New Year's Eve Thanksgiving Mass",
    "action": "add"
   },
   {
@@ -431,66 +413,66 @@
    "action": "cancel"
   }
  ],
- "no_weekday_mass_on_public_holidays": true,
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "07:30"
  ],
  "notes": [
-  "On public holidays, Mass is at 7.30am only."
+  "On public holidays the usual weekday Masses give way to a single morning Mass."
  ],
  "info": {
   "adoration": "Adoration Room open daily until 10pm. Holy Hour: every 1st Friday at 8pm.",
   "devotions": [
-   "Novena Devotion: Saturdays 3.30pm"
+   "Novena Devotion: every Saturday at 3.30pm"
   ]
  },
  "events": [
   {
-   "date": "2026-12-08",
-   "time": "20:00",
-   "title": "Charismatic Renewal Movement (CRM) Praise & Worship",
-   "text": "All Saints Hall, 8pm. An evening of praise and worship; this week Philip Kok speaks on overcoming the works of the evil spirits. All are welcome. No further CRM sessions for the rest of the year."
-  },
-  {
-   "date": "2026-12-10",
-   "time": "19:30",
-   "title": "Faith Enrichment (RCIA): Baptism and Confirmation",
-   "text": "All Saints Hall, 7.30-9.30pm. Open to all who wish to enrich their faith; no pre-registration needed."
-  },
-  {
    "date": "2026-12-17",
    "time": "19:30",
-   "title": "Faith Enrichment (RCIA): The Eucharist",
-   "text": "All Saints Hall, 7.30-9.30pm. Open to all; no pre-registration needed."
+   "title": "Faith Enrichment - RCIA: The Eucharist",
+   "text": "Thursdays 7.30-9.30pm in All Saints Hall; this session is on the Eucharist. No pre-registration needed, all are welcome. No session on 24 and 31 December."
   },
   {
    "date": "2026-12-26",
    "time": "20:00",
    "title": "Christmas Carols",
-   "text": "Auditorium, 8pm. Come and share in the joy of Christmas; register at tinyurl.com/holycross-carol."
+   "text": "An evening of carols in the Auditorium. Register at tinyurl.com/holycross-carol or by scanning the QR code."
   },
   {
    "date": "2026-12-31",
    "time": "18:00",
    "title": "Year End Party - Ring in 2027",
-   "text": "Thanksgiving Mass at 6pm, then dinner at the canteen for ticket holders, with games, singing and dancing till 1am. Tickets $10 for adults, $5 for children under 12; register at tinyurl.com/CHC-YEP-2026."
+   "text": "Thanksgiving Mass at 6pm, then dinner at the canteen for ticket holders with games, singing and dancing till 1am. Tickets SGD 10 for adults, SGD 5 for children below 12, via tinyurl.com/CHC-YEP-2026."
+  },
+  {
+   "date": "2027-01-02",
+   "time": "20:00",
+   "title": "Movie Night - Good Sam",
+   "text": "Film screening in the Auditorium; free dinner at the canteen from 7pm. Register at tinyurl.com/movie-night-2Jan."
   },
   {
    "date": "2027-01-09",
    "time": "11:00",
    "title": "Catechism Ministry Briefing for Parents",
-   "text": "Auditorium, 11am-12pm. For parents of children aged 5-7 new to Catechism and of children/teens aged 5-14 who attended Catechism 2026; Fr Terence Pereira gives the briefing. Register at tinyurl.com/9Jan2027ParentsBriefing."
+   "text": "11am-12pm in the Auditorium, given by Fr Terence Pereira for parents of children new to Catechism (aged 5-7) and those who attended Catechism in 2026. Register at tinyurl.com/9Jan2027ParentsBriefing."
   },
   {
-   "date": "2027-02-21",
-   "time": "",
-   "title": "A Journey of Faith to India (Pilgrimage)",
-   "text": "21 Feb - 2 Mar 2027, led by Fr John King Bharath, following the footsteps of the Apostles and Saints with daily Masses. $3,725 single room / $2,870 twin room; contact Diana at 9186 0616."
+   "date": "2027-01-16",
+   "time": "19:30",
+   "title": "Sizzle & Sauce @ Holy Cross",
+   "text": "BBQ fellowship at the Church Foyer. Tickets SGD 10 for adults, SGD 5 for children below 12; register at tinyurl.com/BBQ-16Jan and pay via PayNow to UEN T08CC4054D, reference BBQ0127-(Name)."
+  },
+  {
+   "date": "2027-01-29",
+   "time": "20:00",
+   "title": "Evening Discovery: Ask Our Priests Anything",
+   "text": "Open Q&A with the parish priests about the Catholic faith, in the Auditorium. Register at tinyurl.com/AMA-Jan2027."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612050646_English_Bulletin%206%20Dec.pdf?alt=media&token=1d8f9e5f-8b9c-4a23-adb1-7a6a7c07940b",
-  "date": "2026-12-05"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612112139_English_Bulletin%2013%20Dec.pdf?alt=media&token=289b53ad-702c-4284-b37b-1d69c9a592e0",
+  "date": "2026-12-11"
  },
  "disputes": [],
  "vs_mycatholic": {

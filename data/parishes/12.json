@@ -2,9 +2,9 @@
  "id": 12,
  "name": "Church of Our Lady of Perpetual Succour",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612050909_2nd_Sunday%20of%20Advent%20%206%20Dec%202026.pdf?alt=media&token=db5eff7e-e0a7-4538-9792-2c35e859e5f9"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612120926_3rd_Sunday%20of%20Advent%20%2013%20Dec%202026.pdf?alt=media&token=55068077-9ec3-42ea-8bff-afe34e708510"
  ],
- "fetched_at": "2026-12-05T12:32+08:00",
+ "fetched_at": "2026-12-12T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -42,19 +42,6 @@
   },
   {
    "d": 0,
-   "t": "10:30",
-   "weeks": [
-    2,
-    4
-   ],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Liturgy of the Word for Children"
-  },
-  {
-   "d": 0,
    "t": "12:30",
    "weeks": [],
    "except": [],
@@ -73,7 +60,7 @@
    "type": "Mass",
    "lang": "Tagalog",
    "loc": "",
-   "note": ""
+   "note": "5th Sunday of the month"
   },
   {
    "d": 0,
@@ -85,7 +72,7 @@
    "type": "Mass",
    "lang": "Bahasa Indonesia",
    "loc": "",
-   "note": ""
+   "note": "2nd Sunday of the month"
   },
   {
    "d": 0,
@@ -285,7 +272,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena service"
+   "note": "Novena Service"
   },
   {
    "d": 6,
@@ -310,30 +297,21 @@
  ],
  "dated": [
   {
-   "type": "Confession",
-   "date": "2026-12-10",
-   "time": "10:30",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-10",
-   "time": "20:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
    "type": "Mass",
    "date": "2026-12-15",
    "time": "20:00",
    "language": "Tagalog",
    "location": "",
-   "title": "Simbang Gabi",
+   "title": "Simbang Gabi (OLPS Filipino Community)",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2026-12-16",
+   "time": "18:45",
+   "language": "English",
+   "location": "",
+   "title": "St Pio Devotion (after the 6.00pm Mass)",
    "action": "add"
   },
   {
@@ -342,7 +320,7 @@
    "time": "18:00",
    "language": "English",
    "location": "",
-   "title": "Children's Vigil Mass",
+   "title": "Christmas Eve Children's Vigil Mass",
    "action": "add"
   },
   {
@@ -351,7 +329,7 @@
    "time": "21:00",
    "language": "English",
    "location": "",
-   "title": "Vigil Mass",
+   "title": "Christmas Eve Vigil Mass",
    "action": "add"
   },
   {
@@ -398,39 +376,95 @@
    "location": "",
    "title": "Christmas Day Mass",
    "action": "add"
+  },
+  {
+   "type": "Adoration",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Year-End Thanksgiving Holy Hour",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Year-End Thanksgiving Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "10:30",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Other",
+   "date": "2027-01-17",
+   "time": "15:00",
+   "language": "English",
+   "location": "",
+   "title": "Infant Baptism",
+   "action": "add"
   }
  ],
- "no_weekday_mass_on_public_holidays": true,
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "08:00"
  ],
  "notes": [
-  "Weekday Mass on a Public holiday is at 08:00 only.",
-  "Adoration room is closed every Wednesday from 10:00 to 12:00 for cleaning.",
-  "Mass Intentions can be submitted online via myCatholicSG. Do not pay directly to OLPS' UEN for Mass Intentions."
+  "Parking is not available at St Stephen's School on 24 December."
  ],
  "info": {
-  "adoration": "Adoration room: 06:00 to 22:15 daily (closed every Wednesday from 10:00 to 12:00 for cleaning).",
-  "confession": "30 minutes before Weekend Mass in the Main Church.",
-  "office_hours": "Parish Office: Mon & Sat 09:00-18:00; Tue-Fri 09:00-20:00; Sun 09:00-13:00; closed on public holidays.",
+  "adoration": "Adoration room open 6.00am to 10:15pm daily, closed every Wednesday 10.00am-12 noon for cleaning.",
+  "confession": "30 minutes before every weekend Mass, in the Main Church.",
+  "devotions": [
+   "Divine Mercy Devotion: Tuesdays 6.45pm in the Main Church",
+   "Rosary Prayers: Mondays to Fridays 5.15pm in the Main Church",
+   "Christian Meditation: Wednesdays 8pm in St John/St Luke room"
+  ],
+  "office_hours": "Parish Office: Mon & Sat 9am-6pm; Tue-Fri 9am-8pm; Sun 9am-1pm; closed on public holidays.",
   "good_to_know": [
-   "Anointing of the Sick: contact the Parish Office.",
-   "Funerals: contact the Parish Office for availability of the church and priest before booking cremation time.",
-   "House Blessing: email the Parish Office to make a request.",
-   "Infant Baptism: refer to website for details and application form."
+   "OLPS Church carpark is open 5.30am-10.30pm daily.",
+   "Extra parking at St Stephen's School: Saturdays 3.00pm-7.00pm, Sundays 8.00am-2.00pm; no overnight parking.",
+   "Standing along the aisles during Mass and services is not permitted; please keep walkways and exits clear."
   ]
  },
  "events": [
   {
-   "date": "2026-12-12",
-   "time": "",
-   "title": "OLPS Youth Ministry Day of Recollection",
-   "text": "Inviting Youth and Young Adults ages 15-35. Venue: OLPS Verbist Hall. Speakers: Sr Fiona and Fr Valerian. Material fees: $10/- All meals provided. Register: https://forms.gle/oYTBaiRK4y6ivrFW8"
+   "date": "2026-12-14",
+   "time": "20:00",
+   "title": "Advent Penitential Service",
+   "text": "At the Church of Divine Mercy. All are welcome to come for the Sacrament of Reconciliation."
+  },
+  {
+   "date": "2026-12-15",
+   "time": "20:00",
+   "title": "Advent Penitential Service",
+   "text": "At the Church of Our Lady Queen of Peace. All are welcome to come for the Sacrament of Reconciliation."
+  },
+  {
+   "date": "2026-12-16",
+   "time": "20:00",
+   "title": "Advent Penitential Service",
+   "text": "At the Church of St Stephen. All are welcome to come for the Sacrament of Reconciliation."
+  },
+  {
+   "date": "2027-01-10",
+   "time": "13:30",
+   "title": "Infant Baptism Preparation Session",
+   "text": "Compulsory session for parents and godparents of infants to be baptised on 17 Jan 2027. Registration closes 3 Jan at 12pm; forms and documents go to the Parish Secretary (no submission by email)."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612050909_2nd_Sunday%20of%20Advent%20%206%20Dec%202026.pdf?alt=media&token=db5eff7e-e0a7-4538-9792-2c35e859e5f9",
-  "date": "2026-12-05"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612120926_3rd_Sunday%20of%20Advent%20%2013%20Dec%202026.pdf?alt=media&token=55068077-9ec3-42ea-8bff-afe34e708510",
+  "date": "2026-12-12"
  },
  "disputes": [],
  "vs_mycatholic": {
