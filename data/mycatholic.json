@@ -6454,15 +6454,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-11",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-15",
 "type": "Mass",
 "t": "20:00",
@@ -7234,24 +7225,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-11",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-11",
-"type": "Mass",
-"t": "18:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "07:00",
@@ -7580,24 +7553,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-11",
-"type": "Adoration",
-"t": "09:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-11",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-18",
 "type": "Adoration",
 "t": "09:30",
@@ -7748,15 +7703,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Pre-Mass Carolling 5.00pm"
-},
-{
-"k": "a",
-"date": "2026-12-11",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "a",
@@ -9039,24 +8985,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-11",
-"type": "Confession",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-11",
-"type": "Adoration",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2027-01-08",
 "type": "Confession",
 "t": "18:30",
@@ -9375,6 +9303,42 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2027-03-10",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-10",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-10",
+"type": "Devotion",
+"t": "17:15",
+"lang": "English",
+"loc": "Main Church",
+"note": "Rosary"
+},
+{
+"k": "r",
+"date": "2027-03-05",
+"type": "Adoration",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Holy Hour with Devotion to the Sacred Heart of Jesus"
+},
+{
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
@@ -9399,7 +9363,7 @@
 "t": "23:59",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas Midnight Mass"
+"note": "Christmas Midnight Mass - 12 midnight"
 },
 {
 "k": "a",
@@ -9460,15 +9424,6 @@
 "date": "2026-12-31",
 "type": "Adoration",
 "t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2027-01-01",
-"type": "Mass",
-"t": "08:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -9559,6 +9514,96 @@
 "date": "2027-03-10",
 "type": "Mass",
 "t": "08:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-12",
+"type": "Devotion",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-12",
+"type": "Devotion",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-19",
+"type": "Devotion",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-19",
+"type": "Devotion",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-26",
+"type": "Devotion",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-26",
+"type": "Devotion",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-05",
+"type": "Devotion",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-05",
+"type": "Devotion",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-12",
+"type": "Devotion",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-12",
+"type": "Devotion",
+"t": "18:30",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -9821,24 +9866,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-11",
-"type": "Confession",
-"t": "10:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-11",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-20",
 "type": "Mass",
 "t": "20:00",
@@ -10085,6 +10112,15 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2026-12-26",
+"type": "Mass",
+"t": "19:30",
+"lang": "Tagalog",
+"loc": "Main Church",
+"note": ""
+},
+{
 "k": "a",
 "date": "2026-12-15",
 "type": "Confession",
@@ -10155,6 +10191,15 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year · No 6:30pm Mass"
+},
+{
+"k": "a",
+"date": "2026-12-18",
+"type": "Mass",
+"t": "19:30",
+"lang": "Tagalog",
+"loc": "Main Church",
+"note": "Simbang Gabi"
 }
 ],
 "14": [
@@ -10180,15 +10225,6 @@
 "k": "r",
 "date": "2026-12-25",
 "type": "Adoration",
-"t": "19:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Begins immediately after 6.30pm Mass"
-},
-{
-"k": "r",
-"date": "2026-12-11",
-"type": "Devotion",
 "t": "19:00",
 "lang": "English",
 "loc": "Main Church",
@@ -10283,15 +10319,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-11",
-"type": "Devotion",
-"t": "19:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Begins immediately after the 6.30pm Mass"
 },
 {
 "k": "a",
@@ -11226,15 +11253,6 @@
 "note": ""
 },
 {
-"k": "o",
-"date": "2026-12-11",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Mass followed by prayer and reflection as we build our Nativity Crib @ Piazza"
-},
-{
 "k": "a",
 "date": "2026-12-15",
 "type": "Mass",
@@ -11496,15 +11514,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year Day"
-},
-{
-"k": "a",
-"date": "2026-12-11",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 }
 ],
 "31": [
