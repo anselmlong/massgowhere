@@ -2,24 +2,14 @@
  "id": 4,
  "name": "Church of Divine Mercy",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612120901_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.1.pdf?alt=media&token=f09f6987-852d-408b-ac12-30f9a570de01"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612141229_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.2.pdf?alt=media&token=6577422e-e390-452a-b35d-3ff418468277"
  ],
- "fetched_at": "2026-12-12T12:32+08:00",
+ "fetched_at": "2026-12-14T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
  ],
  "rules": [
-  {
-   "d": 0,
-   "t": "06:40",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "Confessional",
-   "note": "20 minutes before weekend Masses"
-  },
   {
    "d": 0,
    "t": "07:00",
@@ -32,16 +22,6 @@
   },
   {
    "d": 0,
-   "t": "08:40",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "Confessional",
-   "note": "20 minutes before weekend Masses"
-  },
-  {
-   "d": 0,
    "t": "09:00",
    "weeks": [],
    "except": [],
@@ -49,16 +29,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 0,
-   "t": "11:10",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "Confessional",
-   "note": "20 minutes before weekend Masses"
   },
   {
    "d": 0,
@@ -78,7 +48,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Home Divine Mercy"
+   "note": ""
   },
   {
    "d": 0,
@@ -87,18 +57,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Divine Mercy Chaplet"
-  },
-  {
-   "d": 0,
-   "t": "17:10",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "Confessional",
-   "note": "20 minutes before weekend Masses"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 0,
@@ -118,7 +78,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 1,
@@ -137,8 +97,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Adoration Room/Chapel",
-   "note": "Divine Mercy Chaplet"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 1,
@@ -148,7 +108,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Vespers"
+   "note": ""
   },
   {
    "d": 1,
@@ -168,7 +128,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Home Divine Mercy"
+   "note": ""
   },
   {
    "d": 2,
@@ -178,7 +138,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 2,
@@ -197,8 +157,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Adoration Room/Chapel",
-   "note": "Divine Mercy Chaplet"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 2,
@@ -208,7 +168,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Vespers"
+   "note": ""
   },
   {
    "d": 2,
@@ -228,7 +188,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Home Divine Mercy"
+   "note": ""
   },
   {
    "d": 3,
@@ -238,7 +198,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 3,
@@ -257,8 +217,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Adoration Room/Chapel",
-   "note": "Divine Mercy Chaplet"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 3,
@@ -268,7 +228,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Vespers"
+   "note": ""
   },
   {
    "d": 3,
@@ -288,7 +248,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Home Divine Mercy"
+   "note": ""
   },
   {
    "d": 4,
@@ -298,7 +258,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 4,
@@ -317,8 +277,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Adoration Room/Chapel",
-   "note": "Divine Mercy Chaplet"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 4,
@@ -328,7 +288,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Vespers"
+   "note": ""
   },
   {
    "d": 4,
@@ -348,7 +308,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Home Divine Mercy"
+   "note": ""
   },
   {
    "d": 5,
@@ -358,7 +318,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds"
+   "note": ""
   },
   {
    "d": 5,
@@ -377,8 +337,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Adoration Room/Chapel",
-   "note": "Divine Mercy Chaplet"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 5,
@@ -388,7 +348,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Vespers"
+   "note": ""
   },
   {
    "d": 5,
@@ -408,7 +368,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Home Divine Mercy"
+   "note": ""
   },
   {
    "d": 6,
@@ -427,8 +387,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Adoration Room/Chapel",
-   "note": "Divine Mercy Chaplet"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 6,
@@ -437,18 +397,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Divine Mercy Chaplet"
-  },
-  {
-   "d": 6,
-   "t": "17:10",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "Confessional",
-   "note": "20 minutes before weekend Masses"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 6,
@@ -458,7 +408,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": ""
   },
   {
    "d": 6,
@@ -470,7 +420,7 @@
    "type": "Mass",
    "lang": "Tagalog",
    "loc": "",
-   "note": "Every 3rd Saturday"
+   "note": ""
   },
   {
    "d": 6,
@@ -480,286 +430,68 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Home Divine Mercy"
+   "note": ""
   }
  ],
- "dated": [
-  {
-   "type": "Confession",
-   "date": "2026-12-14",
-   "time": "10:30",
-   "language": "English",
-   "location": "Church of Divine Mercy",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-14",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of Divine Mercy",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Rosary",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Mass",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Rosary",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Mass",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Rosary",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Rosary",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Rosary",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-23",
-   "time": "19:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Rosary",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-23",
-   "time": "20:00",
-   "language": "English",
-   "location": "CDM Main Church",
-   "title": "Simbang Gabi Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "18:00",
-   "language": "English",
-   "location": "CDM",
-   "title": "Christmas Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:00",
-   "language": "English",
-   "location": "CDM",
-   "title": "Christmas Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "23:45",
-   "language": "English",
-   "location": "CDM",
-   "title": "Christmas Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "07:00",
-   "language": "English",
-   "location": "CDM",
-   "title": "Christmas Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "09:00",
-   "language": "English",
-   "location": "CDM",
-   "title": "Christmas Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "11:30",
-   "language": "English",
-   "location": "CDM",
-   "title": "Christmas Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "06:30",
-   "language": "English",
-   "location": "Chapel",
-   "title": "Thanksgiving Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "18:15",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Thanksgiving Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "08:00",
-   "language": "English",
-   "location": "CDM",
-   "title": "New Year Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "10:00",
-   "language": "English",
-   "location": "CDM",
-   "title": "New Year Mass",
-   "action": "add"
-  },
-  {
-   "type": "Adoration",
-   "date": "2027-01-01",
-   "time": "11:00",
-   "language": "English",
-   "location": "CDM",
-   "title": "Holy Hour",
-   "action": "add"
-  }
- ],
- "no_weekday_mass_on_public_holidays": false,
+ "dated": [],
+ "no_weekday_mass_on_public_holidays": true,
  "public_holiday_masses": [
   "08:00"
  ],
  "notes": [
+  "No weekday Mass on public holidays.",
   "Weekday morning and evening English Mass times remain the same during Simbang Gabi."
  ],
  "info": {
-  "confession": "Confessions are available 20 minutes before all weekend Masses at the confessional.",
-  "devotions": [
-   "Lauds Weekdays 6.10am",
-   "Vespers Weekdays 6.00pm",
-   "Divine Mercy Chaplet Sat & Sun, 5pm (Main Church)",
-   "Divine Mercy Chaplet Mon to Sun, 3pm (Adoration Room/Chapel)",
-   "Home Divine Mercy Mon to Sat 8pm • Sun 3pm"
-  ],
-  "office_hours": "Mon - Fri | 10.30 am - 6pm; Sat | 9am - 5pm; Sun | 9am - 1pm; Closed for lunch daily from 1-2pm; Closed on weekdays public holidays"
+  "confession": "Confessions are available 20 minutes before all weekend Masses at the confessional."
  },
  "events": [
   {
    "date": "2026-12-18",
    "time": "19:30",
-   "title": "NCC Costa Grove",
-   "text": "At Blk 588C Pasir Ris Drive 3, S(513588). Contact Tania @ 91094492."
+   "title": "NCC Costa Grove Gathering",
+   "text": "NCC Costa Grove Gathering"
   },
   {
    "date": "2026-12-18",
    "time": "19:30",
-   "title": "NCC Tampines Boulevard",
-   "text": "At Blk 646B Tampines St 62 S(522646). Contact Kelly @ 90699308."
+   "title": "NCC Tampines Boulevard Gathering",
+   "text": "NCC Tampines Boulevard Gathering"
   },
   {
    "date": "2026-12-19",
    "time": "14:00",
-   "title": "NCC Tampines Boulevard",
-   "text": "At Blk 646B Tampines St 62 S(522646). Contact Kelly @ 90699308."
+   "title": "NCC Tampines Boulevard Gathering",
+   "text": "NCC Tampines Boulevard Gathering"
   },
   {
    "date": "2026-12-20",
    "time": "19:00",
-   "title": "NCC Qbay",
-   "text": "At 7 Tampines Street 86 Qbay Residences S(528586). Contact Charles @ 91702596."
+   "title": "NCC Qbay Gathering",
+   "text": "NCC Qbay Gathering"
   },
   {
    "date": "2026-12-24",
    "time": "20:30",
-   "title": "Christmas Cantata",
-   "text": "At CDM."
+   "title": "Cantata",
+   "text": "Cantata"
   },
   {
    "date": "2026-12-24",
    "time": "23:30",
-   "title": "Christmas Cantata",
-   "text": "At CDM."
+   "title": "Cantata",
+   "text": "Cantata"
   },
   {
    "date": "2026-12-30",
    "time": "20:00",
    "title": "The Mass Readings Explained (MRE) Group",
-   "text": "Resumes at Parish Hall."
-  },
-  {
-   "date": "2027-01-16",
-   "time": "",
-   "title": "Lead Like Jesus (LLJ)",
-   "text": "A two-session programme on Christ-centred leadership, focusing on servant leadership, integrity and compassion. Find out more at catholicleader.sg/lead-like-jesus-llj/."
-  },
-  {
-   "date": "2027-01-23",
-   "time": "",
-   "title": "Lead Like Jesus (LLJ)",
-   "text": "A two-session programme on Christ-centred leadership, focusing on servant leadership, integrity and compassion. Find out more at catholicleader.sg/lead-like-jesus-llj/."
+   "text": "The Mass Readings Explained (MRE) Group resumes"
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612120901_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.1.pdf?alt=media&token=f09f6987-852d-408b-ac12-30f9a570de01",
-  "date": "2026-12-12"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612141229_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.2.pdf?alt=media&token=6577422e-e390-452a-b35d-3ff418468277",
+  "date": "2026-12-14"
  },
  "disputes": [],
  "vs_mycatholic": {

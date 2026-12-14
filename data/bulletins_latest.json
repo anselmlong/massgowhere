@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-13T12:31+08:00",
+ "fetchedAt": "2026-12-14T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -26,8 +26,8 @@
   "4": {
    "from": "myCatholicSG",
    "title": "12/13 December - Vol 50 - 3rd Sunday of Advent",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612120901_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.1.pdf?alt=media&token=f09f6987-852d-408b-ac12-30f9a570de01",
+   "date": "2026-12-14",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612141229_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.2.pdf?alt=media&token=6577422e-e390-452a-b35d-3ff418468277",
    "page": "https://mycatholic.sg/bulletin/divinemercy"
   },
   "5": {
