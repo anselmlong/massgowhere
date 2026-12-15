@@ -2,9 +2,9 @@
  "id": 1,
  "name": "Blessed Sacrament Church",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612121746_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=a5fe357f-299f-4313-9e19-e6782427996c"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612141348_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=f3ade1d1-ac81-4409-904e-b10885d4cd9d"
  ],
- "fetched_at": "2026-12-12T21:02+08:00",
+ "fetched_at": "2026-12-15T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -50,7 +50,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": "Last Sunday of the month"
+   "note": ""
   },
   {
    "d": 0,
@@ -74,7 +74,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "3rd Sunday of the month"
+   "note": ""
+  },
+  {
+   "d": 0,
+   "t": "17:30",
+   "weeks": [],
+   "except": [],
+   "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
   },
   {
    "d": 1,
@@ -300,7 +310,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Anticipated Sunday Mass"
+   "note": ""
   },
   {
    "d": 6,
@@ -312,7 +322,7 @@
    "type": "Mass",
    "lang": "Tamil",
    "loc": "",
-   "note": "3rd Saturday of the month"
+   "note": ""
   }
  ],
  "dated": [
@@ -322,7 +332,7 @@
    "time": "20:00",
    "language": "English",
    "location": "",
-   "title": "Simbang Gabi Mass",
+   "title": "",
    "action": "add"
   },
   {
@@ -331,34 +341,16 @@
    "time": "20:00",
    "language": "English",
    "location": "",
-   "title": "Simbang Gabi Mass",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-23",
-   "time": "19:30",
-   "language": "English",
-   "location": "",
-   "title": "Simbang Gabi Rosary",
+   "title": "",
    "action": "add"
   },
   {
    "type": "Mass",
    "date": "2026-12-24",
    "time": "19:30",
-   "language": "Chinese",
+   "language": "Mandarin",
    "location": "",
-   "title": "Christmas Eve Mass (Mandarin)",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "20:50",
-   "language": "",
-   "location": "",
-   "title": "Christmas Pageant",
+   "title": "",
    "action": "add"
   },
   {
@@ -367,25 +359,16 @@
    "time": "21:30",
    "language": "English",
    "location": "",
-   "title": "Christmas Eve Mass (English)",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "23:20",
-   "language": "",
-   "location": "",
-   "title": "Christmas Pageant",
+   "title": "",
    "action": "add"
   },
   {
    "type": "Mass",
    "date": "2026-12-25",
    "time": "09:00",
-   "language": "Chinese",
+   "language": "Mandarin",
    "location": "",
-   "title": "Christmas Day Mass (Mandarin)",
+   "title": "",
    "action": "add"
   },
   {
@@ -394,33 +377,41 @@
    "time": "11:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Day Mass (English)",
+   "title": "",
    "action": "add"
   },
   {
-   "type": "Confession",
-   "date": "2026-12-17",
-   "time": "20:00",
+   "type": "Devotion",
+   "date": "2026-12-23",
+   "time": "19:30",
+   "language": "",
+   "location": "",
+   "title": "Rosary",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2026-12-24",
+   "time": "19:00",
    "language": "Chinese",
-   "location": "St Ignatius Church",
-   "title": "Penance Service (West District)",
+   "location": "",
+   "title": "Carolling",
    "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
- "notes": [],
+ "notes": [
+  "Canteen closed from 13 Dec 2026 to 10 Jan 2027."
+ ],
  "info": {
-  "adoration": "Eucharistic Adoration: 1st Friday 7pm (Sacred Heart of Jesus); 1st Saturday 9am (Immaculate Heart of Mary).",
-  "confession": "Confession is available 15 minutes before every Mass.",
-  "devotions": [
-   "Divine Mercy: Fridays 8pm",
-   "Intercessory Prayers: 2nd Friday 7.45pm",
-   "Novena to Our Blessed Mother: Saturdays 5pm"
-  ],
-  "office_hours": "10am-6pm (Tel: 64740582)",
+  "confession": "Confession available 15 minutes before Masses.",
+  "office_hours": "Parish office: 10am-6pm, Tel: 64740582.",
   "good_to_know": [
-   "The Tent (canteen) is closed from 13 Dec 2026 and reopens on 10 Jan 2027."
+   "Anointing of the Sick: make an appointment with the Secretariat.",
+   "Holy Matrimony: inform the Priest at least 6 months before booking the Church for the Wedding Mass/Service.",
+   "Infant Baptism: every 2nd Sunday of the month at 5.30pm Mass; register 2 weeks in advance.",
+   "Bereavement: contact the Secretariat for help and advice before contacting a Funeral Director."
   ]
  },
  "events": [
@@ -428,18 +419,24 @@
    "date": "2026-12-17",
    "time": "09:00",
    "title": "BSC Church Clean Up",
-   "text": "Come and help clean and spruce up the church, 9am-12pm. If you can lend a hand, contact Lilian 9766 5485 or Benraja 9785 0408."
+   "text": "Church clean up from 9am to 12pm. Contact Lilian 9766 5485 or Benraja 9785 0408."
   },
   {
-   "date": "2027-01-16",
-   "time": "",
-   "title": "2027 Parish Catechesis (L7) begins",
-   "text": "For baptised children aged 7 or ready for the L7 youth catechism class. Register by emailing bsc.catechesis@catholic.org.sg; no fee, donations welcome."
+   "date": "2026-12-24",
+   "time": "20:50",
+   "title": "Christmas Pageant",
+   "text": "Christmas Pageant at 8:50 PM."
+  },
+  {
+   "date": "2026-12-24",
+   "time": "23:20",
+   "title": "Christmas Pageant",
+   "text": "Christmas Pageant at 11:20 PM."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612121746_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=a5fe357f-299f-4313-9e19-e6782427996c",
-  "date": "2026-12-12"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612141348_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=f3ade1d1-ac81-4409-904e-b10885d4cd9d",
+  "date": "2026-12-14"
  },
  "disputes": [],
  "vs_mycatholic": {
@@ -484,13 +481,6 @@
     "Mass",
     "Sunday",
     "15:15",
-    [],
-    []
-   ],
-   [
-    "Mass",
-    "Sunday",
-    "17:30",
     [],
     []
    ]

@@ -1,12 +1,13 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-14T12:31+08:00",
+ "fetchedAt": "2026-12-15T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
-   "title": "13th - 19th Dec 2026",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612121746_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=a5fe357f-299f-4313-9e19-e6782427996c",
+   "title": "13th Dec - 19th Dec 2026",
+   "date": "2026-12-14",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612141348_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=f3ade1d1-ac81-4409-904e-b10885d4cd9d",
+   "for": "2019-12-13",
    "page": "https://mycatholic.sg/bulletin/blessedsacrament"
   },
   "2": {
@@ -46,9 +47,9 @@
   },
   "7": {
    "from": "myCatholicSG",
-   "title": "3rd Sunday of Advent",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612111727_CHS_Print%20Bulletin%2020261213.pdf?alt=media&token=9fe9191f-b36e-4c51-804b-139caf8f6940",
+   "title": "3rd Sunday of Advent (Gaudete Sunday)",
+   "date": "2026-12-15",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612151007_CHS_Interactive%20Bulletin%2020261213.pdf?alt=media&token=1ca19a28-61a9-4c35-9423-3bf4073eebc7",
    "page": "https://mycatholic.sg/bulletin/holyspirit"
   },
   "8": {
