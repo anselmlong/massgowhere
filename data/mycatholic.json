@@ -6901,15 +6901,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-14",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-15",
 "type": "Mass",
 "t": "20:00",
@@ -10578,15 +10569,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-14",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-15",
 "type": "Mass",
 "t": "20:00",
@@ -10896,15 +10878,6 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-14",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Advent Penitential"
 },
 {
 "k": "a",
@@ -12403,15 +12376,6 @@
 "date": "2027-02-06",
 "type": "Mass",
 "t": "11:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-14",
-"type": "Confession",
-"t": "20:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
