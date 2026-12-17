@@ -6445,15 +6445,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-15",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-16",
 "type": "Mass",
 "t": "20:00",
@@ -6898,15 +6889,6 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-15",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -8212,15 +8194,6 @@
 },
 {
 "k": "o",
-"date": "2026-12-15",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "o",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "17:00",
@@ -8465,15 +8438,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas · Christmas 2026"
-},
-{
-"k": "a",
-"date": "2026-12-15",
-"type": "Other",
-"t": "20:00",
-"lang": "English / Chinese",
-"loc": "Main Church",
-"note": "Service · Penitential Service @ 8pm"
 }
 ],
 "10": [
@@ -9457,15 +9421,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-15",
-"type": "Mass",
-"t": "20:00",
-"lang": "English / Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2027-03-10",
 "type": "Mass",
 "t": "08:00",
@@ -9681,15 +9636,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas · Christmas Day"
-},
-{
-"k": "a",
-"date": "2026-12-15",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "a",
@@ -10077,15 +10023,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-15",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "19:30",
@@ -10414,15 +10351,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-15",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-20",
 "type": "Mass",
 "t": "20:00",
@@ -10566,15 +10494,6 @@
 "lang": "Multi-Lingual",
 "loc": "Main Church",
 "note": "Year-End Thanksgiving Mass"
-},
-{
-"k": "a",
-"date": "2026-12-15",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -11188,15 +11107,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-15",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi Mass"
 },
 {
 "k": "a",
