@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-16T12:31+08:00",
+ "fetchedAt": "2026-12-17T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -117,9 +117,9 @@
   },
   "17": {
    "from": "myCatholicSG",
-   "title": "Bulletin 13th December till 19th December 2026",
-   "date": "2026-12-09",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612091626_2._Novena%2013%20December%20%20to%2019%20December%20ROSE.pdf?alt=media&token=530aacff-ff0f-431d-a93f-9628d2439db6",
+   "title": "Bulletin 20th December till 26th December 2026",
+   "date": "2026-12-16",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612161618_3._Novena%2020%20December%20to%2026%20December%20HS.pdf?alt=media&token=95073e10-4f8e-481e-b4a5-04d4c21bb995",
    "page": "https://mycatholic.sg/bulletin/novena"
   },
   "18": {
@@ -181,7 +181,7 @@
   "26": {
    "from": "website",
    "title": "",
-   "date": "2026-12-11",
+   "date": "2026-12-17",
    "url": "https://www.stmary.sg/announcements",
    "page": "https://www.stmary.sg/announcements",
    "kind": "announcements"

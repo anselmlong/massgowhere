@@ -2,9 +2,9 @@
  "id": 17,
  "name": "Church of St Alphonsus (Novena Church)",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612091626_2._Novena%2013%20December%20%20to%2019%20December%20ROSE.pdf?alt=media&token=530aacff-ff0f-431d-a93f-9628d2439db6"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612161618_3._Novena%2020%20December%20to%2026%20December%20HS.pdf?alt=media&token=95073e10-4f8e-481e-b4a5-04d4c21bb995"
  ],
- "fetched_at": "2026-12-10T12:31+08:00",
+ "fetched_at": "2026-12-17T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -168,7 +168,17 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion"
+   "note": "Novena Devotions"
+  },
+  {
+   "d": 6,
+   "t": "08:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "until 10am"
   },
   {
    "d": 6,
@@ -178,7 +188,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion"
+   "note": "Novena Devotions"
   },
   {
    "d": 6,
@@ -188,7 +198,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion"
+   "note": "Novena Devotions"
   },
   {
    "d": 6,
@@ -198,7 +208,7 @@
    "type": "Devotion",
    "lang": "Mandarin",
    "loc": "",
-   "note": "Novena Devotion"
+   "note": "Novena Devotions"
   },
   {
    "d": 6,
@@ -208,7 +218,17 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion"
+   "note": "Novena Devotions"
+  },
+  {
+   "d": 6,
+   "t": "16:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "until 5.30pm"
   },
   {
    "d": 6,
@@ -218,7 +238,17 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion"
+   "note": "Novena Devotions"
+  },
+  {
+   "d": 6,
+   "t": "18:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "until 6.30pm"
   },
   {
    "d": 6,
@@ -234,33 +264,53 @@
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-16",
-   "time": "20:00",
+   "date": "2026-12-24",
+   "time": "18:30",
    "language": "English",
-   "location": "Church",
-   "title": "Simbang Gabi Mass",
+   "location": "",
+   "title": "Christmas Eve - no 6.30pm Mass",
+   "action": "cancel"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "09:00",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "18:30",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
    "action": "add"
   }
  ],
- "no_weekday_mass_on_public_holidays": false,
+ "no_weekday_mass_on_public_holidays": true,
  "public_holiday_masses": [
   "09:00",
   "18:30"
  ],
  "notes": [],
  "info": {
-  "confession": "Confession is heard 30 minutes before every Mass.",
-  "office_hours": "Reception: Monday to Friday 9.00am-8.00pm; Saturday 7.30am-8.00pm; Sunday 8.30am-1.30pm and 4.30pm-7.00pm; closed on public holidays.",
+  "confession": "Saturdays 8.30am-10am, 4.30pm-5.30pm and 6pm-6.30pm; also 30 minutes before weekday, public holiday and Sunday Masses.",
+  "devotions": [
+   "Novena Devotions: Saturdays 8am, 10am, 12pm, 2pm (Mandarin), 4pm and 5.30pm"
+  ],
+  "office_hours": "Reception: Mon-Fri 9am-8pm (lunch hour 11.45am-12.45pm); Sat 7.30am-8pm; Sun 8.30am-1.30pm and 4.30pm-7pm; closed on public holidays.",
   "good_to_know": [
    "No booking is required for Masses.",
-   "Standing room is not allowed in the main church.",
-   "Gift shop: Monday, Tuesday, Wednesday and Friday 10.30am-6.30pm; Saturday 8.30am-6.30pm; Sunday 9.00am-1.30pm; closed on Thursdays and public holidays."
+   "There is no standing room in the main church."
   ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612091626_2._Novena%2013%20December%20%20to%2019%20December%20ROSE.pdf?alt=media&token=530aacff-ff0f-431d-a93f-9628d2439db6",
-  "date": "2026-12-09"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612161618_3._Novena%2020%20December%20to%2026%20December%20HS.pdf?alt=media&token=95073e10-4f8e-481e-b4a5-04d4c21bb995",
+  "date": "2026-12-16"
  },
  "disputes": [],
  "vs_mycatholic": {
