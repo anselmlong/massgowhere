@@ -2,9 +2,9 @@
  "id": 21,
  "name": "Church of St Francis of Assisi",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612111530_Dec_13%202026%20-%203rd%20Sunday%20of%20Advent%20(Year%20B).pdf?alt=media&token=57d0d64f-10a1-4090-8e8f-827d8d3287bb"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612181357_20_Dec%202026%20-%20Yr%20B%204th%20Sunday%20of%20Advent%20Chinese.pdf?alt=media&token=eb095b36-4d0b-45a5-b8d5-94a84018389c"
  ],
- "fetched_at": "2026-12-11T21:03+08:00",
+ "fetched_at": "2026-12-18T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -42,15 +42,13 @@
   },
   {
    "d": 0,
-   "t": "14:00",
-   "weeks": [
-    3
-   ],
+   "t": "15:00",
+   "weeks": [],
    "except": [],
-   "type": "Mass",
-   "lang": "Tagalog",
-   "loc": "",
-   "note": "3rd Sunday"
+   "type": "Devotion",
+   "lang": "Chinese",
+   "loc": "St Clare Room (4th floor)",
+   "note": "Divine Mercy prayer, in person"
   },
   {
    "d": 0,
@@ -58,33 +56,9 @@
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "Mandarin",
+   "lang": "Chinese",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 0,
-   "t": "19:30",
-   "weeks": [],
-   "except": [
-    4
-   ],
-   "type": "Mass",
-   "lang": "Tamil",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
-   "t": "19:30",
-   "weeks": [
-    4
-   ],
-   "except": [],
-   "type": "Mass",
-   "lang": "Malayalam",
-   "loc": "",
-   "note": "4th Sunday"
   },
   {
    "d": 1,
@@ -95,16 +69,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 1,
-   "t": "17:50",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Rosary before evening Mass"
   },
   {
    "d": 1,
@@ -128,16 +92,6 @@
   },
   {
    "d": 2,
-   "t": "17:50",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Rosary before evening Mass"
-  },
-  {
-   "d": 2,
    "t": "18:30",
    "weeks": [],
    "except": [],
@@ -155,16 +109,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 3,
-   "t": "17:50",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Rosary before evening Mass"
   },
   {
    "d": 3,
@@ -185,16 +129,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 4,
-   "t": "17:50",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Rosary before evening Mass"
   },
   {
    "d": 4,
@@ -215,16 +149,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 5,
-   "t": "17:50",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Rosary before evening Mass"
   },
   {
    "d": 5,
@@ -245,16 +169,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 6,
-   "t": "17:20",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Rosary before Sunset Mass"
   },
   {
    "d": 6,
@@ -264,7 +178,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": ""
   },
   {
    "d": 6,
@@ -276,159 +190,56 @@
    "type": "Mass",
    "lang": "Tamil",
    "loc": "",
-   "note": "4th Saturday"
+   "note": "4th Saturday of the month"
   }
  ],
- "dated": [
-  {
-   "type": "Confession",
-   "date": "2026-12-14",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of St Francis of Assisi",
-   "title": "West District Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-20",
-   "time": "19:00",
-   "language": "Tamil",
-   "location": "",
-   "title": "Tamil Mass (moved from 7.30pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-20",
-   "time": "20:15",
-   "language": "English",
-   "location": "",
-   "title": "Simbang Gabi",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "18:30",
-   "language": "Tamil",
-   "location": "",
-   "title": "Christmas Vigil Mass (carols at 6.10pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Vigil Mass (carols at 8.45pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "23:45",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Midnight Mass (pageant at 11pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "07:30",
-   "language": "Malayalam",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "09:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "11:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "08:00",
-   "language": "Tamil",
-   "location": "",
-   "title": "New Year's Day / Mary, the Holy Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "10:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Day / Mary, the Holy Mother of God",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
- "public_holiday_masses": [],
+ "public_holiday_masses": [
+  "06:30"
+ ],
  "notes": [],
  "info": {
-  "confession": "15 minutes before every weekend Mass. On weekdays, by appointment only.",
+  "confession": "15 minutes before every Mass, or by appointment.",
   "devotions": [
-   "Rosary: Mondays to Fridays 5.50pm, before the evening Mass",
-   "Rosary: Saturdays 5.20pm, before the Sunset Mass",
-   "Divine Mercy devotion: Fridays after the evening Mass, resuming 8 January 2027",
-   "Rosary over Zoom: daily 8.15pm (Family Rosary Group)"
+   "Divine Mercy prayer: Sundays 15:00, St Clare Room (4th floor)"
   ],
   "good_to_know": [
-   "Church gate open daily 6am-10pm; on Sundays it closes after the 7.30pm Mass, and it is closed on public holidays.",
-   "Religious Article Shop (Level 2): Saturdays 5-6pm; Sundays 8.30-11.30am and 5-7.30pm.",
-   "On Christmas Day the church gates close after the 11.30am Mass."
+   "Church doors are open daily 6am-10pm; on Sundays they close after the 7.30pm Mass.",
+   "Church doors are closed on public holidays."
   ]
  },
  "events": [
   {
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "time": "",
-   "title": "Christmas celebration",
-   "text": "A Christmas celebration is held after the Midnight Mass."
+   "title": "2027 Catechism registration (L1–L10)",
+   "text": "Registration for 2027 catechism classes is open from 1 Dec 2026 to 1 Jan 2027; new students register online at csfa.sg."
   },
   {
-   "date": "2027-01-09",
-   "time": "10:00",
-   "title": "Infant Baptism",
-   "text": "Next infant baptism on Saturday 9 January 2027 at 10am. Email your application with the required supporting documents to csfa.secretariat@catholic.org.sg two weeks before the baptism date."
+   "date": "2027-01-01",
+   "time": "10:30",
+   "title": "Centenary of the Congregation of the Disciples of the Lord",
+   "text": "At St Joseph's Church, Bukit Timah: Rosary 10.30am, Mass 11am with Cardinal William Goh, lunch after. Register at bit.ly/3TAaz1i or WhatsApp 8057 3957; a parish bus leaves at 9.30am from beside the church ($8 return), sign up at the church entrance by 24 Dec."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612111530_Dec_13%202026%20-%203rd%20Sunday%20of%20Advent%20(Year%20B).pdf?alt=media&token=57d0d64f-10a1-4090-8e8f-827d8d3287bb",
-  "date": "2026-12-11"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612181357_20_Dec%202026%20-%20Yr%20B%204th%20Sunday%20of%20Advent%20Chinese.pdf?alt=media&token=eb095b36-4d0b-45a5-b8d5-94a84018389c",
+  "date": "2026-12-18"
  },
  "disputes": [],
  "vs_mycatholic": {
-  "only_on_parish_site": [
+  "only_on_parish_site": [],
+  "only_on_mycatholic": [
    [
     "Mass",
     "Sunday",
-    "19:30",
-    [],
+    "14:00",
     [
-     4
-    ]
-   ]
-  ],
-  "only_on_mycatholic": [
+     3
+    ],
+    []
+   ],
    [
     "Mass",
     "Sunday",
@@ -453,6 +264,15 @@
     "19:30",
     [
      3
+    ],
+    []
+   ],
+   [
+    "Mass",
+    "Sunday",
+    "19:30",
+    [
+     4
     ],
     []
    ],

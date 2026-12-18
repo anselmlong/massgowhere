@@ -2,9 +2,9 @@
  "id": 13,
  "name": "Church of Our Lady Queen of Peace",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612111214_2026_12%2013%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=b699387b-473d-4f0f-ab6c-db341e862fb9"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612181549_2026_12%2020%20-%204th%20Sunday%20of%20Advent.pdf?alt=media&token=27b6f228-ea7f-485a-98a1-f8b7e2daad44"
  ],
- "fetched_at": "2026-12-11T12:31+08:00",
+ "fetched_at": "2026-12-18T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -140,7 +140,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Sacred Heart Devotion; also held after the evening Mass"
+   "note": ""
   },
   {
    "d": 5,
@@ -163,18 +163,6 @@
    "note": ""
   },
   {
-   "d": 5,
-   "t": "18:30",
-   "weeks": [
-    -1
-   ],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Divine Mercy Chaplet, recited after the 6.30pm Mass"
-  },
-  {
    "d": 6,
    "t": "07:30",
    "weeks": [],
@@ -192,7 +180,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion"
+   "note": ""
   },
   {
    "d": 6,
@@ -202,145 +190,53 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": ""
   }
  ],
- "dated": [
-  {
-   "type": "Confession",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "Advent Penitential Service (East District)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "Simbang Gabi (Christmas caroling from 7.30pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "20:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Eve Mass (Mandarin caroling from 7.30pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "23:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Midnight Mass (Nativity Play at 10pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "08:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "10:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "12:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "17:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "16:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Eve Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "08:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "New Year's Day Mass (Mary, Mother of God)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "10:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Day Mass (Mary, Mother of God)",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "09:00"
  ],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room open 10am to 9pm.",
+  "adoration": "Adoration Room: 10am to 9pm",
   "devotions": [
-   "Novena Devotion: Saturdays 4.15pm",
-   "Sacred Heart Devotion: 1st Friday of the month at 12.00 noon and after the evening Mass",
-   "Divine Mercy Chaplet: recited after the 6.30pm Mass on the last Friday of the month",
-   "Silent Meditation: 20 minutes before all weekend Masses during Advent"
+   "Novena Devotion: Saturday at 4.15pm",
+   "Sacred Heart Devotion: 1st Friday of the month at 12.00 noon & after evening Mass",
+   "Divine Mercy Chaplet: recited after 6.30pm Mass every last Fri of the month",
+   "Silent Meditation before all weekend Masses during Advent, 20 minutes before Mass"
   ],
   "good_to_know": [
-   "Wedding arrangements should be made at least 12 months in advance; email admin@queenofpeace.sg.",
-   "Funeral Prayer Hall booking: WhatsApp 88493008, text only, no phone calls."
+   "Infant Baptism: Next scheduled infant baptism will be on Saturday, 9th January 2027. Please submit application form together with required documents by 20th December 2026 to the Parish Office.",
+   "Wedding Arrangements: Arrangements for a Church Wedding should be made at least 12 months in advance. Please email: admin@queenofpeace.sg",
+   "Funeral Prayer Hall Booking: Please WhatsApp 88493008 to check the availability of the Prayer Hall. Text Only – no phone calls.",
+   "Bereavement Ministry: Our wake ministry is looking for volunteers to pray for the deceased. To find out more, please call Anthony at 94225245."
   ]
  },
  "events": [
   {
-   "date": "2027-01-05",
-   "time": "",
-   "title": "Kerygma School 2027 – Opening Retreat",
-   "text": "Opening retreat 5–15 Jan 2027, then stay-out Weeks of Christian Living with full-day Saturday formations on 23, 30 Jan and 13, 20 Feb, and a closing retreat 25 Feb–1 Mar 2027. For ages 18–25; fee $381.50; register at bit.ly/kerygma2027."
+   "date": "2026-12-24",
+   "time": "22:00",
+   "title": "Nativity Play (English)",
+   "text": "Nativity Play"
   },
   {
-   "date": "2027-01-09",
-   "time": "",
-   "title": "Infant Baptism",
-   "text": "Next scheduled infant baptism. Submit the application form with the required documents to the Parish Office by 20 December 2026."
+   "date": "2027-05-10",
+   "time": "09:00",
+   "title": "The Bible Timeline: The Story of Salvation (Morning Sessions)",
+   "text": "The Bible Timeline: The Story of Salvation (Morning Sessions)"
+  },
+  {
+   "date": "2027-05-11",
+   "time": "19:30",
+   "title": "The Bible Timeline: The Story of Salvation (Evening Sessions)",
+   "text": "The Bible Timeline: The Story of Salvation (Evening Sessions)"
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612111214_2026_12%2013%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=b699387b-473d-4f0f-ab6c-db341e862fb9",
-  "date": "2026-12-11"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612181549_2026_12%2020%20-%204th%20Sunday%20of%20Advent.pdf?alt=media&token=27b6f228-ea7f-485a-98a1-f8b7e2daad44",
+  "date": "2026-12-18"
  },
  "disputes": [],
  "vs_mycatholic": {

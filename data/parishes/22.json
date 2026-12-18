@@ -2,9 +2,9 @@
  "id": 22,
  "name": "Church of St Francis Xavier",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612111659_Bulletin_2026_12_13.pdf?alt=media&token=5d9113ed-9bd3-46be-9e82-1e712bc15890"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612181717_Bulletin_2026_12_20.pdf?alt=media&token=5a01be10-8bb9-4a3b-905c-c8859815934e"
  ],
- "fetched_at": "2026-12-11T21:03+08:00",
+ "fetched_at": "2026-12-18T21:04+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -132,16 +132,6 @@
   },
   {
    "d": 5,
-   "t": "16:00",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": "Confession until 18:00."
-  },
-  {
-   "d": 5,
    "t": "20:00",
    "weeks": [],
    "except": [],
@@ -162,16 +152,6 @@
   },
   {
    "d": 6,
-   "t": "10:00",
-   "weeks": [],
-   "except": [],
-   "type": "Confession",
-   "lang": "English",
-   "loc": "",
-   "note": "Confession until 12:00."
-  },
-  {
-   "d": 6,
    "t": "17:30",
    "weeks": [],
    "except": [],
@@ -184,65 +164,11 @@
  "dated": [
   {
    "type": "Devotion",
-   "date": "2026-12-13",
-   "time": "18:30",
-   "language": "English",
-   "location": "JPII Hall",
-   "title": "Candlelight Rosary Procession",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-14",
+   "date": "2026-12-21",
    "time": "20:00",
-   "language": "English",
+   "language": "",
    "location": "Mount Tabor Adoration Room",
    "title": "Intercessory Prayer",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "language": "English",
-   "location": "Church of St Francis Xavier",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "06:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "17:30",
-   "language": "English",
-   "location": "",
-   "title": "Children’s Pageant followed by Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:00",
-   "language": "English",
-   "location": "",
-   "title": "Carolling before Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "23:59",
-   "language": "English",
-   "location": "",
-   "title": "Carolling before Mass",
    "action": "add"
   },
   {
@@ -251,7 +177,7 @@
    "time": "09:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Day Mass; carolling before Mass",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -260,25 +186,7 @@
    "time": "11:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Day Mass; carolling before Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "06:30",
-   "language": "English",
-   "location": "",
-   "title": "New Year’s Eve Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "18:30",
-   "language": "English",
-   "location": "",
-   "title": "New Year’s Eve Mass",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -287,7 +195,7 @@
    "time": "23:00",
    "language": "English",
    "location": "",
-   "title": "Thanksgiving Reflection begins at 22:30",
+   "title": "New Year's Eve Thanksgiving Mass",
    "action": "add"
   },
   {
@@ -296,7 +204,7 @@
    "time": "09:00",
    "language": "English",
    "location": "",
-   "title": "Mary, Mother of God; one Mass only",
+   "title": "Mary, Mother of God",
    "action": "add"
   }
  ],
@@ -305,35 +213,64 @@
   "09:00"
  ],
  "notes": [
-  "There is currently no Confession before Mass."
+  "Confession is by appointment only; there is currently no Confession before Mass.",
+  "The Adoration Room is closed on Public Holidays."
  ],
  "info": {
-  "adoration": "Adoration Room: Mon-Sun 7am-11pm; Closed on Public Holidays.",
-  "confession": "Contact the Parish Office to make an appointment for Confession."
+  "adoration": "Adoration Room: Mon - Sun: 7am - 11pm. Closed on Public Holidays.",
+  "confession": "Contact Parish Office to make an appointment. There is currently no Confession before Mass.",
+  "devotions": [
+   "Intercessory Prayer: Mon 21 Dec, 8pm at the Mount Tabor Adoration Room. Submit prayer requests at www.sfxchurch.sg/intercessory-prayer. All prayer requests will be kept confidential."
+  ],
+  "office_hours": "Parish Office: Mon - Fri: 9.30am - 6.30pm; Sat - Sun: 8.30am - 1pm. Closed on Public Holidays.",
+  "good_to_know": [
+   "Christmas Eve Masses: 5.30pm (Children's Pageant followed by Mass), 9pm (carolling before Mass), 11.59pm (carolling before Mass).",
+   "Christmas Day Masses: 9am and 11am (carolling before Mass).",
+   "New Year's Eve: 11pm Thanksgiving Mass; reflection begins at 10.30pm.",
+   "New Year's Day: 9am Mass (Mary, Mother of God); one Mass only."
+  ]
  },
  "events": [
-  {
-   "date": "2026-12-15",
-   "time": "19:30",
-   "title": "PIETA Monthly Session",
-   "text": "PIETA monthly session for bereaved parents; 7.30pm-9.15pm at Catholic Archdiocesan Education Centre, 2 Highland Road, unit LG-01, S549102. Email pieta.singapore@gmail.com."
-  },
-  {
-   "date": "2026-12-19",
-   "time": "19:30",
-   "title": "Christmas Carols with SFX Youth Choir",
-   "text": "Christmas Carols with SFX Youth Choir at myVillage (in front of Little Farms), 1 Maju Ave, S556679."
-  },
   {
    "date": "2026-12-23",
    "time": "19:30",
    "title": "A New Beginning",
-   "text": "Vocal recital featuring parish singers; 7.30pm-9pm at SFX Chapel. Tickets available at Parish Office during office hours, first-come, first-served, while stocks last."
+   "text": "An evening of music, talent and inspiration awaits! Come and enjoy a special vocal recital featuring the budding singers (Knights of the Blessed Virgin) of our parish as they share their musical gifts. Tickets are available for collection at the Parish Office during office hours, on a first-come, fi"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "09:00",
+   "title": "The Tongue is a Fire",
+   "text": "Organised by the Bible Apostolate Team. Bible study based on the work of Dr Brant Pitre. Venue: Jeremiah Room (Parish Centre, Level 2). Time: 9am – 10.30am. Register at https://tinyurl.com/2026TongueFire."
+  },
+  {
+   "date": "2027-01-08",
+   "time": "20:00",
+   "title": "The Art of Dying Well",
+   "text": "Join LiFE Ministry for four sessions on The Art of Dying Well. Venue: JPII Hall. Time: 8pm – 10pm. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
+  },
+  {
+   "date": "2027-01-15",
+   "time": "20:00",
+   "title": "The Art of Dying Well",
+   "text": "Join LiFE Ministry for four sessions on The Art of Dying Well. Venue: JPII Hall. Time: 8pm – 10pm. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
+  },
+  {
+   "date": "2027-01-22",
+   "time": "20:00",
+   "title": "The Art of Dying Well",
+   "text": "Join LiFE Ministry for four sessions on The Art of Dying Well. Venue: JPII Hall. Time: 8pm – 10pm. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
+  },
+  {
+   "date": "2027-01-29",
+   "time": "20:00",
+   "title": "The Art of Dying Well",
+   "text": "Join LiFE Ministry for four sessions on The Art of Dying Well. Venue: JPII Hall. Time: 8pm – 10pm. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612111659_Bulletin_2026_12_13.pdf?alt=media&token=5d9113ed-9bd3-46be-9e82-1e712bc15890",
-  "date": "2026-12-11"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612181717_Bulletin_2026_12_20.pdf?alt=media&token=5a01be10-8bb9-4a3b-905c-c8859815934e",
+  "date": "2026-12-18"
  },
  "disputes": [],
  "vs_mycatholic": {

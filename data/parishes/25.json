@@ -2,9 +2,9 @@
  "id": 25,
  "name": "St Joseph's Church (Victoria Street)",
  "source_urls": [
-  "https://drive.google.com/file/d/1LgcrfRv86Q7J2LJLBxA2zE3yj4jBUdlw/view?usp=sharing"
+  "https://drive.google.com/file/d/10v0F9-hFKQnAzM6Y9D2Y2YqeeBccDFrr/view?usp=sharing"
  ],
- "fetched_at": "2026-12-11T21:03+08:00",
+ "fetched_at": "2026-12-18T21:03+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -28,7 +28,7 @@
    "type": "Mass",
    "lang": "Spanish",
    "loc": "",
-   "note": ""
+   "note": "Spanish Mass"
   },
   {
    "d": 0,
@@ -88,7 +88,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "",
-   "note": "Eucharistic Adoration & Sacred Heart Devotion"
+   "note": "with the Sacred Heart Devotion"
   },
   {
    "d": 5,
@@ -111,31 +111,45 @@
    "note": ""
   }
  ],
- "dated": [],
- "no_weekday_mass_on_public_holidays": true,
+ "dated": [
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "22:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass (public holiday)",
+   "action": "add"
+  }
+ ],
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "10:00"
  ],
- "notes": [
-  "No weekday Mass on public holidays."
- ],
+ "notes": [],
  "info": {
-  "confession": "45 minutes before Mass. Confessions available 30 minutes before Spanish Mass.",
+  "adoration": "Eucharistic Adoration: Fridays 5.30pm.",
+  "confession": "45 minutes before every Mass; 30 minutes before the Spanish Mass on Sundays.",
   "devotions": [
-   "Eucharistic Adoration & Sacred Heart Devotion: Fridays at 17:30"
+   "Sacred Heart Devotion: Fridays 5.30pm, together with Eucharistic Adoration"
   ],
-  "office_hours": "Mon-Fri 10:00-19:30; Public Holidays 09:00-11:00; Sat 09:00-19:00; Sun 09:00-19:00",
   "good_to_know": [
-   "143 Victoria Street, Singapore 188020",
-   "Tel: 63383167",
-   "Website: www.sjcvs.org.sg",
-   "Facebook: www.facebook.com/StJosephVS"
+   "Church open Monday to Friday 10am-7.30pm, Saturday and Sunday 9am-7pm; on public holidays 9am-11am."
   ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://drive.google.com/file/d/1LgcrfRv86Q7J2LJLBxA2zE3yj4jBUdlw/view?usp=sharing",
-  "date": "2026-12-13"
+  "url": "https://drive.google.com/file/d/10v0F9-hFKQnAzM6Y9D2Y2YqeeBccDFrr/view?usp=sharing",
+  "date": "2026-12-20"
  },
  "disputes": [],
  "vs_mycatholic": {

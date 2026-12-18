@@ -2,9 +2,9 @@
  "id": 3,
  "name": "Church of Christ the King",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612111643_CTK_LEAVEN%20%2013%20Dec%20Final.pdf?alt=media&token=e5dd8883-b3b7-45ac-92b0-3ce8ff598066"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612181554_CTK_LEAVEN%20%2020%20Dec%20Final.pdf?alt=media&token=f61b80eb-6cc1-412a-9e10-be3b1f960cd4"
  ],
- "fetched_at": "2026-12-11T21:01+08:00",
+ "fetched_at": "2026-12-18T21:02+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -79,8 +79,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Zoom",
-   "note": "Nightly Rosary, via Zoom"
+   "loc": "via Zoom",
+   "note": "CTK Nightly Rosary"
   },
   {
    "d": 1,
@@ -109,8 +109,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Zoom",
-   "note": "Nightly Rosary, via Zoom"
+   "loc": "via Zoom",
+   "note": "CTK Nightly Rosary"
   },
   {
    "d": 2,
@@ -169,8 +169,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Zoom",
-   "note": "Nightly Rosary, via Zoom"
+   "loc": "via Zoom",
+   "note": "CTK Nightly Rosary"
   },
   {
    "d": 4,
@@ -199,8 +199,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Zoom",
-   "note": "Nightly Rosary, via Zoom"
+   "loc": "via Zoom",
+   "note": "CTK Nightly Rosary"
   },
   {
    "d": 5,
@@ -229,8 +229,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Zoom",
-   "note": "Nightly Rosary, via Zoom"
+   "loc": "via Zoom",
+   "note": "CTK Nightly Rosary"
   },
   {
    "d": 6,
@@ -259,147 +259,11 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Zoom",
-   "note": "Nightly Rosary, via Zoom"
+   "loc": "via Zoom",
+   "note": "CTK Nightly Rosary"
   }
  ],
- "dated": [
-  {
-   "type": "Devotion",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "language": "English",
-   "location": "",
-   "title": "Simbang Gabi: Rosary Recitation",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "language": "",
-   "location": "",
-   "title": "Simbang Gabi: Cantata",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "Simbang Gabi Mass",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "17:30",
-   "language": "",
-   "location": "",
-   "title": "Christmas Cantata",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Vigil Mass",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "22:30",
-   "language": "",
-   "location": "",
-   "title": "Christmas Cantata",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "23:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Vigil Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "07:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "08:30",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "10:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "11:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "Vigil Mass for the Solemnity of Mary, Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "07:30",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of Mary, Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of Mary, Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "No 6pm Mass on 1 January",
-   "action": "cancel"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "07:30",
@@ -407,20 +271,32 @@
  ],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room open Mon-Sun 7am to 9.30pm; on public holidays 7am to 12 noon.",
-  "confession": "Half an hour before all weekend Masses.",
+  "adoration": "Adoration Room: Mon-Sun 7am to 9.30pm; Public Holidays 7am to 12 noon.",
+  "confession": "Confession is available half an hour before all weekend Masses.",
   "devotions": [
-   "Devotion to the Sacred Heart: Fridays after the 6pm Mass in the Main Church"
+   "CTK Nightly Rosary via Zoom at 8.30pm (except Tuesdays).",
+   "Divine Mercy Devotion every Tuesday at 8pm in the Main Church.",
+   "Sacred Heart Devotion every Friday after 6pm evening Mass in the Main Church."
   ],
-  "office_hours": "Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; closed on public holidays.",
+  "office_hours": "Parish Office: Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; Public Holidays closed.",
   "good_to_know": [
-   "The canteen is closed on 13, 20 and 27 December 2026."
+   "Parish Office: Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; Public Holidays closed.",
+   "Columbarium: Mon-Sun 7am to 7pm; Public Holidays 7am to 12 noon.",
+   "Canteen closed on 20 and 27 December 2026.",
+   "Free legal consultation every last Tuesday of the month at 7pm; no session in December 2026, resumes January 2027."
   ]
  },
- "events": [],
+ "events": [
+  {
+   "date": "2026-12-24",
+   "time": "17:30",
+   "title": "Christmas Cantata",
+   "text": "17:30"
+  }
+ ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612111643_CTK_LEAVEN%20%2013%20Dec%20Final.pdf?alt=media&token=e5dd8883-b3b7-45ac-92b0-3ce8ff598066",
-  "date": "2026-12-11"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612181554_CTK_LEAVEN%20%2020%20Dec%20Final.pdf?alt=media&token=f61b80eb-6cc1-412a-9e10-be3b1f960cd4",
+  "date": "2026-12-18"
  },
  "disputes": [],
  "vs_mycatholic": {

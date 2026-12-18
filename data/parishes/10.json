@@ -2,9 +2,9 @@
  "id": 10,
  "name": "Church of Our Lady of Lourdes",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612121425_20261213_3rd_Advent.pdf?alt=media&token=4b6c23bd-a5d0-4b7a-a90d-f255c883134b"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612181859_20261220_4th_Advent.pdf?alt=media&token=c88110aa-92e6-4554-a23e-53d43f7054b5"
  ],
- "fetched_at": "2026-12-12T21:01+08:00",
+ "fetched_at": "2026-12-18T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -242,7 +242,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Our Lady of Good Health, Vailankkani"
+   "note": "Our Lady of Good Health, Vailankanni"
   },
   {
    "d": 6,
@@ -252,7 +252,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Anticipated Sunday Mass"
   }
  ],
  "dated": [],
@@ -264,22 +264,22 @@
  "notes": [],
  "info": {
   "adoration": "Adoration Room open daily 8:00am to 8:00pm.",
-  "confession": "30 minutes before Masses on Saturdays, Sundays, Tuesdays, Wednesdays and Fridays.",
+  "confession": "Confession is available 30 minutes before Masses on Saturdays, Sundays, Tuesdays, Wednesdays and Fridays.",
   "devotions": [
-   "Rosary: Monday, Wednesday, Thursday and Friday 11:45am (not on Tuesdays)",
+   "Rosary: Mondays, Wednesdays, Thursdays and Fridays 11:45am",
    "Divine Mercy: Tuesdays 11:45am",
-   "Our Lady of Good Health, Vailankkani: Saturdays 5:30pm"
+   "Our Lady of Good Health, Vailankanni: Saturdays 5:30pm"
   ],
-  "office_hours": "Mon-Fri 10:00am to 6:00pm; Sat 2:00pm to 8:00pm; Sun 9:00am to 2:00pm.",
+  "office_hours": "Mon-Fri 10:00am-6:00pm; Sat 2:00pm-8:00pm; Sun 9:00am-2:00pm",
   "good_to_know": [
    "The church is at 50 Ophir Road, Singapore 188690.",
-   "Bookshop: Saturdays 5:00pm to 8:00pm, Sundays 8:30am to 1:30pm; closed on public holidays."
+   "Parish bookshop: Saturdays 5:00pm-8:00pm, Sundays 8:30am-1:30pm; closed on public holidays."
   ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612121425_20261213_3rd_Advent.pdf?alt=media&token=4b6c23bd-a5d0-4b7a-a90d-f255c883134b",
-  "date": "2026-12-12"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612181859_20261220_4th_Advent.pdf?alt=media&token=c88110aa-92e6-4554-a23e-53d43f7054b5",
+  "date": "2026-12-18"
  },
  "disputes": [],
  "vs_mycatholic": {

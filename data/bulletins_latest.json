@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-18T12:31+08:00",
+ "fetchedAt": "2026-12-18T21:01+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -12,16 +12,16 @@
   },
   "2": {
    "from": "myCatholicSG",
-   "title": "13 December 2026",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612120845_Bulletin_20261213.pdf?alt=media&token=cd32af0d-8abd-4fff-bc6b-241b129f82a9",
+   "title": "20 December 2026",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612181809_Bulletin_20261220.pdf?alt=media&token=7d66a2e7-8980-468d-869d-322543af33d9",
    "page": "https://mycatholic.sg/bulletin/cathedral"
   },
   "3": {
    "from": "myCatholicSG",
-   "title": "CTK LEAVEN 13 DECEMBER 2026",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612111643_CTK_LEAVEN%20%2013%20Dec%20Final.pdf?alt=media&token=e5dd8883-b3b7-45ac-92b0-3ce8ff598066",
+   "title": "CTK LEAVEN 20 DECEMBER 2026",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612181554_CTK_LEAVEN%20%2020%20Dec%20Final.pdf?alt=media&token=f61b80eb-6cc1-412a-9e10-be3b1f960cd4",
    "page": "https://mycatholic.sg/bulletin/christtheking"
   },
   "4": {
@@ -54,23 +54,23 @@
   },
   "8": {
    "from": "myCatholicSG",
-   "title": "3rd Sunday of Advent",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612111335_13.12.26_3rd%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=128132b8-29d6-4ce6-bcc3-157416b2bde9",
+   "title": "4th Sunday of Advent",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612181614_20.12.26_4th%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=cb711de1-b23e-468e-a007-f709792f92a7",
    "page": "https://mycatholic.sg/bulletin/holytrinity"
   },
   "9": {
    "from": "myCatholicSG",
-   "title": "50. 3rd Sun of Advent 13 Dec 2026",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612111549_3RD_SUN%20OF%20ADVENT%20-%2013Dec26.pdf?alt=media&token=a4ef77a4-5ef1-4572-b784-3eeabb37e66c",
+   "title": "51. 4th Sun of Advent 20 Dec 2026",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612181726_51_4th%20Sun%20of%20Advent%2020Dec26.pdf?alt=media&token=d88f9b72-2ea0-43a0-8520-b965bf6b8638",
    "page": "https://mycatholic.sg/bulletin/immaculateheartofmary"
   },
   "10": {
    "from": "myCatholicSG",
-   "title": "Third Sunday of Advent",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612121425_20261213_3rd_Advent.pdf?alt=media&token=4b6c23bd-a5d0-4b7a-a90d-f255c883134b",
+   "title": "Fourth Sunday of Advent",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612181859_20261220_4th_Advent.pdf?alt=media&token=c88110aa-92e6-4554-a23e-53d43f7054b5",
    "page": "https://mycatholic.sg/bulletin/ladyoflourdes"
   },
   "11": {
@@ -89,9 +89,9 @@
   },
   "13": {
    "from": "myCatholicSG",
-   "title": "Bulletin: 3rd Sunday of Advent",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612111214_2026_12%2013%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=b699387b-473d-4f0f-ab6c-db341e862fb9",
+   "title": "Bulletin: 4th Sunday of Advent",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612181549_2026_12%2020%20-%204th%20Sunday%20of%20Advent.pdf?alt=media&token=27b6f228-ea7f-485a-98a1-f8b7e2daad44",
    "page": "https://mycatholic.sg/bulletin/queenofpeace"
   },
   "14": {
@@ -104,14 +104,14 @@
   "15": {
    "from": "website",
    "title": "",
-   "date": "2026-12-13",
-   "url": "https://drive.google.com/file/d/1LogGS0W4p5lZfBtUd5aJScRNXjKr-5f_/view",
+   "date": "2026-12-20",
+   "url": "https://drive.google.com/file/d/1f6OKrs1p-dQIlBD_FZsaRrMREGQbYX8K/view",
    "page": "https://www.risenchrist.org.sg/bulletin"
   },
   "16": {
    "from": "website",
    "title": "",
-   "date": "2026-12-19",
+   "date": "2026-12-26",
    "url": "https://drive.google.com/file/d/10s-AiiOUOwCGxlq-ZTLe6dpVPham2iSE/view?usp=drive_link",
    "page": "https://www.churchofthesacredheart.sg/bulletin"
   },
@@ -138,23 +138,23 @@
   },
   "20": {
    "from": "myCatholicSG",
-   "title": "The Voice of St Bernadette 13 – 19 December 2026",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612111450_VOICE_13%20Dec%202026%20-%203rd%20Sunday%20of%20Advent.pdf?alt=media&token=8b2d5997-80ea-4a52-8733-d146248a5150",
+   "title": "堂区周报 2026年12月20日 - 2026年12月26日",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612181242_04_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E5%9B%9B%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%8820%E6%97%A5%EF%BC%89.pdf?alt=media&token=302fae84-15a1-43c7-aabd-61f2c0c6b2e8",
    "page": "https://mycatholic.sg/bulletin/stbernadette"
   },
   "21": {
    "from": "myCatholicSG",
-   "title": "13 Dec 2026 - Yr B 3rd Sunday of Advent",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612111530_Dec_13%202026%20-%203rd%20Sunday%20of%20Advent%20(Year%20B).pdf?alt=media&token=57d0d64f-10a1-4090-8e8f-827d8d3287bb",
+   "title": "20 Dec 2026 - Yr B 4th Sunday of Advent (Chinese)",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612181357_20_Dec%202026%20-%20Yr%20B%204th%20Sunday%20of%20Advent%20Chinese.pdf?alt=media&token=eb095b36-4d0b-45a5-b8d5-94a84018389c",
    "page": "https://mycatholic.sg/bulletin/stfrancisassisi"
   },
   "22": {
    "from": "myCatholicSG",
-   "title": "SFXBulletin_2026_12_13",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612111659_Bulletin_2026_12_13.pdf?alt=media&token=5d9113ed-9bd3-46be-9e82-1e712bc15890",
+   "title": "SFXBulletin_2026_12_20",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612181717_Bulletin_2026_12_20.pdf?alt=media&token=5a01be10-8bb9-4a3b-905c-c8859815934e",
    "page": "https://mycatholic.sg/bulletin/stfrancisxavier"
   },
   "23": {
@@ -174,8 +174,8 @@
   "25": {
    "from": "website",
    "title": "",
-   "date": "2026-12-13",
-   "url": "https://drive.google.com/file/d/1LgcrfRv86Q7J2LJLBxA2zE3yj4jBUdlw/view?usp=sharing",
+   "date": "2026-12-20",
+   "url": "https://drive.google.com/file/d/10v0F9-hFKQnAzM6Y9D2Y2YqeeBccDFrr/view?usp=sharing",
    "page": "https://sjcvs.org.sg/"
   },
   "26": {

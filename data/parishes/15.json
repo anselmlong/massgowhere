@@ -2,9 +2,9 @@
  "id": 15,
  "name": "Church of the Risen Christ",
  "source_urls": [
-  "https://drive.google.com/file/d/1LogGS0W4p5lZfBtUd5aJScRNXjKr-5f_/view"
+  "https://drive.google.com/file/d/1f6OKrs1p-dQIlBD_FZsaRrMREGQbYX8K/view"
  ],
- "fetched_at": "2026-12-11T21:03+08:00",
+ "fetched_at": "2026-12-18T21:02+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -28,7 +28,7 @@
    "type": "Mass",
    "lang": "Mandarin",
    "loc": "",
-   "note": ""
+   "note": "(M)"
   },
   {
    "d": 0,
@@ -60,7 +60,7 @@
    "type": "Mass",
    "lang": "Tagalog",
    "loc": "",
-   "note": ""
+   "note": "Daughters of St Paul monthly Mass"
   },
   {
    "d": 0,
@@ -82,7 +82,7 @@
    "type": "Mass",
    "lang": "Tamil",
    "loc": "",
-   "note": ""
+   "note": "Daughters of St Paul monthly Mass"
   },
   {
    "d": 1,
@@ -204,7 +204,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": ""
+   "note": "Daughters of St Paul monthly Mass"
   },
   {
    "d": 6,
@@ -224,35 +224,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Anticipated Sunday Mass"
   }
  ],
  "dated": [
-  {
-   "type": "Confession",
-   "date": "2026-12-14",
-   "time": "20:00",
-   "language": "",
-   "location": "St Joseph (Bukit Timah)",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "language": "",
-   "location": "St Anthony (Woodlands)",
-   "title": "Advent Penitential Service",
-   "action": "add"
-  },
   {
    "type": "Mass",
    "date": "2026-12-20",
    "time": "20:00",
    "language": "English",
    "location": "",
-   "title": "Filipino Community Simbang Gabi 2026",
+   "title": "Filipino Community Simbang Gabi Mass",
    "action": "add"
   },
   {
@@ -261,7 +243,7 @@
    "time": "19:00",
    "language": "English",
    "location": "",
-   "title": "Vigil Mass (Christmas)",
+   "title": "Christmas Eve Vigil Mass",
    "action": "add"
   },
   {
@@ -270,7 +252,7 @@
    "time": "22:00",
    "language": "English",
    "location": "",
-   "title": "Vigil Mass (Christmas)",
+   "title": "Christmas Eve Mass (after the Christmas Pageant)",
    "action": "add"
   },
   {
@@ -279,7 +261,7 @@
    "time": "07:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Mass",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -288,7 +270,7 @@
    "time": "08:15",
    "language": "Mandarin",
    "location": "",
-   "title": "Christmas Mass",
+   "title": "Christmas Day Mass (Mandarin)",
    "action": "add"
   },
   {
@@ -297,7 +279,7 @@
    "time": "09:45",
    "language": "English",
    "location": "",
-   "title": "Christmas Mass",
+   "title": "Christmas Day Mass",
    "action": "add"
   },
   {
@@ -306,51 +288,96 @@
    "time": "11:30",
    "language": "English",
    "location": "",
-   "title": "Christmas Mass",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-27",
+   "time": "16:00",
+   "language": "English",
+   "location": "",
+   "title": "Sunday evening Mass (Fiesta schedule)",
    "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
- "public_holiday_masses": [],
+ "public_holiday_masses": [
+  "07:30",
+  "17:30"
+ ],
  "notes": [],
  "info": {
+  "adoration": "The Adoration Room is closed from 12pm on 24 Dec and on 25 Dec.",
   "devotions": [
-   "Divine Mercy Devotion: Friday 15:00 in the Parish Hall"
+   "Divine Mercy Devotion: Fridays 3pm in the Parish Hall"
   ],
+  "office_hours": "Parish office closed 24 Dec (from 12pm) to 26 Dec, and 31 Dec (from 12pm) to 2 Jan 2027.",
   "good_to_know": [
-   "The office will be closed from Thursday 24 Dec at 12:00pm to Saturday 26 Dec and will open on Sunday 27 Dec.",
-   "The Adoration Room will close on Thursday 24 Dec at 12:00pm and Friday 25 Dec."
+   "Car park closed from 25 Dec (after the 11.30am Mass) until 30 Dec for Fiesta tentage set-up.",
+   "Prayer Room closed on 24 Dec (from 12pm) and 25 Dec.",
+   "Bookshop closed from 24 Dec 2026, reopening 8 Jan 2027."
   ]
  },
  "events": [
   {
-   "date": "2026-12-12",
-   "time": "",
-   "title": "Christmas Carolling at Toa Payoh Bus Interchange",
-   "text": "CLVC performs."
+   "date": "2026-12-20",
+   "time": "19:30",
+   "title": "Simbang Gabi Christmas carols",
+   "text": "Christmas carols at 7.30pm, before the 8pm Simbang Gabi Mass. All are invited."
   },
   {
-   "date": "2026-12-13",
-   "time": "",
-   "title": "Christmas Carolling at Toa Payoh Bus Interchange",
-   "text": "CDC & FILCOM perform."
+   "date": "2026-12-24",
+   "time": "21:15",
+   "title": "Christmas Pageant",
+   "text": "Christmas pageant at 9.15pm, followed by Mass at 10pm."
   },
   {
    "date": "2026-12-27",
    "time": "",
-   "title": "Christmas Fiesta 2026",
-   "text": "Volunteers needed to decorate, host games, welcome guests and serve food and more. Sign up at tinyurl.com/CFVOL2026 or scan the QR code."
+   "title": "Parish Fiesta",
+   "text": "Parish fiesta; all are welcome. The evening Mass that day is celebrated at 4.00pm."
   },
   {
    "date": "2027-01-05",
    "time": "",
-   "title": "Kerygma 27",
-   "text": "Discipleship school for young adults (18-25 yo). Opening Retreat [Stay in] 5-15 Jan 27. 5 weeks of Christian Living [4 full Saturdays, 23 Jan, 30 Jan, 13 Feb, 20 Feb]. Closing Retreat [25 Feb - 1 Mar 27]. Sign up at bit.ly/keryma2027."
+   "title": "Kerygma 27 Opening Retreat",
+   "text": "Stay-in opening retreat for young adults aged 18-25, 5-15 Jan 2027. Sign up at bit.ly/keryma2027."
+  },
+  {
+   "date": "2027-01-23",
+   "time": "",
+   "title": "Kerygma 27: Christian Living session",
+   "text": "One of four full Saturdays (23 & 30 Jan, 13 & 20 Feb 2027). Sign up at bit.ly/keryma2027."
+  },
+  {
+   "date": "2027-01-30",
+   "time": "",
+   "title": "Kerygma 27: Christian Living session",
+   "text": "One of four full Saturdays (23 & 30 Jan, 13 & 20 Feb 2027). Sign up at bit.ly/keryma2027."
+  },
+  {
+   "date": "2027-02-13",
+   "time": "",
+   "title": "Kerygma 27: Christian Living session",
+   "text": "One of four full Saturdays (23 & 30 Jan, 13 & 20 Feb 2027). Sign up at bit.ly/keryma2027."
+  },
+  {
+   "date": "2027-02-20",
+   "time": "",
+   "title": "Kerygma 27: Christian Living session",
+   "text": "One of four full Saturdays (23 & 30 Jan, 13 & 20 Feb 2027). Sign up at bit.ly/keryma2027."
+  },
+  {
+   "date": "2027-02-25",
+   "time": "",
+   "title": "Kerygma 27 Closing Retreat",
+   "text": "Stay-in closing retreat, 25 Feb - 1 Mar 2027. Sign up at bit.ly/keryma2027."
   }
  ],
  "bulletin": {
-  "url": "https://drive.google.com/file/d/1LogGS0W4p5lZfBtUd5aJScRNXjKr-5f_/view",
-  "date": "2026-12-13"
+  "url": "https://drive.google.com/file/d/1f6OKrs1p-dQIlBD_FZsaRrMREGQbYX8K/view",
+  "date": "2026-12-20"
  },
  "disputes": [],
  "vs_mycatholic": {
