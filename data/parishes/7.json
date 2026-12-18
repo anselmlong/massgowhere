@@ -2,9 +2,9 @@
  "id": 7,
  "name": "Church of the Holy Spirit",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612151007_CHS_Interactive%20Bulletin%2020261213.pdf?alt=media&token=1ca19a28-61a9-4c35-9423-3bf4073eebc7"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612181040_CHS_Interactive%20Bulletin%2020261220.pdf?alt=media&token=25a7a6c3-deb3-4846-87c8-9286e401a0aa"
  ],
- "fetched_at": "2026-12-15T12:31+08:00",
+ "fetched_at": "2026-12-18T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -173,30 +173,12 @@
  ],
  "dated": [
   {
-   "type": "Mass",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Simbang Gabi (Night Mass)",
-   "action": "add"
-  },
-  {
-   "type": "Confession",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "language": "",
-   "location": "St Anthony",
-   "title": "North District Penitential Service",
-   "action": "add"
-  },
-  {
    "type": "Other",
    "date": "2026-12-24",
    "time": "16:30",
-   "language": "",
+   "language": "English",
    "location": "",
-   "title": "Children's Christmas Pageant",
+   "title": "Children's Christmas pageant",
    "action": "add"
   },
   {
@@ -223,7 +205,7 @@
    "time": "09:00",
    "language": "English",
    "location": "",
-   "title": "The Nativity of the Lord (not the usual Sunday schedule)",
+   "title": "The Nativity of the Lord",
    "action": "add"
   },
   {
@@ -239,9 +221,9 @@
    "type": "Adoration",
    "date": "2026-12-31",
    "time": "19:00",
-   "language": "",
+   "language": "English",
    "location": "",
-   "title": "Eucharistic Adoration, New Year's Eve",
+   "title": "Eucharistic adoration, New Year's Eve",
    "action": "add"
   },
   {
@@ -261,15 +243,6 @@
    "location": "",
    "title": "Mary, the Holy Mother of God",
    "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2027-01-09",
-   "time": "09:00",
-   "language": "",
-   "location": "Main Church",
-   "title": "Infant Baptism",
-   "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
@@ -277,35 +250,35 @@
   "09:00"
  ],
  "notes": [
-  "No evening Mass and no Holy Hour on New Year's Day (1 Jan)."
+  "No evening Mass and no holy hour on New Year's Day."
  ],
  "info": {
   "adoration": "Adoration Room open daily 8am-9.30pm.",
-  "office_hours": "Monday-Friday 8am-4pm; Saturday 8am-12nn; Sunday 8am-1pm. Closed on public holidays.",
+  "office_hours": "Monday-Friday 8am-4pm; Saturday 8am-12nn; Sunday 8am-1pm; closed on public holidays.",
   "good_to_know": [
-   "Chapel open Monday-Friday 8am-6.30pm, Saturday 8am-12nn; closed Sundays and public holidays.",
+   "Chapel open Monday-Friday 8am-6.30pm and Saturday 8am-12nn; closed on Sundays and public holidays.",
    "Oratory open Monday-Friday 10am-10pm, Saturday-Sunday 1pm-10pm.",
-   "Nearest MRT: Upper Thomson (Thomson-East Coast Line); buses 52, 132, 162, 163, 165, 167, 410, 855, 980.",
-   "7Gifts bookshop: Tuesday & Thursday 8am-12nn, Saturday 4-6.15pm, Sunday 8am-12.45pm and 4.30-6.15pm; closed 21 Dec-4 Jan."
+   "The 7Gifts bookshop is closed 21 Dec-4 Jan and reopens on Tue 5 Jan.",
+   "Motorists are asked to drive slowly and follow the traffic wardens' instructions within the church compound."
   ]
  },
  "events": [
   {
-   "date": "2027-01-02",
-   "time": "09:00",
-   "title": "Infant Baptism preparation session",
-   "text": "Compulsory for parents and godparents of children being baptised on 9 Jan. Register at the parish office or by email by Sat 19 Dec."
+   "date": "2026-12-26",
+   "time": "17:00",
+   "title": "Feast of the Holy Family",
+   "text": "Family Life Ministry activities at the Saturday Sunset Mass on 26 Dec and at the 9.30am and 11.30am Masses on Sun 27 Dec. All families welcome."
   },
   {
    "date": "2027-01-06",
    "time": "",
    "title": "Breaking of the Word",
-   "text": "Bible Apostolate Ministry's Breaking of the Word, held every Wednesday from 6 Jan. Register with the parish."
+   "text": "Bible Apostolate Ministry sessions every Wednesday from 6 Jan. Register by email or phone."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612151007_CHS_Interactive%20Bulletin%2020261213.pdf?alt=media&token=1ca19a28-61a9-4c35-9423-3bf4073eebc7",
-  "date": "2026-12-15"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612181040_CHS_Interactive%20Bulletin%2020261220.pdf?alt=media&token=25a7a6c3-deb3-4846-87c8-9286e401a0aa",
+  "date": "2026-12-18"
  },
  "disputes": [],
  "vs_mycatholic": {

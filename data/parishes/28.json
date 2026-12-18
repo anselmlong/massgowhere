@@ -2,9 +2,9 @@
  "id": 28,
  "name": "Church of St Stephen",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612111105_St_StephenBulletin_13122026.pdf?alt=media&token=5a0d542f-ce17-4a1f-a8ef-9e7a6a7a6235"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612181055_St_StephenBulletin_20122026.pdf?alt=media&token=5a3d2971-0ae8-4320-90e6-8d5680960fd9"
  ],
- "fetched_at": "2026-12-11T12:32+08:00",
+ "fetched_at": "2026-12-18T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -28,7 +28,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Divine Mercy Devotion"
   },
   {
    "d": 0,
@@ -50,7 +50,7 @@
    "type": "Mass",
    "lang": "Malayalam",
    "loc": "",
-   "note": ""
+   "note": "2nd Sunday only"
   },
   {
    "d": 0,
@@ -62,7 +62,7 @@
    "type": "Mass",
    "lang": "Tagalog",
    "loc": "",
-   "note": ""
+   "note": "1st Sunday only"
   },
   {
    "d": 0,
@@ -126,13 +126,23 @@
   },
   {
    "d": 6,
+   "t": "06:30",
+   "weeks": [],
+   "except": [],
+   "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 6,
    "t": "16:45",
    "weeks": [],
    "except": [],
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Rosary Devotion, followed by Mass"
   },
   {
    "d": 6,
@@ -142,36 +152,127 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Sunset Mass"
   }
  ],
- "dated": [],
+ "dated": [
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "21:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Mass (carolling by the Rock choir at 8.40pm)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "09:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-26",
+   "time": "06:30",
+   "language": "English",
+   "location": "",
+   "title": "No 6.30am morning Mass",
+   "action": "cancel"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Thanksgiving Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "10:00",
+   "language": "English",
+   "location": "",
+   "title": "Day of Recollection Mass",
+   "action": "add"
+  }
+ ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "07:30"
  ],
- "notes": [],
+ "notes": [
+  "Divine Mercy Devotion pauses over Christmas and resumes on 10 January 2027."
+ ],
  "info": {
-  "confession": "Confession is available half an hour before Mass starts.",
-  "office_hours": "Monday to Friday 9.00am to 5.00pm. Bookshop: Saturday 5.00pm to 6.30pm, Sunday 9.00am to 12.30pm."
+  "confession": "Half an hour before every Mass.",
+  "devotions": [
+   "Rosary Devotion: Saturdays 4.45pm, followed by Mass",
+   "Divine Mercy Devotion: Sundays 10.15am"
+  ],
+  "office_hours": "Monday to Friday 9.00am to 5.00pm.",
+  "good_to_know": [
+   "Nearest MRT: Mattar station (DT25), Exit B.",
+   "Buses from Aljunied Road (front gate): 62, 64, 100; from Mattar Road (back gate): 40, 61, 63, 65, 135, 154, 155, 158.",
+   "Bookshop: Saturdays 5.00pm to 6.30pm, Sundays 9.00am to 12.30pm.",
+   "Parish office is on Level 1, in front of the main church entrance."
+  ]
  },
  "events": [
   {
    "date": "2026-12-24",
-   "time": "23:00",
-   "title": "A Light in the Darkness",
-   "text": ""
+   "time": "",
+   "title": "A Light in the Darkness – Christmas Eve musical play",
+   "text": "A moving musical play on the struggle, hope and faith of Christmas, presented at the church this Christmas Eve. All are welcome."
+  },
+  {
+   "date": "2026-12-26",
+   "time": "",
+   "title": "Feast of St Stephen, our patron",
+   "text": "Parishioners are warmly invited to commemorate our patron saint, St Stephen, with a buffet and fellowship after Mass."
   },
   {
    "date": "2027-01-01",
+   "time": "10:00",
+   "title": "A New Year, A Fresh Start with God – Day of Recollection",
+   "text": "10am-4pm at the church: Mass at 10am, two reflection sessions and Eucharistic Adoration. Bento lunch sets at $2 (cash only); meal tickets at the booth on 19 or 20 December or at the church office on weekdays."
+  },
+  {
+   "date": "2027-01-02",
+   "time": "09:00",
+   "title": "Sat Morning with VDei",
+   "text": "9am-11am at Verbum Dei Missionaries House, 4 Sommerville Road, for young adults aged 20 to 35: a Scripture-centred morning of prayer and fellowship. Free; registration required by emailing vdeisingapore@gmail.com."
+  },
+  {
+   "date": "2027-01-16",
+   "time": "09:00",
+   "title": "Lead Like Jesus",
+   "text": "Two sessions on 16 and 23 January, 9am-5.30pm, at Agape Village, 7A Lorong 8 Toa Payoh, MPR1 (#03-09). Cost $280 including lunch, tea breaks and workbook; register at www.catholicleader.sg."
+  },
+  {
+   "date": "2027-01-18",
    "time": "",
-   "title": "A New Year, A Fresh Start with God",
-   "text": ""
+   "title": "Week of Prayer for Christian Unity",
+   "text": "Commemorated 18-25 January with six prayer services hosted by different Christian churches and institutions; locations and timings are on the Archdiocesan website. Open to all, no registration required."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612111105_St_StephenBulletin_13122026.pdf?alt=media&token=5a0d542f-ce17-4a1f-a8ef-9e7a6a7a6235",
-  "date": "2026-12-11"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612181055_St_StephenBulletin_20122026.pdf?alt=media&token=5a3d2971-0ae8-4320-90e6-8d5680960fd9",
+  "date": "2026-12-18"
  },
  "disputes": [],
  "vs_mycatholic": {
@@ -195,14 +296,6 @@
     []
    ]
   ],
-  "only_on_mycatholic": [
-   [
-    "Mass",
-    "Saturday",
-    "06:30",
-    [],
-    []
-   ]
-  ]
+  "only_on_mycatholic": []
  }
 }

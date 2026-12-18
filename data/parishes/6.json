@@ -2,9 +2,9 @@
  "id": 6,
  "name": "Church of the Holy Family",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612101934_3rd_Sunday%20Of%20Advent.pdf?alt=media&token=1826342c-d830-4a45-b132-48d904fc67a2"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612172110_4th_Sunday%20Of%20Advent.pdf?alt=media&token=6b4c6233-190f-4bdf-8db0-e314ced6e105"
  ],
- "fetched_at": "2026-12-11T12:31+08:00",
+ "fetched_at": "2026-12-18T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -17,7 +17,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -27,7 +27,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -37,7 +37,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -47,7 +47,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -57,7 +57,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -67,7 +67,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -77,7 +77,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -87,7 +87,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -97,7 +97,7 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": "Divine Mercy Devotion"
   },
   {
@@ -107,7 +107,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -117,7 +117,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -127,7 +127,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -137,7 +137,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -147,7 +147,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -157,7 +157,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -169,7 +169,7 @@
    "except": [],
    "type": "Adoration",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": "First Friday Adoration"
   },
   {
@@ -179,7 +179,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   },
   {
@@ -189,7 +189,7 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": "Novena Devotion"
   },
   {
@@ -199,7 +199,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": "Sunset Mass"
   },
   {
@@ -209,44 +209,17 @@
    "except": [],
    "type": "Mass",
    "lang": "Mandarin",
-   "loc": "Church of the Holy Family",
+   "loc": "",
    "note": ""
   }
  ],
  "dated": [
   {
-   "type": "Devotion",
-   "date": "2026-12-15",
-   "time": "19:45",
-   "language": "English",
-   "location": "Pastoral Centre Level 3 (St Ephrem room)",
-   "title": "Advent Reflection 2026",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-16",
-   "time": "20:00",
-   "language": "English",
-   "location": "Pastoral Centre Level 1 Multi-Purpose Hall",
-   "title": "Opening the Word of Life – Reading & Reflecting on the Sunday's Eucharistic Readings",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "language": "English",
-   "location": "Adoration Room",
-   "title": "Intercessory Prayer Session",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
+   "type": "Other",
    "date": "2026-12-24",
    "time": "20:20",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Carolling",
    "action": "add"
   },
@@ -255,25 +228,25 @@
    "date": "2026-12-24",
    "time": "21:00",
    "language": "English",
-   "location": "Church of the Holy Family",
-   "title": "Christmas Eve Mass",
+   "location": "",
+   "title": "Christmas Eve Vigil Mass",
    "action": "add"
   },
   {
-   "type": "Devotion",
+   "type": "Other",
    "date": "2026-12-24",
    "time": "23:30",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Carolling",
    "action": "add"
   },
   {
-   "type": "Devotion",
+   "type": "Other",
    "date": "2026-12-25",
    "time": "09:00",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Carolling",
    "action": "add"
   },
@@ -282,16 +255,16 @@
    "date": "2026-12-25",
    "time": "09:30",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Day Mass",
    "action": "add"
   },
   {
-   "type": "Devotion",
+   "type": "Other",
    "date": "2026-12-25",
    "time": "11:00",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Carolling",
    "action": "add"
   },
@@ -300,16 +273,16 @@
    "date": "2026-12-25",
    "time": "11:30",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Day Mass",
    "action": "add"
   },
   {
-   "type": "Devotion",
+   "type": "Other",
    "date": "2026-12-25",
    "time": "13:40",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Carolling",
    "action": "add"
   },
@@ -318,16 +291,16 @@
    "date": "2026-12-25",
    "time": "14:00",
    "language": "Mandarin",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Day Mandarin Mass",
    "action": "add"
   },
   {
-   "type": "Devotion",
+   "type": "Other",
    "date": "2026-12-25",
    "time": "17:00",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Carolling",
    "action": "add"
   },
@@ -336,78 +309,93 @@
    "date": "2026-12-25",
    "time": "17:30",
    "language": "English",
-   "location": "Church of the Holy Family",
+   "location": "",
    "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2027-01-15",
+   "time": "17:45",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Memorial Prayer Service: Rosary",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-15",
+   "time": "18:30",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Memorial Prayer Service Mass",
    "action": "add"
   }
  ],
- "no_weekday_mass_on_public_holidays": false,
+ "no_weekday_mass_on_public_holidays": true,
  "public_holiday_masses": [
   "09:30"
  ],
- "notes": [],
+ "notes": [
+  "No weekday Mass on public holidays.",
+  "Liturgy of the Word with Children is on a break from 21 Dec 2026 to 16 Jan 2027, resuming 17 Jan 2027."
+ ],
  "info": {
-  "adoration": "Adoration Room is open daily, 06:00–22:30.",
-  "confession": "Confession is available 30 minutes before all weekend Masses.",
+  "adoration": "Adoration Room open daily, 6am–10.30pm. First Friday Adoration: 7pm.",
+  "confession": "30 minutes before all weekend Masses.",
   "devotions": [
-   "First Friday Adoration: 19:00",
-   "Tuesday Divine Mercy Devotion: 19:00",
-   "Saturday Novena Devotion: 16:30"
+   "Tuesday Divine Mercy Devotion: 7pm",
+   "Saturday Novena Devotion: 4.30pm"
   ],
-  "office_hours": "Parish Office: Weekdays 09:00–13:00, 14:00–20:00; Saturdays 09:00–13:00, 14:00–17:00; Sundays 08:30–13:00.",
+  "office_hours": "Weekdays: 9am–1pm, 2–8pm; Saturdays: 9am–1pm, 2–5pm; Sundays: 8.30am–1pm.",
   "good_to_know": [
-   "After-hours pastoral emergencies: call 6344 0046 to reach the priest on duty.",
-   "Katong Catholic Shop: Tue–Fri 12:00–18:30, Sat–Sun 08:30–17:30, closed Mondays & public holidays.",
-   "Columbarium: daily 06:00–22:00; lift hours daily 09:00–19:00, public holidays 08:30–12:00."
+   "For the Christmas Eve Midnight Mass, please be seated by 11.25pm.",
+   "For Last Rites or urgent care for the seriously ill, call 6344 0046 to reach the priest on duty.",
+   "Columbarium open daily 6am–10pm; lift hours daily 9am–7pm, public holidays 8.30am–12 noon.",
+   "Katong Catholic Shop: Tue–Fri 12 noon–6.30pm, Sat–Sun 8.30am–5.30pm; closed Mondays and public holidays."
   ]
  },
  "events": [
   {
-   "date": "2026-12-15",
-   "time": "",
-   "title": "Advent Reflection 2026",
-   "text": "Delve into the scripture readings for Advent followed by a sharing session. At Holy Family Church Pastoral Centre Level 3 (St Ephrem room). Come with your family and friends to prepare your hearts to receive Jesus!"
-  },
-  {
-   "date": "2026-12-16",
-   "time": "",
-   "title": "Opening the Word of Life – Reading & Reflecting on the Sunday's Eucharistic Readings",
-   "text": "Read, reflect and share on the upcoming Sunday's Eucharistic readings for the 4th Sunday in Advent Year B. At Pastoral Centre Level 1 Multi-Purpose Hall."
-  },
-  {
    "date": "2026-12-19",
    "time": "",
    "title": "World Youth Day 2027 Fundraiser",
-   "text": "Join the youths of Holy Family after Mass on 19 and 20 Dec for baked goods, kimchi, stickers, postcards, customizable clicker keychains and DIY Christmas ornaments. Every purchase supports their WYD journey; scan the QR code to preorder."
-  },
-  {
-   "date": "2026-12-20",
-   "time": "",
-   "title": "World Youth Day 2027 Fundraiser",
-   "text": "Join the youths of Holy Family after Mass on 19 and 20 Dec for baked goods, kimchi, stickers, postcards, customizable clicker keychains and DIY Christmas ornaments. Every purchase supports their WYD journey; scan the QR code to preorder."
+   "text": "After Mass on 19 and 20 Dec, the parish youths are selling baked goods, kimchi, stickers, postcards, clicker keychains and DIY Christmas ornaments to support their World Youth Day 2027 journey."
   },
   {
    "date": "2026-12-28",
-   "time": "",
-   "title": "Christmas in Rome – A Celebration of the Nativity",
-   "text": "Video screening, discussion and prayer with FORMED at Pastoral Centre Level 1 Multi-Purpose Hall. Discover how the birth of Jesus changed the course of human history."
+   "time": "19:45",
+   "title": "Video programme: Christmas in Rome",
+   "text": "FORMED video screening with discussion and prayer, 7.45pm–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall. All are warmly welcome."
   },
   {
-   "date": "2027-01-05",
-   "time": "",
-   "title": "Kerygma School 2027 – Opening Retreat",
-   "text": "Sign up to deepen your relationship with God. Opening Retreat: Tue 5 Jan 2027 – Fri 15 Jan 2027. Weeks of Christian Living: stay-out + full-day Saturday formations (23, 30 Jan & 13, 20 Feb). Closing Retreat: Thu 25 Feb 2027 night – Mon 1 Mar 2027. Fee $381.50 (incl. 9% GST). Age 18–25. Register at b"
+   "date": "2027-01-06",
+   "time": "20:00",
+   "title": "Opening the Word of Life: Readings for the Baptism of the Lord, Year B",
+   "text": "Read, reflect and share on the coming Sunday's Eucharistic readings, 8pm–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall."
   },
   {
-   "date": "2027-02-23",
+   "date": "2027-01-20",
+   "time": "20:00",
+   "title": "Opening the Word of Life: Readings for the 3rd Sunday in Ordinary Time, Year B",
+   "text": "Read, reflect and share on the coming Sunday's Eucharistic readings, 8pm–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall."
+  },
+  {
+   "date": "2027-01-24",
    "time": "",
-   "title": "Kerygma School 2027 – Weeks of Christian Living",
-   "text": "Stay-out sessions plus full-day Saturday formations on 23, 30 Jan & 13, 20 Feb. Register at bit.ly/kerygma2027; queries to joel.oyp@catholic.org.sg."
+   "title": "Infant Baptism preparation",
+   "text": "Preparation on 24 Jan and Baptism on 31 Jan. Apply by 10 Jan at holyfamily.org.sg/infant-baptism."
+  },
+  {
+   "date": "2027-02-25",
+   "time": "20:00",
+   "title": "Opening the Word of Life: Readings for the 3rd Sunday in Lent, Year B",
+   "text": "Read, reflect and share on the coming Sunday's Eucharistic readings, 8pm–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612101934_3rd_Sunday%20Of%20Advent.pdf?alt=media&token=1826342c-d830-4a45-b132-48d904fc67a2",
-  "date": "2026-12-10"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612172110_4th_Sunday%20Of%20Advent.pdf?alt=media&token=6b4c6233-190f-4bdf-8db0-e314ced6e105",
+  "date": "2026-12-17"
  },
  "disputes": [],
  "vs_mycatholic": {

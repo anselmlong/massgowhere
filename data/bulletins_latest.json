@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-17T12:31+08:00",
+ "fetchedAt": "2026-12-18T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -40,16 +40,16 @@
   },
   "6": {
    "from": "myCatholicSG",
-   "title": "3rd Sunday Of Advent",
-   "date": "2026-12-10",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612101934_3rd_Sunday%20Of%20Advent.pdf?alt=media&token=1826342c-d830-4a45-b132-48d904fc67a2",
+   "title": "4th Sunday Of Advent",
+   "date": "2026-12-17",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612172110_4th_Sunday%20Of%20Advent.pdf?alt=media&token=6b4c6233-190f-4bdf-8db0-e314ced6e105",
    "page": "https://mycatholic.sg/bulletin/holyfamily"
   },
   "7": {
    "from": "myCatholicSG",
-   "title": "3rd Sunday of Advent (Gaudete Sunday)",
-   "date": "2026-12-15",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612151007_CHS_Interactive%20Bulletin%2020261213.pdf?alt=media&token=1ca19a28-61a9-4c35-9423-3bf4073eebc7",
+   "title": "4th Sunday of Advent",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612181040_CHS_Interactive%20Bulletin%2020261220.pdf?alt=media&token=25a7a6c3-deb3-4846-87c8-9286e401a0aa",
    "page": "https://mycatholic.sg/bulletin/holyspirit"
   },
   "8": {
@@ -124,16 +124,16 @@
   },
   "18": {
    "from": "myCatholicSG",
-   "title": "12 & 13 December 2026",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612111831_Dec_12%20%26%2013%202026.pdf?alt=media&token=44722e89-4c4c-40ac-81f0-70baeb143422",
+   "title": "19 & 20 December 2026",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612181117_Dec_19%20%26%2020%202026.pdf?alt=media&token=2ddac4b8-6a02-4c3a-b0c8-630ed02cbefc",
    "page": "https://mycatholic.sg/bulletin/stanne"
   },
   "19": {
    "from": "website",
    "title": "",
-   "date": "2026-12-13",
-   "url": "https://saint-anthony.org/wp-content/uploads/2026/12/Voice-2026_12_13.pdf",
+   "date": "2026-12-20",
+   "url": "https://saint-anthony.org/wp-content/uploads/2026/12/voice_2026_12_20c2_.pdf",
    "page": "https://saint-anthony.org/bulletin/"
   },
   "20": {
@@ -196,8 +196,8 @@
   "28": {
    "from": "myCatholicSG",
    "title": "St Stephen Bulletin",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612111105_St_StephenBulletin_13122026.pdf?alt=media&token=5a0d542f-ce17-4a1f-a8ef-9e7a6a7a6235",
+   "date": "2026-12-18",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612181055_St_StephenBulletin_20122026.pdf?alt=media&token=5a3d2971-0ae8-4320-90e6-8d5680960fd9",
    "page": "https://mycatholic.sg/bulletin/ststephen"
   },
   "29": {
