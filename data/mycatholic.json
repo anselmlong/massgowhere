@@ -6445,15 +6445,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-16",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-17",
 "type": "Mass",
 "t": "20:00",
@@ -6889,15 +6880,6 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-16",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -10497,15 +10479,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-16",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-17",
 "type": "Mass",
 "t": "20:00",
@@ -10673,15 +10646,6 @@
 "date": "2027-01-01",
 "type": "Mass",
 "t": "06:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-16",
-"type": "Confession",
-"t": "20:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -11110,15 +11074,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-16",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "17:30",
@@ -11366,15 +11321,6 @@
 "31": [
 {
 "k": "r",
-"date": "2026-12-16",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-20",
 "type": "Mass",
 "t": "18:00",
@@ -11575,15 +11521,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-16",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "21:00",
@@ -11670,15 +11607,6 @@
 "date": "2026-12-24",
 "type": "Mass",
 "t": "17:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-16",
-"type": "Confession",
-"t": "20:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
