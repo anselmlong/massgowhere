@@ -6445,15 +6445,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-17",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-18",
 "type": "Mass",
 "t": "20:00",
@@ -6880,15 +6871,6 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-17",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -10342,15 +10324,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-17",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "09:00",
@@ -10476,15 +10449,6 @@
 "lang": "Multi-Lingual",
 "loc": "Main Church",
 "note": "Year-End Thanksgiving Mass"
-},
-{
-"k": "a",
-"date": "2026-12-17",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -10714,27 +10678,7 @@
 "note": "New Year · Celebrating Mary, the Holy Mother of God. Only 1 mass as it's a Public Holiday."
 }
 ],
-"23": [
-{
-"k": "a",
-"date": "2026-12-17",
-"type": "Confession",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-}
-],
 "24": [
-{
-"k": "r",
-"date": "2026-12-17",
-"type": "Adoration",
-"t": "20:00",
-"lang": "English",
-"loc": "Chapel Of St Joseph",
-"note": "Holy Hour for Vocations"
-},
 {
 "k": "r",
 "date": "2026-12-24",
@@ -10761,15 +10705,6 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-17",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -11393,15 +11328,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-17",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "07:00",
@@ -11448,15 +11374,6 @@
 {
 "k": "a",
 "date": "2026-12-31",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "No IJ Devotion"
-},
-{
-"k": "a",
-"date": "2026-12-17",
 "type": "Mass",
 "t": "18:00",
 "lang": "English",
