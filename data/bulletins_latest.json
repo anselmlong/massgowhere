@@ -1,13 +1,12 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-19T12:31+08:00",
+ "fetchedAt": "2026-12-19T21:01+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
-   "title": "13th Dec - 19th Dec 2026",
-   "date": "2026-12-14",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612141348_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=f3ade1d1-ac81-4409-904e-b10885d4cd9d",
-   "for": "2019-12-13",
+   "title": "20th Dec - 26th Dec 2026",
+   "date": "2026-12-19",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612191755_CHURCH_BULLETIN%20%2020%20Dec%20-26%20Dec%202026.pdf?alt=media&token=1d26307f-7307-4d2e-844f-d10a154010dd",
    "page": "https://mycatholic.sg/bulletin/blessedsacrament"
   },
   "2": {
@@ -82,9 +81,9 @@
   },
   "12": {
    "from": "myCatholicSG",
-   "title": "OLPS Weekly Bulletin 13 Dec 2026",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612120926_3rd_Sunday%20of%20Advent%20%2013%20Dec%202026.pdf?alt=media&token=55068077-9ec3-42ea-8bff-afe34e708510",
+   "title": "OLPS Weekly Bulletin 20 Dec 2026",
+   "date": "2026-12-19",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612191754_4th_Sunday%20of%20Advent%20%2020%20Dec%202026.pdf?alt=media&token=06a627d0-171b-4bf9-89af-f31902d273a7",
    "page": "https://mycatholic.sg/bulletin/perpertualsuccour"
   },
   "13": {
@@ -96,9 +95,9 @@
   },
   "14": {
    "from": "myCatholicSG",
-   "title": "Bulletin - 13 Dec 2026",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F14%2Fpublic%2Fpdf%2F2612111535_Bulletin_-%2013%20DEC%202026.pdf?alt=media&token=0942fa71-96a0-43d4-8f40-6b878aca081f",
+   "title": "Bulletin - 20 Dec 2026",
+   "date": "2026-12-19",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F14%2Fpublic%2Fpdf%2F2612191811_Bulletin_-%2020%20DEC%202026.pdf?alt=media&token=cc68eff1-95e7-448e-ac42-84d45f1a78e4",
    "page": "https://mycatholic.sg/bulletin/starofthesea"
   },
   "15": {
@@ -166,9 +165,9 @@
   },
   "24": {
    "from": "myCatholicSG",
-   "title": "13 December 2026 : Third Sunday of Advent",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612111349_20261213_SJCBT%20Bulletin%20v2.pdf?alt=media&token=c811b2b3-53bd-4d12-8f43-cdd25b01b6bb",
+   "title": "20 December 2026 : Fourth Sunday of Advent",
+   "date": "2026-12-19",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612191342_20261220_SJCBT%20Bulletin.pdf?alt=media&token=52bd280f-d780-4c7d-b3e7-9a9dfd8c2eba",
    "page": "https://mycatholic.sg/bulletin/stjosephbukittimah"
   },
   "25": {
@@ -202,9 +201,9 @@
   },
   "29": {
    "from": "myCatholicSG",
-   "title": "Bulletin_Gaudate Sunday_13 Dec 2026",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F29%2Fpublic%2Fpdf%2F2612122005_CST_BULLETIN%20-%20Gaudete_13%20Dec%2026.pdf?alt=media&token=fe0d6da3-b89a-43d4-9e31-a97488263b6b",
+   "title": "20261220_Church Bulletin_20 Dec 2026",
+   "date": "2026-12-19",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F29%2Fpublic%2Fpdf%2F2612191236_CST_BULLETIN%20-%2020%20Dec%2026.pdf?alt=media&token=b926c2a5-1fa8-4014-aaea-5cba6b2f38fa",
    "page": "https://mycatholic.sg/bulletin/stteresa"
   },
   "30": {
