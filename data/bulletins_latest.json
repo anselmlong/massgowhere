@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-18T21:01+08:00",
+ "fetchedAt": "2026-12-19T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -26,16 +26,16 @@
   },
   "4": {
    "from": "myCatholicSG",
-   "title": "12/13 December - Vol 50 - 3rd Sunday of Advent",
-   "date": "2026-12-14",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612141229_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.2.pdf?alt=media&token=6577422e-e390-452a-b35d-3ff418468277",
+   "title": "19/20 December 2026 - Vol 51 - 4th Sunday of Advent",
+   "date": "2026-12-19",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612190909_CDM_Parish%20Bulletin%20Vol2026.51%E2%80%93%2019-20%20Dec%20v2.pdf?alt=media&token=ed0b1439-2fb2-429c-9c8f-af1c39a8e0e8",
    "page": "https://mycatholic.sg/bulletin/divinemercy"
   },
   "5": {
    "from": "myCatholicSG",
-   "title": "3rd Sunday of Advent",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612121354_English_Bulletin%2013%20Dec.pdf?alt=media&token=e87b5ba9-c17a-47f4-9dfa-eb37a9536b6f",
+   "title": "Fourth Sunday of Advent",
+   "date": "2026-12-19",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612190629_English_Bulletin%2020%20Dec.pdf?alt=media&token=daead3b6-8f01-4254-8d63-db50600a914a",
    "page": "https://mycatholic.sg/bulletin/holycross"
   },
   "6": {
@@ -189,8 +189,8 @@
   "27": {
    "from": "website",
    "title": "",
-   "date": "2026-12-13",
-   "url": "https://sh1.sendinblue.com/mk/sc/AY8PWbpQnqdcy8P3A_t_zgeB3dBBHkVW56RdrfWrbhv7U5N9KqdkZXkbZW4-8Z7IRsE3AO1MUZ0DIADg662aVqm1pdSeCNw?t=1797056780328",
+   "date": "2026-12-20",
+   "url": "https://sh1.sendinblue.com/mk/sc/uCEtLwrSr_KHAspD644J76bt7UEmFawSJz2UvwUdLJWpmuYKeZsgNUESXirBXXCbYSinzUgSODVW2YG7Gue_Gea2TBRYIhg?t=1797652819001",
    "page": "https://stmichael.catholic.sg/bulletins/"
   },
   "28": {
@@ -209,9 +209,9 @@
   },
   "30": {
    "from": "myCatholicSG",
-   "title": "3RD SUNDAY OF ADVENT - 13 December 2026",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612121026_3RD_SUNDAY%20OF%20ADVENT%20-%2013%20December%202026.pdf?alt=media&token=8ee9b4cd-cb64-4336-a865-d4a356657739",
+   "title": "4TH SUNDAY OF ADVENT - 20 December 2026",
+   "date": "2026-12-19",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612191039_4TH_SUNDAY%20OF%20ADVENT%20-%2020%20December%202026.pdf?alt=media&token=f312597e-e938-45d4-85b8-f4295726fa91",
    "page": "https://mycatholic.sg/bulletin/stvincentdepaul"
   },
   "31": {
