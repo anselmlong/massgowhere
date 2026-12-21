@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-20T12:31+08:00",
+ "fetchedAt": "2026-12-21T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -95,9 +95,9 @@
   },
   "14": {
    "from": "myCatholicSG",
-   "title": "Bulletin - 20 Dec 2026",
-   "date": "2026-12-19",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F14%2Fpublic%2Fpdf%2F2612191811_Bulletin_-%2020%20DEC%202026.pdf?alt=media&token=cc68eff1-95e7-448e-ac42-84d45f1a78e4",
+   "title": "Bulletin - 27 Dec 2026",
+   "date": "2026-12-21",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F14%2Fpublic%2Fpdf%2F2612211153_Bulletin_-%2027%20DEC%202026.pdf?alt=media&token=6be55248-f636-499a-a431-6d87f7fe9043",
    "page": "https://mycatholic.sg/bulletin/starofthesea"
   },
   "15": {
