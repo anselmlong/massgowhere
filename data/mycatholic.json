@@ -6445,15 +6445,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-19",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-20",
 "type": "Mass",
 "t": "20:00",
@@ -7114,15 +7105,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-19",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -10323,15 +10305,6 @@
 "lang": "Multi-Lingual",
 "loc": "Main Church",
 "note": "Year-End Thanksgiving Mass"
-},
-{
-"k": "a",
-"date": "2026-12-19",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
