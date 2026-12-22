@@ -1,13 +1,15 @@
 """python3 -m unittest discover test"""
 import contextlib
 import io
+import json
 import os
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts"))
 from fetch_mycatholic import fetch_all  # noqa: E402
-from import_mycatholic import pick_records  # noqa: E402
+from import_mycatholic import parish_ids, pick_records  # noqa: E402
 
 
 def doc(code, updated, masses):
@@ -42,6 +44,17 @@ class PickRecords(unittest.TestCase):
         got, out = pick(doc("zzz", "2026-12-20", 9))
         self.assertEqual(got, {})
         self.assertIn("'zzz'", out)
+
+
+class ParishIds(unittest.TestCase):
+    def test_ignores_files_that_are_not_a_parish(self):
+        with tempfile.TemporaryDirectory() as d:
+            for name, body in (("18.json", {"id": 18, "name": "St Anne's Church"}), ("_report.json", {"name": "report"})):
+                with open(os.path.join(d, name), "w") as f:
+                    json.dump(body, f)
+            ids = parish_ids(d)
+        self.assertEqual(ids["st anne's church"], 18)
+        self.assertNotIn("report", ids)
 
 
 class FetchAll(unittest.TestCase):
