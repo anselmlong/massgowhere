@@ -801,6 +801,10 @@ html.map-first, html.map-first body { overflow: hidden; overscroll-behavior: non
 .map-top > * { pointer-events: auto; }
 .map-search { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 16px; border: 0; border-radius: var(--radius); background: var(--raised); color: var(--ink-3); font-size: 16px; text-align: left; cursor: pointer; box-shadow: 0 1px 2px rgb(0 0 0 / .1), 0 8px 24px -10px rgb(0 0 0 / .35); }
 .map-search svg { width: 20px; height: 20px; flex: none; }
+.map-way { align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px; border-radius: 999px; background: var(--raised); color: var(--ink); font-size: 14px; font-weight: 600; text-decoration: none; box-shadow: 0 1px 3px rgb(0 0 0 / .16); }
+.map-way svg { width: 18px; height: 18px; flex: none; }
+.map-way .go { width: 16px; height: 16px; margin-left: 2px; color: var(--ink-3); }
+.map-way:active { scale: .98; }
 .kinds { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; align-self: flex-start; max-width: 100%; }
 .kinds::-webkit-scrollbar { display: none; }
 .kind { flex: none; min-height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--raised); color: var(--ink); font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: 0 1px 3px rgb(0 0 0 / .16); transition: background-color .2s, color .2s, scale .2s var(--ease); }
@@ -987,6 +991,7 @@ html.map-first, html.map-first body { overflow: hidden; overscroll-behavior: non
   .mhome .peek-row { order: 2; }
   .mhome .peek .msg { order: 3; }
   .mhome .map-search { background: var(--field); box-shadow: none; }
+  .mhome .map-way { align-self: stretch; justify-content: flex-start; background: var(--field); box-shadow: none; border: 1px solid var(--line); border-radius: var(--radius); min-height: 48px; }
   .mhome .kinds { align-self: stretch; }
   .mhome .kind { flex: 1; box-shadow: none; }
   .mhome .kind:not([aria-pressed="true"]) { background: var(--field); }

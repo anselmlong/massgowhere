@@ -22,6 +22,7 @@ Grouped by day of release (Singapore time). The site deploys on every merge to `
 - **The map is the home screen.** Every church shows its next Mass in the next 12 hours; churches with nothing soon are small grey dots, and any pin opens its card. Chips switch the labels between Mass, Adoration and Confession.
 - **One button: Nearest Mass** (or Nearest open room, Nearest Confession). "Now ▾" next to it sets the time, plus Sunday or Sunset, time of day and language as filter chips.
 - **Search a place** sits on top of the map, with "Catch a Mass on the way" in its sheet. How it works, the theme, Telegram and feedback are behind (i).
+- **Catch a Mass on the way** is back on the map home screen as a direct link, so the trip feature is visible without opening place search.
 - The step-by-step home and the other layouts stay available behind `?preview=1`.
 
 ### Answer page
