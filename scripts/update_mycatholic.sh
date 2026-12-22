@@ -21,14 +21,18 @@ P=mycatholicsg-prod01
 K=AIzaSyC6lHqLReCtzoh8LdHLJfPD9-b_ZLKi3h0
 # the live site reads the prod-sg database; (default) is an old copy that stopped updating in July 2026
 U="https://firestore.googleapis.com/v1/projects/$P/databases/prod-sg/documents/settings/schedule/config"
-curl -sf "$U?pageSize=100&key=$K" -o data/allsched.raw.json
+python3 scripts/fetch_mycatholic.py "$U" "$K" data/allsched.raw.json
 python3 scripts/import_mycatholic.py data/allsched.raw.json
 rm -f data/allsched.raw.json
 # never publish older data than what's live: asOf is the newest update time in the database read
 python3 - <<'PY'
 import datetime, json, subprocess, sys
-new = json.load(open("data/mycatholic.json"))["asOf"]
-old = json.loads(subprocess.run(["git", "show", "HEAD:data/mycatholic.json"], capture_output=True, text=True).stdout or "{}").get("asOf", "")
+now = json.load(open("data/mycatholic.json"))
+live = json.loads(subprocess.run(["git", "show", "HEAD:data/mycatholic.json"], capture_output=True, text=True).stdout or "{}")
+new, old = now["asOf"], live.get("asOf", "")
+lost = set(live.get("rules", {})) - set(now["rules"])
+if lost:
+    sys.exit(f"refusing to publish: no regular Masses left for parish {', '.join(sorted(lost, key=int))}. Did myCatholicSG rename a record?")
 if old and new < old:
     sys.exit(f"refusing to publish: myCatholicSG data as of {new} is older than what's live ({old}). Wrong database?")
 if (datetime.date.today() - datetime.date.fromisoformat(new)).days > 30:

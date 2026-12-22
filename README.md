@@ -192,6 +192,7 @@ Response:
 - **Safety in the jobs:**
   - Each job re-runs itself after updating to `origin/main`, so a changed script never runs its old code once.
   - The myCatholicSG job refuses to publish data older than what's live, and warns when no parish has changed in 30 days.
+  - It also refuses to publish when a parish has lost all its regular Masses. myCatholicSG can hold several records for one parish (old code, short code, full name): the import reads the newest one that isn't a stub.
 - **Photos:**
   - All 32 parishes have a photo, from Wikimedia Commons, Flickr, the parish's own website or myCatholicSG.
   - Credits are in `public/photos/credits.json`; each photo is self-hosted with a 144px thumbnail.
