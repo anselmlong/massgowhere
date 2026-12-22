@@ -4,6 +4,10 @@ Grouped by day of release (Singapore time). The site deploys on every merge to `
 
 ## 0.6: map first
 
+### Mass times
+- **Christmas times are right again for the parishes myCatholicSG refiled.** It moved parishes to new record names and stopped updating the old ones, which we kept reading: St Ignatius and St Anne had no Christmas Masses at all. The import now reads each parish's newest full record, and every page of the list.
+- **Daily refreshes reach the site again.** Vercel was skipping data-only commits while the site served the copy from its last deploy, so times were frozen from 30 November.
+
 ### Search
 - **A full-screen search page** (the left panel on a wide screen), like a map app: before you type, My location, Mass on the way and recent places; as you type, churches by name at once, then places from OneMap, with what you typed in bold and tidy addresses.
 - **Faster:** a postal code searches at once, anything else after 150ms (was 250ms); an older request is cancelled when you type on; answers are cached, so typing back is instant. Arrow keys and Enter work; Back or Esc closes it.

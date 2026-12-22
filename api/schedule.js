@@ -1,5 +1,5 @@
 // GET /data.json — the schedule snapshot. Rewritten here so it can be CDN-cached
-// and refreshed from GitHub without a new deployment (see lib/live-data.js).
+// and bundled with each deploy; a data push triggers one (see lib/live-data.js).
 const { loadData } = require("../lib/live-data");
 
 const CACHE = "public, max-age=300, s-maxage=300, stale-while-revalidate=86400";

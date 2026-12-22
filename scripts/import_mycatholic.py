@@ -29,6 +29,52 @@ CODE_TO_ID = {
     "stjosephvictoria": 25, "stmaryofangels": 26, "stmichael": 27, "ststephen": 28, "stteresa": 29,
     "stvincentdepaul": 30, "stspeterandpaul": 31, "transfiguration": 32,
 }
+# From Nov 2026 myCatholicSG also files a parish under a short code and its full name, and once it has, only those
+# are kept up to date: the old code above stays behind, frozen. Full names are matched to ours (parish_ids).
+SHORT_CODES = {
+    "bsc": 1, "cgs": 2, "ctk": 3, "cdm": 4, "chc": 5, "chs": 7, "cht": 8, "ihm": 9, "oll": 10, "bvm": 11, "olp": 12,
+    "qop": 13, "ols": 14, "crc": 15, "nov": 17, "sac": 18, "csa": 19, "sfa": 21, "sfx": 22, "csi": 23, "sjb": 24,
+    "sma": 26, "csm": 27, "css": 28, "cst": 29, "svp": 30, "spp": 31, "cot": 32,
+}
+
+
+def parish_ids():
+    """every document name we know -> parish id"""
+    ids = {**CODE_TO_ID, **SHORT_CODES}
+    folder = os.path.join(ROOT, "data", "parishes")
+    for name in os.listdir(folder):
+        if name.endswith(".json"):
+            p = json.load(open(os.path.join(folder, name)))
+            ids[p["name"].lower()] = int(p.get("id") or name[:-5])
+    return ids
+
+
+def regular_masses(doc):
+    entries = [un(v) for v in doc.get("fields", {}).get("schedule", {}).get("arrayValue", {}).get("values", [])]
+    return sum(x.get("action") in ("weekly", "nthweek") and TYPE_MAP.get(clean(x.get("type")) or "Mass") == "Mass"
+               for x in entries)
+
+
+def pick_records(docs):
+    """parish id -> the record to read: the newest, unless it is a stub. A newly filed record can start nearly empty
+    (Novena's held one Mass), and reading it would wipe the parish's week."""
+    ids, found = parish_ids(), {}
+    for doc in docs:
+        code = doc["name"].rsplit("/", 1)[1]
+        if code in ids:
+            found.setdefault(ids[code], []).append(doc)
+        else:
+            print(f"warning: unknown parish code {code!r}, skipped")
+    picked = {}
+    for pid, same in sorted(found.items()):
+        most = max(map(regular_masses, same))
+        full = [d for d in same if regular_masses(d) * 2 >= most]
+        picked[pid] = max(full, key=lambda d: d.get("updateTime", ""))
+        newest = max(same, key=lambda d: d.get("updateTime", ""))
+        if newest.get("updateTime", "") > picked[pid].get("updateTime", ""):
+            print(f"warning: parish {pid}: newest record {newest['name'].rsplit('/', 1)[1]!r} has "
+                  f"{regular_masses(newest)} regular Masses, not {most}; kept the one from {picked[pid]['updateTime'][:10]}")
+    return picked
 
 
 def un(v):
@@ -77,12 +123,8 @@ def main():
     rules, dated = {}, {}
 
     skipped = []
-    for doc in raw["documents"]:
+    for pid, doc in pick_records(raw["documents"]).items():
         code = doc["name"].rsplit("/", 1)[1]
-        if code not in CODE_TO_ID:
-            print(f"warning: unknown parish code {code!r}, skipped")
-            continue
-        pid = CODE_TO_ID[code]
         f = {k: un(v) for k, v in doc.get("fields", {}).items()}
         upd = doc.get("updateTime", "")[:10]
         as_of = max(as_of or upd, upd)
