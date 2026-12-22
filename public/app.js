@@ -1139,6 +1139,7 @@
       <div class="map-top">
         <button class="map-search" type="button" id="m-search">${svg(ICON.search)}<span>Search a place</span></button>
         <div class="kinds" role="group" aria-label="Looking for">${KINDS.map(([k, l]) => `<button type="button" class="kind" data-k="${k}" aria-pressed="${plan.kind === k}">${l}</button>`).join("")}</div>
+        <a class="map-way" href="#/way">${svg(ICON.route)}<span>Catch a Mass on the way</span>${svg(ICON.right, "go")}</a>
       </div>
       <button class="locate-fab" type="button" id="m-locate" aria-label="Show my location">${svg(ICON.locate)}</button>
       <div class="peek${sheetCls()}">
