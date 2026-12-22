@@ -38,12 +38,11 @@ SHORT_CODES = {
 }
 
 
-def parish_ids():
+def parish_ids(folder=os.path.join(ROOT, "data", "parishes")):
     """every document name we know -> parish id"""
     ids = {**CODE_TO_ID, **SHORT_CODES}
-    folder = os.path.join(ROOT, "data", "parishes")
     for name in os.listdir(folder):
-        if name.endswith(".json"):
+        if re.fullmatch(r"\d+\.json", name):  # the scraper leaves its _report.json here too
             p = json.load(open(os.path.join(folder, name)))
             ids[p["name"].lower()] = int(p.get("id") or name[:-5])
     return ids
