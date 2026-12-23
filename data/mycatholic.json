@@ -2013,36 +2013,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"d": 2,
-"weeks": [],
-"except": [],
-"type": "Confession",
-"t": "12:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"d": 3,
-"weeks": [],
-"except": [],
-"type": "Confession",
-"t": "12:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"d": 5,
-"weeks": [],
-"except": [],
-"type": "Confession",
-"t": "12:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 }
 ],
 "11": [
@@ -6445,15 +6415,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-21",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-22",
 "type": "Mass",
 "t": "20:00",
@@ -6614,7 +6575,7 @@
 "t": "22:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "New Year' Eve"
+"note": "New Year's Eve"
 },
 {
 "k": "r",
@@ -6748,15 +6709,6 @@
 "4": [
 {
 "k": "r",
-"date": "2026-12-21",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-26",
 "type": "Mass",
 "t": "20:00",
@@ -6844,24 +6796,6 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-21",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-21",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -11291,15 +11225,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-21",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-22",
 "type": "Mass",
 "t": "20:00",
@@ -12510,15 +12435,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year"
-},
-{
-"k": "a",
-"date": "2026-12-21",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 }
 ],
 "30": [
@@ -12653,15 +12569,6 @@
 "date": "2026-12-25",
 "type": "Mass",
 "t": "11:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-21",
-"type": "Confession",
-"t": "20:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
