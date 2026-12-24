@@ -2,9 +2,9 @@
  "id": 24,
  "name": "St Joseph's Church (Bukit Timah)",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612111349_20261213_SJCBT%20Bulletin%20v2.pdf?alt=media&token=c811b2b3-53bd-4d12-8f43-cdd25b01b6bb"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612191342_20261220_SJCBT%20Bulletin.pdf?alt=media&token=52bd280f-d780-4c7d-b3e7-9a9dfd8c2eba"
  ],
- "fetched_at": "2026-12-11T21:05+08:00",
+ "fetched_at": "2026-12-24T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -226,63 +226,71 @@
    "time": "18:30",
    "language": "English",
    "location": "Chapel of St Joseph",
-   "title": "No 6.30pm Mass in the Chapel of St Joseph",
+   "title": "Weekday Mass in the Chapel of St Joseph",
    "action": "cancel"
+  },
+  {
+   "type": "Adoration",
+   "date": "2027-01-21",
+   "time": "20:00",
+   "language": "English",
+   "location": "Chapel of St Joseph",
+   "title": "Holy Hour for Vocations",
+   "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room: Mon-Fri 7.00am-9.00pm; Sat 9.30am-7.00pm; Sun 8.00am-7.00pm; public holidays 8.00am-4.00pm. Holy Hour: first Friday 8.00pm in the Main Church. Holy Hour for Vocations: third Thursday 8.00pm in the Chapel of St Joseph.",
-  "confession": "15 minutes before all weekend Masses, in the Reconciliation Rooms in the Church.",
+  "adoration": "Adoration Room: Mon-Fri 7.00am-9.00pm, Sat 9.30am-7.00pm, Sun 8.00am-7.00pm, public holidays 8.00am-4.00pm. Holy Hour: first Friday 8.00pm in the Main Church. Holy Hour for Vocations: third Thursday 8.00pm in the Chapel of St Joseph.",
+  "confession": "15 minutes before all weekend Masses, in the Reconciliation Rooms in the church.",
   "devotions": [
-   "Divine Mercy: every Friday 8.00pm (except First Friday) in the Chapel of St Joseph",
-   "Garden Rosary: first Saturday after the 5.30pm Mass",
-   "Grotto Rosary: every 13th of the month after the 6.30pm Mass (weekdays only)",
-   "Blessing of Expectant Mothers: every fourth Sunday of the month"
+   "Garden Rosary: first Saturday, after the 5.30pm Mass",
+   "Grotto Rosary: every 13th of the month, after the 6.30pm Mass (weekdays only)",
+   "Blessing of Expectant Mothers: fourth Sunday of the month"
   ],
   "good_to_know": [
-   "Church gate open 6.00am to 10.00pm.",
-   "Columbarium, Rosary Garden and Stations of the Cross: daily 8.00am to 8.00pm.",
+   "Gate opening hours: 6.00am to 10.00pm.",
+   "Canteen and bookshop are closed for the year end.",
    "Media Centre (bookshop): Sat 4.30pm-7.00pm, Sun 8.30am-1.00pm; every 2nd Sunday also 5.30pm-7.00pm."
   ]
  },
  "events": [
   {
-   "date": "2026-12-11",
+   "date": "2026-12-24",
    "time": "09:00",
    "title": "Historical Exhibition",
    "text": "In #02-01 of the Parish Community Hall, open daily 9am to 9pm until 27 Dec. Come and rediscover the parish's heritage."
   },
   {
-   "date": "2026-12-18",
-   "time": "19:45",
-   "title": "Prayer thru Music",
-   "text": "An evening of prayer through music at the parish."
-  },
-  {
    "date": "2026-12-31",
    "time": "",
    "title": "Year End Mass & Fellowship",
-   "text": "Year-end Mass followed by a fellowship gathering; registration is required for the fellowship gathering."
+   "text": "Thursday 31 Dec. Registration is required for the fellowship gathering."
+  },
+  {
+   "date": "2027-01-02",
+   "time": "",
+   "title": "Epiphany: Blessing of Incense and Chalk",
+   "text": "At Masses on Sat 2 and Sun 3 Jan; bring chalk and incense to be blessed."
   },
   {
    "date": "2027-01-07",
    "time": "",
    "title": "2027 Scripture Series: Excerpts from the Book of Psalms",
-   "text": "Scripture series beginning 7 Jan 2027; open to parishioners."
+   "text": "Scripture series beginning 7 Jan 2027."
   },
   {
    "date": "2027-01-17",
    "time": "09:30",
    "title": "The Search",
-   "text": "Video series and small-group discussion on life's deepest questions, every Sunday from 17 Jan. Teens 12-19: 9.30am-11.00am (register at tinyurl.com/TheSearchBegins2027); adults 20+: 11.15am-12.34pm in St Joseph AVA Room (register at tinyurl.com/TheSearch2027). All are welcome, including non-Christia"
+   "text": "Video series and small-group discussion, every Sunday from 17 Jan. Teens 12-19 years: 9.30am-11.00am (register at tinyurl.com/TheSearchBegins2027); adults 20+: 11.15am in the St Joseph AVA Room (register at tinyurl.com/TheSearch2027). All are welcome, including non-Christians."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612111349_20261213_SJCBT%20Bulletin%20v2.pdf?alt=media&token=c811b2b3-53bd-4d12-8f43-cdd25b01b6bb",
-  "date": "2026-12-11"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612191342_20261220_SJCBT%20Bulletin.pdf?alt=media&token=52bd280f-d780-4c7d-b3e7-9a9dfd8c2eba",
+  "date": "2026-12-19"
  },
  "disputes": [],
  "vs_mycatholic": {

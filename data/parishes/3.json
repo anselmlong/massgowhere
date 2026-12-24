@@ -2,9 +2,9 @@
  "id": 3,
  "name": "Church of Christ the King",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612181554_CTK_LEAVEN%20%2020%20Dec%20Final.pdf?alt=media&token=f61b80eb-6cc1-412a-9e10-be3b1f960cd4"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612240954_CTK_LEAVEN%20%2027%20Dec%20Final.pdf?alt=media&token=4a63bec3-d78e-4d84-8ce3-8af434588f3c"
  ],
- "fetched_at": "2026-12-18T21:02+08:00",
+ "fetched_at": "2026-12-24T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -73,16 +73,6 @@
    "note": "4th Sunday of the month"
   },
   {
-   "d": 0,
-   "t": "20:30",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "via Zoom",
-   "note": "CTK Nightly Rosary"
-  },
-  {
    "d": 1,
    "t": "07:30",
    "weeks": [],
@@ -101,16 +91,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 1,
-   "t": "20:30",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "via Zoom",
-   "note": "CTK Nightly Rosary"
   },
   {
    "d": 2,
@@ -163,16 +143,6 @@
    "note": ""
   },
   {
-   "d": 3,
-   "t": "20:30",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "via Zoom",
-   "note": "CTK Nightly Rosary"
-  },
-  {
    "d": 4,
    "t": "07:30",
    "weeks": [],
@@ -193,16 +163,6 @@
    "note": ""
   },
   {
-   "d": 4,
-   "t": "20:30",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "via Zoom",
-   "note": "CTK Nightly Rosary"
-  },
-  {
    "d": 5,
    "t": "07:30",
    "weeks": [],
@@ -221,16 +181,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 5,
-   "t": "20:30",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "via Zoom",
-   "note": "CTK Nightly Rosary"
   },
   {
    "d": 6,
@@ -251,19 +201,55 @@
    "lang": "English",
    "loc": "",
    "note": "Sunset Mass"
-  },
-  {
-   "d": 6,
-   "t": "20:30",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "via Zoom",
-   "note": "CTK Nightly Rosary"
   }
  ],
- "dated": [],
+ "dated": [
+  {
+   "type": "Devotion",
+   "date": "2026-12-27",
+   "time": "13:00",
+   "language": "English",
+   "location": "CTK Canteen",
+   "title": "Devotion to St Peregrine",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "language": "English",
+   "location": "",
+   "title": "Vigil Mass for the Solemnity of Mary, the Holy Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "07:30",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, the Holy Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "09:00",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, the Holy Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "language": "English",
+   "location": "",
+   "title": "No 6pm Mass on New Year's Day",
+   "action": "cancel"
+  }
+ ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "07:30",
@@ -271,32 +257,42 @@
  ],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room: Mon-Sun 7am to 9.30pm; Public Holidays 7am to 12 noon.",
-  "confession": "Confession is available half an hour before all weekend Masses.",
+  "adoration": "Adoration Room open Mon-Sun 7am-9.30pm; on public holidays 7am-12 noon.",
+  "confession": "Half an hour before all weekend Masses.",
   "devotions": [
-   "CTK Nightly Rosary via Zoom at 8.30pm (except Tuesdays).",
-   "Divine Mercy Devotion every Tuesday at 8pm in the Main Church.",
-   "Sacred Heart Devotion every Friday after 6pm evening Mass in the Main Church."
+   "Sacred Heart Devotion: Fridays after the 6pm evening Mass, in the Main Church.",
+   "Nightly Rosary via Zoom: 8.30pm, except Tuesdays."
   ],
-  "office_hours": "Parish Office: Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; Public Holidays closed.",
+  "office_hours": "Mon-Fri 9am-6pm; Sat & Sun 9am-1pm; closed on public holidays. The Parish Office is closed on 31 December from 1pm and all day on 1 January 2027.",
   "good_to_know": [
-   "Parish Office: Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; Public Holidays closed.",
-   "Columbarium: Mon-Sun 7am to 7pm; Public Holidays 7am to 12 noon.",
-   "Canteen closed on 20 and 27 December 2026.",
-   "Free legal consultation every last Tuesday of the month at 7pm; no session in December 2026, resumes January 2027."
+   "Catholic Family Life pro-bono counselling is available face-to-face at CTK every Monday at 7.30pm and 8.45pm, or via Zoom Monday to Saturday; book at pbc.familylife.sg or call 6631 8963.",
+   "The canteen is closed on 27 December 2026 and reopens on 3 January 2027.",
+   "For anointing of the sick or a house blessing, contact the Parish Office on 6459 9958."
   ]
  },
  "events": [
   {
-   "date": "2026-12-24",
-   "time": "17:30",
-   "title": "Christmas Cantata",
-   "text": "17:30"
+   "date": "2027-01-03",
+   "time": "11:30",
+   "title": "Commissioning of Sacristans & Altar Servers",
+   "text": "Sacristans and altar servers will be commissioned at the 11.30am Mass. All are invited to pray for them as they dedicate themselves to serving God and the parish community."
+  },
+  {
+   "date": "2027-01-26",
+   "time": "19:00",
+   "title": "Free Legal Consultation",
+   "text": "Free legal advice for low-income individuals, held on the last Tuesday of each month at 7pm. There is no session in December 2026; the clinic resumes in January 2027."
+  },
+  {
+   "date": "2027-02-14",
+   "time": "15:00",
+   "title": "Infant Baptism",
+   "text": "Baptism day at 3pm. Registration closes 2 February 2027; the preparation session is on 9 February 2027 at 8pm, and parents and godparents must attend."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612181554_CTK_LEAVEN%20%2020%20Dec%20Final.pdf?alt=media&token=f61b80eb-6cc1-412a-9e10-be3b1f960cd4",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612240954_CTK_LEAVEN%20%2027%20Dec%20Final.pdf?alt=media&token=4a63bec3-d78e-4d84-8ce3-8af434588f3c",
+  "date": "2026-12-24"
  },
  "disputes": [],
  "vs_mycatholic": {

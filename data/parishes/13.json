@@ -2,9 +2,9 @@
  "id": 13,
  "name": "Church of Our Lady Queen of Peace",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612181549_2026_12%2020%20-%204th%20Sunday%20of%20Advent.pdf?alt=media&token=27b6f228-ea7f-485a-98a1-f8b7e2daad44"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612241133_2026_12%2027%20-%20The%20Holy%20Family.pdf?alt=media&token=1714762e-80f2-417d-b054-852160a941d9"
  ],
- "fetched_at": "2026-12-18T21:03+08:00",
+ "fetched_at": "2026-12-24T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -140,7 +140,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Sacred Heart Devotion, 1st Friday of the month"
   },
   {
    "d": 5,
@@ -163,6 +163,30 @@
    "note": ""
   },
   {
+   "d": 5,
+   "t": "18:30",
+   "weeks": [
+    1
+   ],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Sacred Heart Devotion, after the 6.30pm evening Mass"
+  },
+  {
+   "d": 5,
+   "t": "18:30",
+   "weeks": [
+    -1
+   ],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Divine Mercy Chaplet, recited after the 6.30pm Mass"
+  },
+  {
    "d": 6,
    "t": "07:30",
    "weeks": [],
@@ -180,7 +204,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Novena Devotion"
   },
   {
    "d": 6,
@@ -190,53 +214,170 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Sunset Mass"
   }
  ],
- "dated": [],
+ "dated": [
+  {
+   "type": "Other",
+   "date": "2026-12-24",
+   "time": "19:30",
+   "language": "Mandarin",
+   "location": "",
+   "title": "Christmas Eve Carolling (Mandarin)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "20:00",
+   "language": "Mandarin",
+   "location": "",
+   "title": "Christmas Eve Mass (Mandarin)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-24",
+   "time": "23:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Eve Mass (English)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "08:00",
+   "language": "Mandarin",
+   "location": "",
+   "title": "Christmas Day Mass (Mandarin)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "10:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "12:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-25",
+   "time": "17:00",
+   "language": "English",
+   "location": "",
+   "title": "Christmas Day Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "16:00",
+   "language": "English",
+   "location": "",
+   "title": "New Year's Eve Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "08:00",
+   "language": "Mandarin",
+   "location": "",
+   "title": "Mary, Mother of God (Mandarin)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "10:00",
+   "language": "English",
+   "location": "",
+   "title": "Mary, Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2027-01-29",
+   "time": "18:30",
+   "language": "English",
+   "location": "Church",
+   "title": "Divine Mercy Devotion resumes",
+   "action": "add"
+  }
+ ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [],
+ "notes": [
+  "No Friday Divine Mercy Devotion in December; it resumes on 29 January 2027."
+ ],
  "info": {
-  "adoration": "Adoration Room: 10am to 9pm",
+  "adoration": "Adoration Room open 10am to 9pm.",
   "devotions": [
-   "Novena Devotion: Saturday at 4.15pm",
-   "Sacred Heart Devotion: 1st Friday of the month at 12.00 noon & after evening Mass",
-   "Divine Mercy Chaplet: recited after 6.30pm Mass every last Fri of the month",
-   "Silent Meditation before all weekend Masses during Advent, 20 minutes before Mass"
+   "Novena Devotion: Saturdays 4.15pm",
+   "Sacred Heart Devotion: 1st Friday of the month, 12 noon and after the 6.30pm evening Mass",
+   "Divine Mercy Chaplet: recited after the 6.30pm Mass on the last Friday of the month"
   ],
   "good_to_know": [
-   "Infant Baptism: Next scheduled infant baptism will be on Saturday, 9th January 2027. Please submit application form together with required documents by 20th December 2026 to the Parish Office.",
-   "Wedding Arrangements: Arrangements for a Church Wedding should be made at least 12 months in advance. Please email: admin@queenofpeace.sg",
-   "Funeral Prayer Hall Booking: Please WhatsApp 88493008 to check the availability of the Prayer Hall. Text Only – no phone calls.",
-   "Bereavement Ministry: Our wake ministry is looking for volunteers to pray for the deceased. To find out more, please call Anthony at 94225245."
+   "Address: 4 Sandy Lane, Singapore 437321.",
+   "Parish secretariat: 6744 2879; admin@queenofpeace.sg."
   ]
  },
  "events": [
   {
    "date": "2026-12-24",
-   "time": "22:00",
-   "title": "Nativity Play (English)",
-   "text": "Nativity Play"
+   "time": "",
+   "title": "Advent Journey audio experience at the Church of the Blessed Sacrament",
+   "text": "An audio-guided walk past 8 large illustrated panels telling the Christmas story, in English or Chinese, at the Church of the Blessed Sacrament, 1 Commonwealth Drive. Runs 5 December 2026 to 10 January 2027, daily 7am to 10pm; bring earphones and a charged phone."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "Families First - Begin the Year Together",
+   "text": "Pick up your Families First booklet after Mass and take time to reflect, pray and make a shared family resolution for 2027. One booklet per household."
+  },
+  {
+   "date": "2027-01-23",
+   "time": "15:00",
+   "title": "Christian Unity Prayer Week - Chinese prayer gathering",
+   "text": "3pm to 4pm at the Lutheran Church of Our Redeemer, 30 Duke's Road, during the Week of Prayer for Christian Unity (18-25 January 2027)."
+  },
+  {
+   "date": "2027-04-03",
+   "time": "",
+   "title": "Infant Baptism",
+   "text": "Next scheduled infant baptism. Submit the application form with the required documents to the Parish Office by 20 March 2027."
   },
   {
    "date": "2027-05-10",
    "time": "09:00",
-   "title": "The Bible Timeline: The Story of Salvation (Morning Sessions)",
-   "text": "The Bible Timeline: The Story of Salvation (Morning Sessions)"
+   "title": "The Bible Timeline: The Story of Salvation (morning sessions)",
+   "text": "24-week programme at the Church of Our Lady Queen of Peace, Mondays 9am to 11.30am from 10 May 2027. Study materials $60. Enquiries: Catherine 9438 9181 (WhatsApp only) or scan the QR code to register."
   },
   {
    "date": "2027-05-11",
    "time": "19:30",
-   "title": "The Bible Timeline: The Story of Salvation (Evening Sessions)",
-   "text": "The Bible Timeline: The Story of Salvation (Evening Sessions)"
+   "title": "The Bible Timeline: The Story of Salvation (evening sessions)",
+   "text": "24-week programme at the Church of Our Lady Queen of Peace, Tuesdays 7.30pm to 9.45pm from 11 May 2027. Study materials $60. Enquiries: Catherine 9438 9181 (WhatsApp only) or scan the QR code to register."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612181549_2026_12%2020%20-%204th%20Sunday%20of%20Advent.pdf?alt=media&token=27b6f228-ea7f-485a-98a1-f8b7e2daad44",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612241133_2026_12%2027%20-%20The%20Holy%20Family.pdf?alt=media&token=1714762e-80f2-417d-b054-852160a941d9",
+  "date": "2026-12-24"
  },
  "disputes": [],
  "vs_mycatholic": {

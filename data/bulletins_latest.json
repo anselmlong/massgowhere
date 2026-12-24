@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-23T12:31+08:00",
+ "fetchedAt": "2026-12-24T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -18,30 +18,30 @@
   },
   "3": {
    "from": "myCatholicSG",
-   "title": "CTK LEAVEN 20 DECEMBER 2026",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612181554_CTK_LEAVEN%20%2020%20Dec%20Final.pdf?alt=media&token=f61b80eb-6cc1-412a-9e10-be3b1f960cd4",
+   "title": "CTK LEAVEN 27 DECEMBER 2026",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612240954_CTK_LEAVEN%20%2027%20Dec%20Final.pdf?alt=media&token=4a63bec3-d78e-4d84-8ce3-8af434588f3c",
    "page": "https://mycatholic.sg/bulletin/christtheking"
   },
   "4": {
    "from": "myCatholicSG",
-   "title": "19/20 December 2026 - Vol 51 - 4th Sunday of Advent",
-   "date": "2026-12-19",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612190909_CDM_Parish%20Bulletin%20Vol2026.51%E2%80%93%2019-20%20Dec%20v2.pdf?alt=media&token=ed0b1439-2fb2-429c-9c8f-af1c39a8e0e8",
+   "title": "26/27 December 2026 - Vol 52 - The Holy Family of Jesus, Mary and Joseph",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612241223_CDM_Parish%20Bulletin%20Vol2026.52%E2%80%93%2026-27%20Dec%20v2.pdf?alt=media&token=bd0765f8-05eb-4aa8-a743-79d8ea07b4af",
    "page": "https://mycatholic.sg/bulletin/divinemercy"
   },
   "5": {
    "from": "myCatholicSG",
-   "title": "Fourth Sunday of Advent",
-   "date": "2026-12-19",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612190629_English_Bulletin%2020%20Dec.pdf?alt=media&token=daead3b6-8f01-4254-8d63-db50600a914a",
+   "title": "The Holy Family",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612240707_English_Bulletin%2027%20Dec.pdf?alt=media&token=3c8b0d0d-ccaf-492a-a79e-df741361ae05",
    "page": "https://mycatholic.sg/bulletin/holycross"
   },
   "6": {
    "from": "myCatholicSG",
-   "title": "4th Sunday Of Advent",
-   "date": "2026-12-17",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612172110_4th_Sunday%20Of%20Advent.pdf?alt=media&token=6b4c6233-190f-4bdf-8db0-e314ced6e105",
+   "title": "Holy Family Of Jesus, Mary & Joseph",
+   "date": "2026-12-23",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612231920_Holy_Family%20Of%20Jesus%2C%20Mary%20%26%20Joseph.pdf?alt=media&token=740304e8-49a5-45f1-b6ad-44b13224c7d2",
    "page": "https://mycatholic.sg/bulletin/holyfamily"
   },
   "7": {
@@ -60,9 +60,9 @@
   },
   "9": {
    "from": "myCatholicSG",
-   "title": "51. 4th Sun of Advent 20 Dec 2026",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612181726_51_4th%20Sun%20of%20Advent%2020Dec26.pdf?alt=media&token=d88f9b72-2ea0-43a0-8520-b965bf6b8638",
+   "title": "Holy Family - 27 Dec 2026",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612240957_Holy_Family%2027Dec26.pdf?alt=media&token=6aab6f3b-21af-4319-8c19-518096091dc5",
    "page": "https://mycatholic.sg/bulletin/immaculateheartofmary"
   },
   "10": {
@@ -74,9 +74,9 @@
   },
   "11": {
    "from": "myCatholicSG",
-   "title": "13 & 20 Dec 2026",
-   "date": "2026-12-11",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F11%2Fpublic%2Fpdf%2F2612111152_Bulletin_13%20%26%2020%20Dec%202026.pdf?alt=media&token=532e7238-75a5-41ba-96b8-bfa83f1f824e",
+   "title": "27 Dec 2026 & 3 Jan 2027",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F11%2Fpublic%2Fpdf%2F2612241142_BULLETIN_(DOUBLE-SIDE).pdf?alt=media&token=a4c4e4e0-622c-4b88-acb7-ded7668aa3c3",
    "page": "https://mycatholic.sg/bulletin/nativityofblessedvirgin"
   },
   "12": {
@@ -88,9 +88,9 @@
   },
   "13": {
    "from": "myCatholicSG",
-   "title": "Bulletin: 4th Sunday of Advent",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612181549_2026_12%2020%20-%204th%20Sunday%20of%20Advent.pdf?alt=media&token=27b6f228-ea7f-485a-98a1-f8b7e2daad44",
+   "title": "Bulletin - The Holy Family",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612241133_2026_12%2027%20-%20The%20Holy%20Family.pdf?alt=media&token=1714762e-80f2-417d-b054-852160a941d9",
    "page": "https://mycatholic.sg/bulletin/queenofpeace"
   },
   "14": {
@@ -110,22 +110,22 @@
   "16": {
    "from": "website",
    "title": "",
-   "date": "2026-12-26",
+   "date": "2027-01-02",
    "url": "https://drive.google.com/file/d/10s-AiiOUOwCGxlq-ZTLe6dpVPham2iSE/view?usp=drive_link",
    "page": "https://www.churchofthesacredheart.sg/bulletin"
   },
   "17": {
    "from": "myCatholicSG",
-   "title": "Bulletin 20th December till 26th December 2026",
-   "date": "2026-12-16",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612161618_3._Novena%2020%20December%20to%2026%20December%20HS.pdf?alt=media&token=95073e10-4f8e-481e-b4a5-04d4c21bb995",
+   "title": "Bulletin 27th December till 2nd January 2027",
+   "date": "2026-12-23",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612231538_4._Novena%2027%20December%20to%202%20January%202027%20OMPH.pdf?alt=media&token=dd8345ca-f752-4e28-81d8-219c45d9a9f6",
    "page": "https://mycatholic.sg/bulletin/novena"
   },
   "18": {
    "from": "myCatholicSG",
-   "title": "19 & 20 December 2026",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612181117_Dec_19%20%26%2020%202026.pdf?alt=media&token=2ddac4b8-6a02-4c3a-b0c8-630ed02cbefc",
+   "title": "26 & 27 December 2026",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612241204_Dec_26%20%26%2027%202026.pdf?alt=media&token=89190175-8815-4017-a090-ddb09e52293b",
    "page": "https://mycatholic.sg/bulletin/stanne"
   },
   "19": {
@@ -173,14 +173,14 @@
   "25": {
    "from": "website",
    "title": "",
-   "date": "2026-12-20",
-   "url": "https://drive.google.com/file/d/10v0F9-hFKQnAzM6Y9D2Y2YqeeBccDFrr/view?usp=sharing",
+   "date": "2026-12-27",
+   "url": "https://drive.google.com/file/d/1WTSxqXCjAq3z7a8B_9RvUUNZI45x0vW-/view?usp=sharing",
    "page": "https://sjcvs.org.sg/"
   },
   "26": {
    "from": "website",
    "title": "",
-   "date": "2026-12-17",
+   "date": "2026-12-23",
    "url": "https://www.stmary.sg/announcements",
    "page": "https://www.stmary.sg/announcements",
    "kind": "announcements"

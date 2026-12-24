@@ -2,9 +2,9 @@
  "id": 1,
  "name": "Blessed Sacrament Church",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612141348_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=f3ade1d1-ac81-4409-904e-b10885d4cd9d"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612191755_CHURCH_BULLETIN%20%2020%20Dec%20-26%20Dec%202026.pdf?alt=media&token=1d26307f-7307-4d2e-844f-d10a154010dd"
  ],
- "fetched_at": "2026-12-15T12:32+08:00",
+ "fetched_at": "2026-12-24T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -328,29 +328,11 @@
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-23",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
    "date": "2026-12-24",
    "time": "19:30",
    "language": "Mandarin",
    "location": "",
-   "title": "",
+   "title": "Christmas Eve Mandarin Mass",
    "action": "add"
   },
   {
@@ -359,7 +341,7 @@
    "time": "21:30",
    "language": "English",
    "location": "",
-   "title": "",
+   "title": "Christmas Eve English Mass",
    "action": "add"
   },
   {
@@ -368,7 +350,7 @@
    "time": "09:00",
    "language": "Mandarin",
    "location": "",
-   "title": "",
+   "title": "Christmas Day Mandarin Mass",
    "action": "add"
   },
   {
@@ -377,66 +359,60 @@
    "time": "11:00",
    "language": "English",
    "location": "",
-   "title": "",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-23",
-   "time": "19:30",
-   "language": "",
-   "location": "",
-   "title": "Rosary",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2026-12-24",
-   "time": "19:00",
-   "language": "Chinese",
-   "location": "",
-   "title": "Carolling",
+   "title": "Christmas Day English Mass",
    "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
  "notes": [
-  "Canteen closed from 13 Dec 2026 to 10 Jan 2027."
+  "Christmas Eve and Christmas Day have special Mass times; regular weekday Mass times may differ on those days. Check with the parish."
  ],
  "info": {
+  "adoration": "1st Fri: 7pm Eucharistic Adoration (Sacred Heart of Jesus). 1st Sat: 9am Eucharistic Adoration (Immaculate Heart of Mary).",
   "confession": "Confession available 15 minutes before Masses.",
-  "office_hours": "Parish office: 10am-6pm, Tel: 64740582.",
+  "devotions": [
+   "Every Fri: 8pm Divine Mercy",
+   "2nd Fri: 7.45pm Intercessory Prayers",
+   "Every Sat: 5pm Novena to Our Blessed Mother"
+  ],
+  "office_hours": "Parish Office: Tel 64740582 | Opening Hours: 10am-6pm",
   "good_to_know": [
    "Anointing of the Sick: make an appointment with the Secretariat.",
-   "Holy Matrimony: inform the Priest at least 6 months before booking the Church for the Wedding Mass/Service.",
-   "Infant Baptism: every 2nd Sunday of the month at 5.30pm Mass; register 2 weeks in advance.",
+   "Holy Matrimony: couples must inform the Priest at least 6 months before booking the Church for the Wedding Mass/Service.",
+   "Infant Baptism: every 2nd Sunday of the month at 5.30pm Mass. Contact Parish Office to register interest 2 weeks in advance.",
    "Bereavement: contact the Secretariat for help and advice before contacting a Funeral Director."
   ]
  },
  "events": [
   {
-   "date": "2026-12-17",
-   "time": "09:00",
-   "title": "BSC Church Clean Up",
-   "text": "Church clean up from 9am to 12pm. Contact Lilian 9766 5485 or Benraja 9785 0408."
+   "date": "2026-12-24",
+   "time": "19:00",
+   "title": "Carolling in Chinese",
+   "text": "Carolling in Chinese."
   },
   {
    "date": "2026-12-24",
    "time": "20:50",
    "title": "Christmas Pageant",
-   "text": "Christmas Pageant at 8:50 PM."
+   "text": "Christmas Pageant."
   },
   {
    "date": "2026-12-24",
    "time": "23:20",
    "title": "Christmas Pageant",
-   "text": "Christmas Pageant at 11:20 PM."
+   "text": "Christmas Pageant."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "Feast of The Holy Family",
+   "text": "Celebration of Feast of The Holy Family on Sun, 27th Dec (incl. Sunset Mass on 26th Dec)."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612141348_CHURCH_BULLETIN%20%2013%20Dec%20-19%20Dec%202026.pdf?alt=media&token=f3ade1d1-ac81-4409-904e-b10885d4cd9d",
-  "date": "2026-12-14"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612191755_CHURCH_BULLETIN%20%2020%20Dec%20-26%20Dec%202026.pdf?alt=media&token=1d26307f-7307-4d2e-844f-d10a154010dd",
+  "date": "2026-12-19"
  },
  "disputes": [],
  "vs_mycatholic": {

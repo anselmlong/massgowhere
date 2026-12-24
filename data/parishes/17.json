@@ -2,9 +2,9 @@
  "id": 17,
  "name": "Church of St Alphonsus (Novena Church)",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612161618_3._Novena%2020%20December%20to%2026%20December%20HS.pdf?alt=media&token=95073e10-4f8e-481e-b4a5-04d4c21bb995"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612231538_4._Novena%2027%20December%20to%202%20January%202027%20OMPH.pdf?alt=media&token=dd8345ca-f752-4e28-81d8-219c45d9a9f6"
  ],
- "fetched_at": "2026-12-17T12:31+08:00",
+ "fetched_at": "2026-12-24T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -168,7 +168,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotions"
+   "note": "Novena devotions"
   },
   {
    "d": 6,
@@ -178,7 +178,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "",
-   "note": "until 10am"
+   "note": "until 10:00"
   },
   {
    "d": 6,
@@ -188,7 +188,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotions"
+   "note": "Novena devotions"
   },
   {
    "d": 6,
@@ -198,7 +198,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotions"
+   "note": "Novena devotions"
   },
   {
    "d": 6,
@@ -208,7 +208,7 @@
    "type": "Devotion",
    "lang": "Mandarin",
    "loc": "",
-   "note": "Novena Devotions"
+   "note": "Novena devotions"
   },
   {
    "d": 6,
@@ -218,7 +218,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotions"
+   "note": "Novena devotions"
   },
   {
    "d": 6,
@@ -228,7 +228,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "",
-   "note": "until 5.30pm"
+   "note": "until 17:30"
   },
   {
    "d": 6,
@@ -238,7 +238,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotions"
+   "note": "Novena devotions"
   },
   {
    "d": 6,
@@ -248,7 +248,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "",
-   "note": "until 6.30pm"
+   "note": "until 18:30"
   },
   {
    "d": 6,
@@ -264,20 +264,11 @@
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-24",
-   "time": "18:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve - no 6.30pm Mass",
-   "action": "cancel"
-  },
-  {
-   "type": "Mass",
    "date": "2027-01-01",
    "time": "09:00",
    "language": "English",
    "location": "",
-   "title": "Solemnity of Mary, Mother of God",
+   "title": "Solemnity of Mary, Mother of God (public holiday Mass)",
    "action": "add"
   },
   {
@@ -286,7 +277,16 @@
    "time": "18:30",
    "language": "English",
    "location": "",
-   "title": "Solemnity of Mary, Mother of God",
+   "title": "Solemnity of Mary, Mother of God (public holiday Mass)",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-03",
+   "time": "14:30",
+   "language": "English",
+   "location": "",
+   "title": "Children's Mass",
    "action": "add"
   }
  ],
@@ -295,22 +295,32 @@
   "09:00",
   "18:30"
  ],
- "notes": [],
+ "notes": [
+  "No weekday Mass on public holidays."
+ ],
  "info": {
-  "confession": "Saturdays 8.30am-10am, 4.30pm-5.30pm and 6pm-6.30pm; also 30 minutes before weekday, public holiday and Sunday Masses.",
+  "confession": "30 minutes before every weekday, public holiday and Sunday Mass; Saturdays 8.30am-10am, 4.30pm-5.30pm and 6pm-6.30pm.",
   "devotions": [
-   "Novena Devotions: Saturdays 8am, 10am, 12pm, 2pm (Mandarin), 4pm and 5.30pm"
+   "Novena devotions: Saturdays 8am, 10am, 12pm, 2pm (Mandarin), 4pm and 5.30pm"
   ],
   "office_hours": "Reception: Mon-Fri 9am-8pm (lunch hour 11.45am-12.45pm); Sat 7.30am-8pm; Sun 8.30am-1.30pm and 4.30pm-7pm; closed on public holidays.",
   "good_to_know": [
    "No booking is required for Masses.",
-   "There is no standing room in the main church."
+   "There is no standing room in the main church.",
+   "Reception is open 9am-1pm only on 31 December and closed on 1 January 2027."
   ]
  },
- "events": [],
+ "events": [
+  {
+   "date": "2027-01-03",
+   "time": "14:00",
+   "title": "Children's Mass formation",
+   "text": "Formation for children at 2pm, followed by the Children's Mass at 2.30pm."
+  }
+ ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612161618_3._Novena%2020%20December%20to%2026%20December%20HS.pdf?alt=media&token=95073e10-4f8e-481e-b4a5-04d4c21bb995",
-  "date": "2026-12-16"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612231538_4._Novena%2027%20December%20to%202%20January%202027%20OMPH.pdf?alt=media&token=dd8345ca-f752-4e28-81d8-219c45d9a9f6",
+  "date": "2026-12-23"
  },
  "disputes": [],
  "vs_mycatholic": {

@@ -2,9 +2,9 @@
  "id": 18,
  "name": "St Anne's Church",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612181117_Dec_19%20%26%2020%202026.pdf?alt=media&token=2ddac4b8-6a02-4c3a-b0c8-630ed02cbefc"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612241204_Dec_26%20%26%2027%202026.pdf?alt=media&token=89190175-8815-4017-a090-ddb09e52293b"
  ],
- "fetched_at": "2026-12-18T12:31+08:00",
+ "fetched_at": "2026-12-24T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -51,7 +51,7 @@
    "type": "Mass",
    "lang": "Mandarin",
    "loc": "Church",
-   "note": "1st and 3rd Sunday of the month"
+   "note": ""
   },
   {
    "d": 0,
@@ -63,7 +63,7 @@
    "type": "Mass",
    "lang": "Tamil",
    "loc": "",
-   "note": "4th Sunday of the month"
+   "note": ""
   },
   {
    "d": 0,
@@ -165,7 +165,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "Church",
-   "note": "Holy Hour, 1st Thursday of the month"
+   "note": "Monthly parish Holy Hour"
   },
   {
    "d": 5,
@@ -211,56 +211,11 @@
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-24",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "08:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "10:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "13:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Day Mass (Mandarin)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
    "date": "2026-12-31",
    "time": "19:30",
    "language": "English",
    "location": "Main Church Hall",
-   "title": "Thanksgiving Mass, followed by half-hour exposition of the Blessed Sacrament",
+   "title": "Thanksgiving Mass & Silent Adoration",
    "action": "add"
   },
   {
@@ -269,7 +224,16 @@
    "time": "08:00",
    "language": "English",
    "location": "",
-   "title": "New Year's Day public holiday Morning Mass",
+   "title": "New Year's Day Public Holiday Mass",
+   "action": "add"
+  },
+  {
+   "type": "Adoration",
+   "date": "2027-01-07",
+   "time": "19:15",
+   "language": "English",
+   "location": "Main Church Hall",
+   "title": "Monthly Parish Holy Hour",
    "action": "add"
   }
  ],
@@ -278,34 +242,21 @@
   "08:00"
  ],
  "notes": [
-  "Christmas Day, 25 December, is a Day of Obligation."
+  "No evening Mass on public holidays."
  ],
  "info": {
   "adoration": "Holy Hour: 1st Thursday of the month, 7.15pm in the Church.",
-  "confession": "30 minutes before English weekend Masses, in the church.",
-  "office_hours": "Secretariat: Mon-Fri 9am-6pm; Sat 9am-1pm; 2nd and last Sunday of the month 9am-12pm.",
+  "confession": "30 minutes before English weekend Masses, in the Church.",
+  "office_hours": "Mon-Fri 9am-6pm; Sat 9am-1pm; 2nd and last Sunday of the month 9am-12pm. Year-end: 28-30 Dec 9am-6pm, 31 Dec 9am-12pm, closed 1 Jan, reopens 4 Jan.",
   "good_to_know": [
    "Church open Mon-Sat 6am-10pm, Sun 6am-6pm; on weekday public holidays 7am-1pm.",
-   "Book & Gift Service Centre: Sat 4pm-6pm, Sun 8am-1pm."
+   "Book & Gift Service Centre open Sat 4pm-6pm, Sun 8am-1pm."
   ]
  },
- "events": [
-  {
-   "date": "2026-12-24",
-   "time": "20:15",
-   "title": "St Francis' Choir: Christmas Cantata",
-   "text": "St Anne's Church, Main Church Hall, before the 9pm Mass. St Francis' Choir and children from St Anne's Catechism present the Christmas story according to the Gospel of St Luke; all are welcome."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "23:00",
-   "title": "St Teresa's Choir: Christmas Eve Musical 'Love'",
-   "text": "St Anne's Church, Main Church Hall, before the midnight Mass. St Teresa's Choir presents an original musical on the love of God; all are welcome."
-  }
- ],
+ "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612181117_Dec_19%20%26%2020%202026.pdf?alt=media&token=2ddac4b8-6a02-4c3a-b0c8-630ed02cbefc",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612241204_Dec_26%20%26%2027%202026.pdf?alt=media&token=89190175-8815-4017-a090-ddb09e52293b",
+  "date": "2026-12-24"
  },
  "disputes": [],
  "vs_mycatholic": {

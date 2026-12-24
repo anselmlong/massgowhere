@@ -2,9 +2,9 @@
  "id": 4,
  "name": "Church of Divine Mercy",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612141229_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.2.pdf?alt=media&token=6577422e-e390-452a-b35d-3ff418468277"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612241223_CDM_Parish%20Bulletin%20Vol2026.52%E2%80%93%2026-27%20Dec%20v2.pdf?alt=media&token=bd0765f8-05eb-4aa8-a743-79d8ea07b4af"
  ],
- "fetched_at": "2026-12-14T12:32+08:00",
+ "fetched_at": "2026-12-24T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -47,8 +47,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Various homes; visit DMA website for location detail each week",
+   "note": "Home Divine Mercy"
   },
   {
    "d": 0,
@@ -57,8 +57,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Main Church",
+   "note": "Divine Mercy Chaplet"
   },
   {
    "d": 0,
@@ -78,7 +78,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Lauds"
   },
   {
    "d": 1,
@@ -97,8 +97,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Adoration Room/Chapel",
+   "note": "Divine Mercy Chaplet"
   },
   {
    "d": 1,
@@ -108,7 +108,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Vespers"
   },
   {
    "d": 1,
@@ -127,8 +127,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Various homes; visit DMA website for location detail each week",
+   "note": "Home Divine Mercy"
   },
   {
    "d": 2,
@@ -138,7 +138,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Lauds"
   },
   {
    "d": 2,
@@ -157,8 +157,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Adoration Room/Chapel",
+   "note": "Divine Mercy Chaplet"
   },
   {
    "d": 2,
@@ -168,7 +168,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Vespers"
   },
   {
    "d": 2,
@@ -187,8 +187,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Various homes; visit DMA website for location detail each week",
+   "note": "Home Divine Mercy"
   },
   {
    "d": 3,
@@ -198,7 +198,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Lauds"
   },
   {
    "d": 3,
@@ -217,8 +217,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Adoration Room/Chapel",
+   "note": "Divine Mercy Chaplet"
   },
   {
    "d": 3,
@@ -228,7 +228,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Vespers"
   },
   {
    "d": 3,
@@ -247,8 +247,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Various homes; visit DMA website for location detail each week",
+   "note": "Home Divine Mercy"
   },
   {
    "d": 4,
@@ -258,7 +258,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Lauds"
   },
   {
    "d": 4,
@@ -277,8 +277,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Adoration Room/Chapel",
+   "note": "Divine Mercy Chaplet"
   },
   {
    "d": 4,
@@ -288,7 +288,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Vespers"
   },
   {
    "d": 4,
@@ -307,8 +307,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Various homes; visit DMA website for location detail each week",
+   "note": "Home Divine Mercy"
   },
   {
    "d": 5,
@@ -318,7 +318,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Lauds"
   },
   {
    "d": 5,
@@ -337,8 +337,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Adoration Room/Chapel",
+   "note": "Divine Mercy Chaplet"
   },
   {
    "d": 5,
@@ -348,7 +348,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Vespers"
   },
   {
    "d": 5,
@@ -367,8 +367,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Various homes; visit DMA website for location detail each week",
+   "note": "Home Divine Mercy"
   },
   {
    "d": 6,
@@ -387,8 +387,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Adoration Room/Chapel",
+   "note": "Divine Mercy Chaplet"
   },
   {
    "d": 6,
@@ -397,8 +397,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Main Church",
+   "note": "Divine Mercy Chaplet"
   },
   {
    "d": 6,
@@ -408,7 +408,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Sunset Mass"
   },
   {
    "d": 6,
@@ -420,7 +420,7 @@
    "type": "Mass",
    "lang": "Tagalog",
    "loc": "",
-   "note": ""
+   "note": "Tagalog Mass"
   },
   {
    "d": 6,
@@ -429,69 +429,112 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": ""
+   "loc": "Various homes; visit DMA website for location detail each week",
+   "note": "Home Divine Mercy"
   }
  ],
- "dated": [],
- "no_weekday_mass_on_public_holidays": true,
- "public_holiday_masses": [
-  "08:00"
+ "dated": [
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "06:30",
+   "language": "English",
+   "location": "Chapel",
+   "title": "Thanksgiving Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2026-12-31",
+   "time": "18:15",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Thanksgiving Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "08:00",
+   "language": "English",
+   "location": "",
+   "title": "New Year Mass",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "10:00",
+   "language": "English",
+   "location": "",
+   "title": "New Year Mass",
+   "action": "add"
+  },
+  {
+   "type": "Adoration",
+   "date": "2027-01-01",
+   "time": "11:00",
+   "language": "English",
+   "location": "",
+   "title": "Holy Hour",
+   "action": "add"
+  }
  ],
+ "no_weekday_mass_on_public_holidays": true,
+ "public_holiday_masses": [],
  "notes": [
   "No weekday Mass on public holidays.",
-  "Weekday morning and evening English Mass times remain the same during Simbang Gabi."
+  "Holy Hour on 1 Jan is at 11am."
  ],
  "info": {
-  "confession": "Confessions are available 20 minutes before all weekend Masses at the confessional."
+  "confession": "Confessions Available 20 minutes before all weekend Masses at the confessional.",
+  "devotions": [
+   "Divine Mercy Chaplet: Sat & Sun 5pm (Main Church); Mon to Sun 3pm (Adoration Room/Chapel); CDM Facebook Chaplet 3pm & 9pm.",
+   "Home Divine Mercy: Mon to Sat 8pm; Sun 3pm. Visit DMA website for location detail each week."
+  ],
+  "office_hours": "Mon - Fri 10.30am - 6pm; Sat 9am - 5pm; Sun 9am - 1pm. Closed for lunch daily from 1-2pm. Closed on weekdays public holidays.",
+  "good_to_know": [
+   "Help to Clean the Church: every Saturday 8.30am to 10.30am.",
+   "Petitions to Divine Mercy: place in Petition Box at Divine Mercy Mosaic in main church or email cdm.dma@catholic.org.sg. Offered during Divine Mercy devotions.",
+   "Bookshop closed 26 & 27 Dec and 2 & 3 Jan 2027. Reopens 9 & 10 Jan 2027.",
+   "MRE resumes 30 Dec (Wed) 8pm at Parish Hall."
+  ]
  },
  "events": [
   {
-   "date": "2026-12-18",
-   "time": "19:30",
-   "title": "NCC Costa Grove Gathering",
-   "text": "NCC Costa Grove Gathering"
-  },
-  {
-   "date": "2026-12-18",
-   "time": "19:30",
-   "title": "NCC Tampines Boulevard Gathering",
-   "text": "NCC Tampines Boulevard Gathering"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "14:00",
-   "title": "NCC Tampines Boulevard Gathering",
-   "text": "NCC Tampines Boulevard Gathering"
-  },
-  {
-   "date": "2026-12-20",
-   "time": "19:00",
-   "title": "NCC Qbay Gathering",
-   "text": "NCC Qbay Gathering"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "20:30",
-   "title": "Cantata",
-   "text": "Cantata"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "23:30",
-   "title": "Cantata",
-   "text": "Cantata"
+   "date": "2026-12-30",
+   "time": "18:45",
+   "title": "NCC Elias Green",
+   "text": "At 13 Elias Green S(519965). Contact Vanessa @ 94593374."
   },
   {
    "date": "2026-12-30",
    "time": "20:00",
-   "title": "The Mass Readings Explained (MRE) Group",
-   "text": "The Mass Readings Explained (MRE) Group resumes"
+   "title": "The Mass Readings Explained (MRE)",
+   "text": "Resumes at Parish Hall."
+  },
+  {
+   "date": "2026-12-31",
+   "time": "18:00",
+   "title": "NCC Coral Heights",
+   "text": "At 549 Pasir Ris St 51 S(510549). Contact Vincent @ 91061868."
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:30",
+   "title": "Young & Working Adults Fellowship",
+   "text": "At Multipurpose Hall (Lvl 3). Ages 21-35. Dinner provided. Register at tinyurl.com/c2h6s2ep."
+  },
+  {
+   "date": "2027-11-20",
+   "time": "",
+   "title": "CDM Family Camp 2027: Little Hands, Big Mercy",
+   "text": "20 & 21 Nov 2027 at Majodi Retreat Centre, Johor Baru. $150/room, $280 for 2 rooms, inclusive of all meals and transportation."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612141229_CDM_Parish%20Bulletin%20Vol2026.50%E2%80%93%2012-13%20Dec_v2.2.pdf?alt=media&token=6577422e-e390-452a-b35d-3ff418468277",
-  "date": "2026-12-14"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612241223_CDM_Parish%20Bulletin%20Vol2026.52%E2%80%93%2026-27%20Dec%20v2.pdf?alt=media&token=bd0765f8-05eb-4aa8-a743-79d8ea07b4af",
+  "date": "2026-12-24"
  },
  "disputes": [],
  "vs_mycatholic": {

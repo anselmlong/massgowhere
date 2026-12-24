@@ -2,9 +2,9 @@
  "id": 9,
  "name": "Church of the Immaculate Heart of Mary",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612181726_51_4th%20Sun%20of%20Advent%2020Dec26.pdf?alt=media&token=d88f9b72-2ea0-43a0-8520-b965bf6b8638"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612240957_Holy_Family%2027Dec26.pdf?alt=media&token=6aab6f3b-21af-4319-8c19-518096091dc5"
  ],
- "fetched_at": "2026-12-18T21:02+08:00",
+ "fetched_at": "2026-12-24T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -51,7 +51,7 @@
    "type": "Mass",
    "lang": "Myanmar",
    "loc": "",
-   "note": ""
+   "note": "Myanmar Mass"
   },
   {
    "d": 0,
@@ -171,7 +171,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion after Mass"
+   "note": "followed by Novena Devotion"
   },
   {
    "d": 6,
@@ -199,26 +199,24 @@
  "public_holiday_masses": [],
  "notes": [],
  "info": {
-  "confession": "Walk-in confession is available; no specific times are listed.",
-  "devotions": [
-   "Novena Devotion after the Saturday 07:00 Mass."
-  ],
-  "office_hours": "Monday to Friday: 09:30–17:30; Saturday: 09:00–11:00; Sunday: 09:00–12:00. Closed on public holidays.",
+  "confession": "Walk-in confession available.",
+  "office_hours": "9.30am to 5.30pm; 9.00am to 11.00am; 9.00am to 12.00pm except on public holidays; closed on public holidays.",
   "good_to_know": [
-   "Myanmar Mass is on the 2nd and 4th Sunday of the month at 14:30."
+   "24 Highland Road, Singapore 549115.",
+   "Parish contact: 6288 9140; info@ihm.sg."
   ]
  },
  "events": [
   {
    "date": "2027-02-27",
    "time": "",
-   "title": "Infant Baptism Briefing",
-   "text": "Infant Baptism Briefing: 27 Feb 2027. Baptism Day: 06 Mar 2027."
+   "title": "Infant Baptism briefing",
+   "text": "Briefing for parents preparing for their child's infant baptism; Baptism Day is 06 Mar 2027."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612181726_51_4th%20Sun%20of%20Advent%2020Dec26.pdf?alt=media&token=d88f9b72-2ea0-43a0-8520-b965bf6b8638",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612240957_Holy_Family%2027Dec26.pdf?alt=media&token=6aab6f3b-21af-4319-8c19-518096091dc5",
+  "date": "2026-12-24"
  },
  "disputes": [],
  "vs_mycatholic": {
