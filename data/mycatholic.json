@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-22",
+"asOf": "2026-12-24",
 "rules": {
 "1": [
 {
@@ -799,16 +799,6 @@
 "note": ""
 },
 {
-"d": 1,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Vespers followed by Mass"
-},
-{
 "d": 4,
 "weeks": [],
 "except": [],
@@ -909,16 +899,6 @@
 "note": "Novena to Our Lady of Perpetual Succor"
 },
 {
-"d": 2,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Vespers followed by Mass"
-},
-{
 "d": 6,
 "weeks": [],
 "except": [],
@@ -927,26 +907,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"d": 3,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Vespers followed by Mass"
-},
-{
-"d": 5,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Vespers followed by Mass"
 },
 {
 "d": 5,
@@ -1043,7 +1003,27 @@
 "weeks": [],
 "except": [],
 "type": "Mass",
-"t": "07:30",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"d": 1,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"d": 2,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "18:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -1056,7 +1036,27 @@
 "t": "18:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Thanksgiving Mass"
+"note": ""
+},
+{
+"d": 3,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "18:00",
+"lang": "Mandarin",
+"loc": "Main Church",
+"note": ""
+},
+{
+"d": 5,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "6": [
@@ -1244,7 +1244,7 @@
 "d": 5,
 "weeks": [],
 "except": [],
-"type": "Adoration",
+"type": "Mass",
 "t": "09:30",
 "lang": "English",
 "loc": "Main Church",
@@ -3021,7 +3021,37 @@
 ],
 "16": [
 {
+"d": 1,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
 "d": 2,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"d": 3,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"d": 4,
 "weeks": [],
 "except": [],
 "type": "Mass",
@@ -3041,14 +3071,24 @@
 "note": ""
 },
 {
+"d": 6,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "17:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
 "d": 0,
 "weeks": [],
 "except": [],
 "type": "Mass",
 "t": "08:00",
-"lang": "Mandarin",
+"lang": "English",
 "loc": "Main Church",
-"note": ""
+"note": "Mandarin"
 },
 {
 "d": 0,
@@ -3071,56 +3111,6 @@
 "note": ""
 },
 {
-"d": 6,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "17:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"d": 3,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"d": 5,
-"weeks": [],
-"except": [],
-"type": "Devotion",
-"t": "19:45",
-"lang": "English",
-"loc": "Main Church",
-"note": "Sacred Heart Devotion"
-},
-{
-"d": 4,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Church",
-"note": ""
-},
-{
-"d": 6,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
 "d": 5,
 "weeks": [],
 "except": [],
@@ -3128,17 +3118,7 @@
 "t": "12:30",
 "lang": "English",
 "loc": "Main Church",
-"note": "Lunchtime Mass"
-},
-{
-"d": 1,
-"weeks": [],
-"except": [],
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
+"note": "Lunch Time Mass"
 },
 {
 "d": 5,
@@ -3151,11 +3131,11 @@
 "note": ""
 },
 {
-"d": 6,
+"d": 5,
 "weeks": [],
 "except": [],
-"type": "Confession",
-"t": "16:30",
+"type": "Devotion",
+"t": "19:45",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -3181,27 +3161,23 @@
 "note": ""
 },
 {
-"d": 0,
-"weeks": [
-1
-],
+"d": 6,
+"weeks": [],
 "except": [],
-"type": "Mass",
-"t": "16:00",
-"lang": "Tagalog",
+"type": "Confession",
+"t": "16:30",
+"lang": "English",
 "loc": "Main Church",
 "note": ""
 },
 {
-"d": 4,
-"weeks": [
-1
-],
+"d": 6,
+"weeks": [],
 "except": [],
 "type": "Mass",
-"t": "19:00",
+"t": "07:00",
 "lang": "English",
-"loc": "Main Church",
+"loc": "Chapel",
 "note": ""
 }
 ],
@@ -6379,24 +6355,6 @@
 },
 {
 "k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Midnight Mass"
-},
-{
-"k": "o",
 "date": "2026-12-31",
 "type": "Mass",
 "t": "21:00",
@@ -6412,15 +6370,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year's Day Mass"
-},
-{
-"k": "a",
-"date": "2026-12-22",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -6796,15 +6745,6 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-22",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -7610,6 +7550,186 @@
 "note": "Vespers followed by Mass"
 },
 {
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Lauds before Mass"
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Vespers followed by Mass"
+},
+{
+"k": "r",
+"date": "2027-01-07",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-14",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-06",
+"type": "Devotion",
+"t": "15:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Novena to Our Lady of Perpetual Succor"
+},
+{
+"k": "r",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-12",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-19",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-26",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-10",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Lauds before Mass"
+},
+{
+"k": "r",
+"date": "2027-03-10",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-10",
+"type": "Mass",
+"t": "18:00",
+"lang": "Mandarin",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-04",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-11",
+"type": "Mass",
+"t": "12:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-05",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-12",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-19",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
 "k": "o",
 "date": "2026-12-25",
 "type": "Mass",
@@ -7664,33 +7784,6 @@
 "note": ""
 },
 {
-"k": "r",
-"date": "2027-01-01",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Lauds before Mass"
-},
-{
-"k": "r",
-"date": "2027-01-01",
-"type": "Mass",
-"t": "12:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2027-01-01",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Vespers followed by Mass"
-},
-{
 "k": "a",
 "date": "2027-01-01",
 "type": "Mass",
@@ -7700,28 +7793,154 @@
 "note": ""
 },
 {
-"k": "r",
-"date": "2027-01-07",
-"type": "Mass",
-"t": "12:15",
+"k": "a",
+"date": "2027-01-08",
+"type": "Adoration",
+"t": "20:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
 },
 {
-"k": "r",
-"date": "2027-01-14",
+"k": "a",
+"date": "2027-02-06",
 "type": "Mass",
-"t": "12:15",
+"t": "10:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
 },
 {
-"k": "r",
-"date": "2026-12-22",
+"k": "a",
+"date": "2027-02-08",
 "type": "Mass",
-"t": "12:15",
+"t": "07:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-12",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-10",
+"type": "Mass",
+"t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-12",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-19",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-19",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-26",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-26",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-10",
+"type": "Mass",
+"t": "07:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-05",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-05",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-12",
+"type": "Mass",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-12",
+"type": "Devotion",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-19",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-19",
+"type": "Devotion",
+"t": "19:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -7864,6 +8083,15 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "19:30",
+"lang": "Mandarin",
+"loc": "Church - 4th Floor Big Room",
+"note": ""
+},
+{
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
@@ -7879,7 +8107,7 @@
 "t": "23:59",
 "lang": "English",
 "loc": "Main Church",
-"note": "Pre-Mass Carolling: 11.30pm"
+"note": "Pre-Mass Carolling: 11.20pm"
 },
 {
 "k": "a",
@@ -8383,7 +8611,7 @@
 "t": "14:00",
 "lang": "Mandarin",
 "loc": "Main Church",
-"note": ""
+"note": "Pre-Mass Carolling At 1.40pm"
 },
 {
 "k": "a",
@@ -8392,15 +8620,6 @@
 "t": "15:00",
 "lang": "Mandarin",
 "loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2027-02-06",
-"type": "Mass",
-"t": "19:30",
-"lang": "Mandarin",
-"loc": "Church - 4th Floor Big Room",
 "note": ""
 }
 ],
@@ -8575,15 +8794,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "o",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "19:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Eucharistic Adoration followed by Mass at 7.30PM"
 },
 {
 "k": "o",
@@ -8764,6 +8974,24 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Palm Sunday with Palm Procession"
+},
+{
+"k": "o",
+"date": "2026-12-31",
+"type": "Adoration",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "o",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Year-End Thanksgiving Mass"
 },
 {
 "k": "a",
@@ -9191,15 +9419,6 @@
 "type": "Mass",
 "t": "19:00",
 "lang": "Tamil",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-22",
-"type": "Confession",
-"t": "12:00",
-"lang": "English",
 "loc": "Main Church",
 "note": ""
 }
@@ -10549,30 +10768,21 @@
 "16": [
 {
 "k": "r",
-"date": "2026-12-25",
-"type": "Devotion",
-"t": "19:45",
-"lang": "English",
-"loc": "Main Church",
-"note": "Sacred Heart Devotion"
-},
-{
-"k": "r",
-"date": "2026-12-25",
+"date": "2027-01-01",
 "type": "Mass",
-"t": "19:00",
+"t": "07:00",
 "lang": "English",
-"loc": "Main Church",
+"loc": "Chapel",
 "note": ""
 },
 {
 "k": "r",
-"date": "2026-12-25",
+"date": "2027-01-02",
 "type": "Mass",
-"t": "12:30",
+"t": "17:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Lunchtime Mass"
+"note": ""
 },
 {
 "k": "r",
@@ -10585,12 +10795,21 @@
 },
 {
 "k": "r",
-"date": "2027-01-01",
-"type": "Devotion",
-"t": "19:45",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "12:30",
 "lang": "English",
 "loc": "Main Church",
-"note": "Sacred Heart Devotion"
+"note": "Lunch Time Mass"
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "12:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Lunch Time Mass"
 },
 {
 "k": "r",
@@ -10604,15 +10823,60 @@
 {
 "k": "r",
 "date": "2027-01-01",
-"type": "Mass",
-"t": "12:30",
+"type": "Devotion",
+"t": "19:45",
 "lang": "English",
 "loc": "Main Church",
-"note": "Lunchtime Mass"
+"note": ""
 },
 {
 "k": "r",
-"date": "2027-01-01",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-25",
+"type": "Devotion",
+"t": "19:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-05",
+"type": "Devotion",
+"t": "19:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-05",
+"type": "Mass",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-10",
 "type": "Mass",
 "t": "07:00",
 "lang": "English",
@@ -10626,7 +10890,7 @@
 "t": "08:00",
 "lang": "Mandarin",
 "loc": "Main Church",
-"note": "Christmas Day"
+"note": "Mandarin"
 },
 {
 "k": "a",
@@ -10635,7 +10899,7 @@
 "t": "10:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas Day"
+"note": "English"
 },
 {
 "k": "a",
@@ -10644,16 +10908,7 @@
 "t": "12:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas Day"
-},
-{
-"k": "a",
-"date": "2027-01-01",
-"type": "Mass",
-"t": "10:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Mary, Mother of God"
+"note": "English"
 },
 {
 "k": "a",
@@ -10662,7 +10917,7 @@
 "t": "21:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas Eve. Christmas Carol at 8.30pm."
+"note": "Christmas Eve (English) - Christmas Carol at 8.30pm"
 },
 {
 "k": "a",
@@ -10671,7 +10926,106 @@
 "t": "23:00",
 "lang": "English",
 "loc": "Main Church",
-"note": "Christmas Eve. Christmas Carol at 10.30pm."
+"note": "Christmas Eve (English) - Christmas Carol at 10.30pm"
+},
+{
+"k": "a",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "09:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-02",
+"type": "Mass",
+"t": "17:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-07",
+"type": "Mass",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-07",
+"type": "Adoration",
+"t": "19:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-04",
+"type": "Mass",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-04",
+"type": "Adoration",
+"t": "19:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "08:00",
+"lang": "English",
+"loc": "Chapel",
+"note": "CNY Public Holiday"
+},
+{
+"k": "a",
+"date": "2027-02-10",
+"type": "Mass",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Ash Wednesday"
+},
+{
+"k": "a",
+"date": "2027-03-04",
+"type": "Mass",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-04",
+"type": "Adoration",
+"t": "19:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-10",
+"type": "Mass",
+"t": "08:00",
+"lang": "English",
+"loc": "Chapel",
+"note": "Hari Raya Puasa (P.H.)"
 }
 ],
 "17": [
@@ -10822,6 +11176,33 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
@@ -10874,6 +11255,24 @@
 "lang": "Mandarin",
 "loc": "Main Church",
 "note": "Christmas Day Mass"
+},
+{
+"k": "a",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "08:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "New Year's Day Mass"
+},
+{
+"k": "a",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Year End Thanksgiving Mass followed by Half-Hour Exposition of Blessed Sacrament"
 }
 ],
 "19": [
@@ -11222,15 +11621,6 @@
 "lang": "Multi-Lingual",
 "loc": "Main Church",
 "note": "Year-End Thanksgiving Mass"
-},
-{
-"k": "a",
-"date": "2026-12-22",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -11727,15 +12117,6 @@
 ],
 "25": [
 {
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "19:00",
-"lang": "Spanish",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
 "k": "r",
 "date": "2026-12-24",
 "type": "Mass",
@@ -11745,24 +12126,6 @@
 "note": ""
 },
 {
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "10:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
 "k": "r",
 "date": "2026-12-25",
 "type": "Mass",
@@ -11770,15 +12133,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "12:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Last Mass of the Year"
 },
 {
 "k": "r",
@@ -11821,6 +12175,78 @@
 "date": "2027-02-08",
 "type": "Mass",
 "t": "18:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "o",
+"date": "2026-12-23",
+"type": "Mass",
+"t": "10:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "19:00",
+"lang": "Spanish",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-24",
+"type": "Mass",
+"t": "22:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-23",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2026-12-23",
+"type": "Mass",
+"t": "10:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-25",
+"type": "Mass",
+"t": "10:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Christmas"
+},
+{
+"k": "a",
+"date": "2026-12-31",
+"type": "Mass",
+"t": "12:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "12:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -12118,6 +12544,24 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
@@ -12251,6 +12695,15 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Special EC for Elderly and Sick"
+},
+{
+"k": "a",
+"date": "2027-02-08",
+"type": "Mass",
+"t": "07:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "PH"
 }
 ],
 "28": [
@@ -12389,7 +12842,7 @@
 "t": "17:30",
 "lang": "English",
 "loc": "Main Church",
-"note": ""
+"note": "Vigil Mass"
 },
 {
 "k": "a",
@@ -12435,6 +12888,60 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year"
+},
+{
+"k": "a",
+"date": "2027-02-12",
+"type": "Devotion",
+"t": "17:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-19",
+"type": "Devotion",
+"t": "17:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-02-26",
+"type": "Devotion",
+"t": "17:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-05",
+"type": "Devotion",
+"t": "17:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-12",
+"type": "Devotion",
+"t": "17:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "a",
+"date": "2027-03-19",
+"type": "Devotion",
+"t": "17:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "30": [
@@ -13007,16 +13514,7 @@
 "t": "20:00",
 "lang": "English",
 "loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
+"note": "Christmas"
 },
 {
 "k": "o",
@@ -13192,33 +13690,6 @@
 {
 "k": "a",
 "date": "2027-02-06",
-"type": "Mass",
-"t": "11:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:55",
-"lang": "English",
-"loc": "Main Church",
-"note": "Midnight Mass"
-},
-{
-"k": "a",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "08:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-25",
 "type": "Mass",
 "t": "11:00",
 "lang": "English",
