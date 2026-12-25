@@ -75,6 +75,8 @@ async function rank({ origin, now, mode = "transit", parishes, events, travel, f
   // Travel is routed in two passes so neither the closest church nor the soonest Mass can be missed:
   //   pass 1: the nearest parishes, those whose first Mass is reachable on the estimate, and the nearest overall;
   //   pass 2: once the window [S, S+WINDOW] is known, any other parish with a Mass in it, nearest first.
+  // Pass 2's trips are guessed from the estimates and asked for alongside pass 1. The answer never uses a guess the
+  // window doesn't confirm: a wrong one costs a call, and the right trip is then asked for as usual.
   const sorted = [...events].sort((a, b) => a.start - b.start);
   const departFor = (pid, e) => Math.max(now, e.start - (est.get(pid) + BUFFER_MIN) * 60000);
   const firstReachable = new Map(); // strict: reachable on the estimate
@@ -82,13 +84,17 @@ async function rank({ origin, now, mode = "transit", parishes, events, travel, f
     if (firstReachable.has(e.pid)) continue;
     if (e.start - (est.get(e.pid) + BUFFER_MIN) * 60000 + slack >= now) firstReachable.set(e.pid, e);
   }
+  const asked = new Map(); // "parish|departure" -> the trip, asked for once
+  const ask = (id, departMs) => {
+    const key = `${id}|${departMs}`;
+    if (!asked.has(key)) asked.set(key, (async () => travel(byId.get(id), departMs))().catch(() => null));
+    return asked.get(key);
+  };
   async function route(ids) {
     await Promise.all(ids.filter((id) => !trip.has(id)).map(async (id) => {
       let r = null;
       // route for when you'd actually set off (transit at 1am is not transit at 6am)
-      if (travel) {
-        try { r = await travel(byId.get(id), departAt.get(id) ?? now); } catch { r = null; }
-      }
+      if (travel) r = await ask(id, departAt.get(id) ?? now);
       trip.set(id, r && Number.isFinite(r.minutes)
         ? { minutes: Math.round(r.minutes), source: r.source || "route", walk: mode === "transit" && !!r.walk }
         : { minutes: est.get(id), source: "estimate", walk: estWalk(id) });
@@ -100,24 +106,33 @@ async function rank({ origin, now, mode = "transit", parishes, events, travel, f
   const bySoon = [...withMass].sort((a, b) => firstReachable.get(a).start - firstReachable.get(b).start).slice(0, 3);
   // the AROUND closest churches by distance, Mass or not: the answer's map shows them
   const nearestIds = [...parishes].sort((a, b) => haversineKm(origin, a) - haversineKm(origin, b)).slice(0, AROUND).map((p) => p.id);
-  await route([...new Set([...byNear, ...bySoon, ...nearestIds])]);
+  const pass1 = [...new Set([...byNear, ...bySoon, ...nearestIds])];
+
+  const winMs = (grace ? LATE_WINDOW_MIN : WINDOW_MIN) * 60000;
+  // the Masses pass 2 routes when the window opens with `first`: [parish, its Mass], nearest first
+  const pass2 = (first) => {
+    const end = first.start + winMs;
+    const inWindow = new Map();
+    for (const e of sorted) {
+      if (e.start < first.start || e.start > end || pass1.includes(e.pid) || inWindow.has(e.pid)) continue;
+      if (e.start - (est.get(e.pid) + BUFFER_MIN) * 60000 + slack >= now) inWindow.set(e.pid, e);
+    }
+    return [...inWindow].sort((a, b) => est.get(a[0]) - est.get(b[0])).slice(0, MAX_ROUTED - 3);
+  };
+  const soonest = firstReachable.get(bySoon[0]);
+  const routed = route(pass1);
+  if (travel && soonest) for (const [pid, e] of pass2(soonest)) ask(pid, departFor(pid, e));
+  await routed;
 
   const reachableNow = () => events
     .filter((e) => trip.has(e.pid) && trip.get(e.pid).minutes <= MAX_TRIP_MIN)
     .filter((e) => e.start - (trip.get(e.pid).minutes + BUFFER_MIN) * 60000 + slack >= now)
     .sort((a, b) => a.start - b.start);
-  const first = reachableNow()[0] || firstReachable.get(bySoon[0]);
-  const winMs = (grace ? LATE_WINDOW_MIN : WINDOW_MIN) * 60000;
+  const first = reachableNow()[0] || soonest;
   if (first) {
-    const end = first.start + winMs;
-    const inWindow = new Map();
-    for (const e of sorted) {
-      if (e.start < first.start || e.start > end || trip.has(e.pid) || inWindow.has(e.pid)) continue;
-      if (e.start - (est.get(e.pid) + BUFFER_MIN) * 60000 + slack >= now) inWindow.set(e.pid, e);
-    }
-    const extra = [...inWindow.keys()].sort((a, b) => est.get(a) - est.get(b)).slice(0, MAX_ROUTED - 3);
-    for (const pid of extra) departAt.set(pid, departFor(pid, inWindow.get(pid)));
-    await route(extra);
+    const extra = pass2(first);
+    for (const [pid, e] of extra) departAt.set(pid, departFor(pid, e));
+    await route(extra.map(([pid]) => pid));
   }
 
   const reachable = events
