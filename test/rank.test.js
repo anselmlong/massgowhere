@@ -103,6 +103,23 @@ test("a nearer church with a Mass inside the window is routed even if it is not 
   assert.equal(r.best.pid, 46);
 });
 
+test("a church only the second round needs is asked for before the first round's trips are back", { timeout: 2000 }, async () => {
+  const ring = Array.from({ length: 9 }, (_, i) => ({ id: 40 + i, name: `R${i}`, lat: 1.30 + 0.01 * (i + 1), lng: 103.80 }));
+  // round one: the 5 nearest (Masses much later) and the 3 soonest (45, 46, 47); 48's Mass is inside the window
+  const events = ring.map((p, i) => ({ pid: p.id, start: min(i < 5 ? 600 : i < 8 ? 70 + i : 100) }));
+  const asked = [];
+  let secondRound;
+  const askedFor48 = new Promise((ok) => { secondRound = ok; });
+  const travel = async (p) => {
+    asked.push(p.id);
+    if (p.id === 48) secondRound(); else await askedFor48; // stuck for good if the rounds run one after the other
+    return { minutes: p.id === 48 ? 20 : 40, source: "test" };
+  };
+  const r = await rank({ origin: { lat: 1.30, lng: 103.80 }, now: T0, parishes: ring, events, travel });
+  assert.equal(r.best.pid, 48);
+  assert.equal(asked.length, new Set(asked).size, "each trip is asked for once");
+});
+
 test("fast mode does not call the travel function and reports every trip as an estimate", async () => {
   let travelCalls = 0;
   const travel = async (p) => { travelCalls++; return { minutes: 1, source: "onemap" }; };
