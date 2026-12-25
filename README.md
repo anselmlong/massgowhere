@@ -215,7 +215,7 @@ Response:
 
 | | |
 |---|---|
-| Runtime | Vercel static hosting + Node serverless functions (`api/`). `vercel.json` copies `public/` to `dist` except the schedule JSON, which is served by `/api/schedule` and `/api/parish` with CDN caching. Data-only commits skip the build (`ignoreCommand`) |
+| Runtime | Vercel static hosting + Node serverless functions (`api/`). Functions run in Singapore (`sin1`), next to OneMap and the people asking. `vercel.json` copies `public/` to `dist` except the schedule JSON, which is served by `/api/schedule` and `/api/parish` with CDN caching. Data-only commits skip the build (`ignoreCommand`) |
 | Client | Vanilla ES2020+, no dependencies. MapLibre GL 5.24 loaded on demand. Uses `:has()`, `<dialog>`, `IntersectionObserver`, `color-mix()`; current Safari / Chrome / Firefox |
 | Routing provider | OneMap (Singapore Land Authority): `/api/public/routingsvc/route`. Token from email + password, cached ~72 h; one shared in-flight login; retried on 401. Route cache in memory, keyed by origin (3 dp), destination, mode and 15-minute departure slot |
 | Map tiles | OpenFreeMap "liberty" (no key) |
