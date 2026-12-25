@@ -2,9 +2,9 @@
  "id": 24,
  "name": "St Joseph's Church (Bukit Timah)",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612191342_20261220_SJCBT%20Bulletin.pdf?alt=media&token=52bd280f-d780-4c7d-b3e7-9a9dfd8c2eba"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612250252_2026_1227_%E5%9C%A3%E5%AE%B6%E8%8A%82.pdf?alt=media&token=620657fe-595f-4d3d-b2c6-c55b2d586cb6"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2026-12-25T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -12,36 +12,6 @@
  "rules": [
   {
    "d": 0,
-   "t": "07:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "Mandarin",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
-   "t": "09:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
-   "t": "11:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "",
-   "note": ""
-  },
-  {
-   "d": 0,
    "t": "17:30",
    "weeks": [],
    "except": [],
@@ -51,64 +21,16 @@
    "note": ""
   },
   {
-   "d": 1,
-   "t": "06:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
-  },
-  {
-   "d": 1,
-   "t": "18:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
-  },
-  {
-   "d": 2,
-   "t": "06:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
-  },
-  {
-   "d": 2,
-   "t": "18:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
-  },
-  {
    "d": 3,
-   "t": "06:30",
-   "weeks": [],
+   "t": "19:30",
+   "weeks": [
+    1
+   ],
    "except": [],
-   "type": "Mass",
+   "type": "Devotion",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
-  },
-  {
-   "d": 3,
-   "t": "18:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
+   "loc": "",
+   "note": "St Joseph Rosary"
   },
   {
    "d": 3,
@@ -119,59 +41,43 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Mass in Honour of St Joseph"
+   "loc": "",
+   "note": ""
   },
   {
-   "d": 4,
+   "d": 5,
    "t": "06:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
-  },
-  {
-   "d": 4,
-   "t": "18:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
-  },
-  {
-   "d": 4,
-   "t": "20:00",
    "weeks": [
-    3
+    1
    ],
    "except": [],
-   "type": "Adoration",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": "Holy Hour for Vocations"
-  },
-  {
-   "d": 5,
-   "t": "06:30",
-   "weeks": [],
-   "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "Small Chapel",
    "note": ""
   },
   {
    "d": 5,
    "t": "18:30",
-   "weeks": [],
+   "weeks": [
+    1
+   ],
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "Small Chapel",
+   "note": ""
+  },
+  {
+   "d": 5,
+   "t": "19:30",
+   "weeks": [
+    1
+   ],
+   "except": [],
+   "type": "Mass",
+   "lang": "English",
+   "loc": "",
    "note": ""
   },
   {
@@ -183,32 +89,10 @@
    "except": [],
    "type": "Adoration",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": "Holy Hour"
   },
   {
-   "d": 5,
-   "t": "20:00",
-   "weeks": [],
-   "except": [
-    1
-   ],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": "Divine Mercy"
-  },
-  {
-   "d": 6,
-   "t": "06:30",
-   "weeks": [],
-   "except": [],
-   "type": "Mass",
-   "lang": "English",
-   "loc": "Chapel of St Joseph",
-   "note": ""
-  },
-  {
    "d": 6,
    "t": "17:30",
    "weeks": [],
@@ -216,93 +100,169 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": ""
   }
  ],
- "dated": [
-  {
-   "type": "Mass",
-   "date": "2027-01-06",
-   "time": "18:30",
-   "language": "English",
-   "location": "Chapel of St Joseph",
-   "title": "Weekday Mass in the Chapel of St Joseph",
-   "action": "cancel"
-  },
-  {
-   "type": "Adoration",
-   "date": "2027-01-21",
-   "time": "20:00",
-   "language": "English",
-   "location": "Chapel of St Joseph",
-   "title": "Holy Hour for Vocations",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
- "notes": [],
+ "notes": [
+  "From 4 Feb 2027, the monthly Holy Hour moves to first Thursday.",
+  "From 3 Apr 2027, Saturday and Sunday evening Masses move to 16:30."
+ ],
  "info": {
-  "adoration": "Adoration Room: Mon-Fri 7.00am-9.00pm, Sat 9.30am-7.00pm, Sun 8.00am-7.00pm, public holidays 8.00am-4.00pm. Holy Hour: first Friday 8.00pm in the Main Church. Holy Hour for Vocations: third Thursday 8.00pm in the Chapel of St Joseph.",
-  "confession": "15 minutes before all weekend Masses, in the Reconciliation Rooms in the church.",
   "devotions": [
-   "Garden Rosary: first Saturday, after the 5.30pm Mass",
-   "Grotto Rosary: every 13th of the month, after the 6.30pm Mass (weekdays only)",
-   "Blessing of Expectant Mothers: fourth Sunday of the month"
+   "First Wednesday St Joseph devotion: Rosary at 19:30, Mass at 20:00.",
+   "First Friday Sacred Heart devotion: Masses at 06:30 and 18:30 in the Small Chapel."
   ],
   "good_to_know": [
-   "Gate opening hours: 6.00am to 10.00pm.",
-   "Canteen and bookshop are closed for the year end.",
-   "Media Centre (bookshop): Sat 4.30pm-7.00pm, Sun 8.30am-1.00pm; every 2nd Sunday also 5.30pm-7.00pm."
+   "From 3 Apr 2027, Saturday and Sunday evening Masses move from 17:30 to 16:30.",
+   "From 4 Feb 2027, the monthly Holy Hour moves from first Friday to first Thursday, with Mass at 19:30 and Holy Hour at 20:00."
   ]
  },
  "events": [
   {
-   "date": "2026-12-24",
-   "time": "09:00",
-   "title": "Historical Exhibition",
-   "text": "In #02-01 of the Parish Community Hall, open daily 9am to 9pm until 27 Dec. Come and rediscover the parish's heritage."
-  },
-  {
    "date": "2026-12-31",
-   "time": "",
-   "title": "Year End Mass & Fellowship",
-   "text": "Thursday 31 Dec. Registration is required for the fellowship gathering."
+   "time": "19:00",
+   "title": "Year-end Thanksgiving Gathering Dinner",
+   "text": "Dinner at 19:00 at 益群堂. Registration required via QR code."
   },
   {
-   "date": "2027-01-02",
-   "time": "",
-   "title": "Epiphany: Blessing of Incense and Chalk",
-   "text": "At Masses on Sat 2 and Sun 3 Jan; bring chalk and incense to be blessed."
+   "date": "2027-01-03",
+   "time": "19:00",
+   "title": "Celebrate Christmas with Migrant Worker Brothers",
+   "text": "Organized by the Parish Care Group. Registration via QR code or at the welcome desk. Location: 益群堂."
   },
   {
-   "date": "2027-01-07",
+   "date": "2027-01-10",
    "time": "",
-   "title": "2027 Scripture Series: Excerpts from the Book of Psalms",
-   "text": "Scripture series beginning 7 Jan 2027."
-  },
-  {
-   "date": "2027-01-17",
-   "time": "09:30",
-   "title": "The Search",
-   "text": "Video series and small-group discussion, every Sunday from 17 Jan. Teens 12-19 years: 9.30am-11.00am (register at tinyurl.com/TheSearchBegins2027); adults 20+: 11.15am in the St Joseph AVA Room (register at tinyurl.com/TheSearch2027). All are welcome, including non-Christians."
+   "title": "Epiphany",
+   "text": "Bring chalk and incense to Mass for blessing. Chalk is used to write 20+C+M+B+27 on home doors."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612191342_20261220_SJCBT%20Bulletin.pdf?alt=media&token=52bd280f-d780-4c7d-b3e7-9a9dfd8c2eba",
-  "date": "2026-12-19"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612250252_2026_1227_%E5%9C%A3%E5%AE%B6%E8%8A%82.pdf?alt=media&token=620657fe-595f-4d3d-b2c6-c55b2d586cb6",
+  "date": "2026-12-25"
  },
  "disputes": [],
  "vs_mycatholic": {
-  "only_on_parish_site": [],
+  "only_on_parish_site": [
+   [
+    "Mass",
+    "Friday",
+    "06:30",
+    [
+     1
+    ],
+    []
+   ],
+   [
+    "Mass",
+    "Friday",
+    "18:30",
+    [
+     1
+    ],
+    []
+   ]
+  ],
   "only_on_mycatholic": [
    [
     "Mass",
     "Friday",
-    "19:30",
-    [
-     1
-    ],
+    "06:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Friday",
+    "18:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Monday",
+    "06:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Monday",
+    "18:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Saturday",
+    "06:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Sunday",
+    "07:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Sunday",
+    "09:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Sunday",
+    "11:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Thursday",
+    "06:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Thursday",
+    "18:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Tuesday",
+    "06:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Tuesday",
+    "18:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Wednesday",
+    "06:30",
+    [],
+    []
+   ],
+   [
+    "Mass",
+    "Wednesday",
+    "18:30",
+    [],
     []
    ]
   ]

@@ -2,9 +2,9 @@
  "id": 7,
  "name": "Church of the Holy Spirit",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612181040_CHS_Interactive%20Bulletin%2020261220.pdf?alt=media&token=25a7a6c3-deb3-4846-87c8-9286e401a0aa"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612241353_CHS_Interactive%20Bulletin%2020261227.pdf?alt=media&token=96afe5c2-b50b-4a1c-95b5-94ab4e3b07df"
  ],
- "fetched_at": "2026-12-18T12:31+08:00",
+ "fetched_at": "2026-12-25T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -168,62 +168,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": "Saturday Sunset"
   }
  ],
  "dated": [
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "16:30",
-   "language": "English",
-   "location": "",
-   "title": "Children's Christmas pageant",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "17:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Children's Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "07:00",
-   "language": "English",
-   "location": "",
-   "title": "The Nativity of the Lord",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "The Nativity of the Lord",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "11:30",
-   "language": "English",
-   "location": "",
-   "title": "The Nativity of the Lord",
-   "action": "add"
-  },
   {
    "type": "Adoration",
    "date": "2026-12-31",
    "time": "19:00",
    "language": "English",
    "location": "",
-   "title": "Eucharistic adoration, New Year's Eve",
+   "title": "Eucharistic adoration",
    "action": "add"
   },
   {
@@ -241,7 +196,7 @@
    "time": "09:00",
    "language": "English",
    "location": "",
-   "title": "Mary, the Holy Mother of God",
+   "title": "Mary, the Holy Mother of God (World Day of Peace)",
    "action": "add"
   }
  ],
@@ -250,35 +205,40 @@
   "09:00"
  ],
  "notes": [
-  "No evening Mass and no holy hour on New Year's Day."
+  "No evening Mass and no Holy Hour on New Year's Day."
  ],
  "info": {
-  "adoration": "Adoration Room open daily 8am-9.30pm.",
-  "office_hours": "Monday-Friday 8am-4pm; Saturday 8am-12nn; Sunday 8am-1pm; closed on public holidays.",
-  "good_to_know": [
-   "Chapel open Monday-Friday 8am-6.30pm and Saturday 8am-12nn; closed on Sundays and public holidays.",
-   "Oratory open Monday-Friday 10am-10pm, Saturday-Sunday 1pm-10pm.",
-   "The 7Gifts bookshop is closed 21 Dec-4 Jan and reopens on Tue 5 Jan.",
-   "Motorists are asked to drive slowly and follow the traffic wardens' instructions within the church compound."
-  ]
+  "adoration": "Adoration Room: Daily 8am–9.30pm. Chapel: Monday–Friday 8am–6.30pm; Saturday 8am–12nn; closed on Sundays and public holidays."
  },
  "events": [
-  {
-   "date": "2026-12-26",
-   "time": "17:00",
-   "title": "Feast of the Holy Family",
-   "text": "Family Life Ministry activities at the Saturday Sunset Mass on 26 Dec and at the 9.30am and 11.30am Masses on Sun 27 Dec. All families welcome."
-  },
   {
    "date": "2027-01-06",
    "time": "",
    "title": "Breaking of the Word",
-   "text": "Bible Apostolate Ministry sessions every Wednesday from 6 Jan. Register by email or phone."
+   "text": "Every Wed from Wed 6 Jan. Join our Bible Apostolate Ministry for the Breaking of the Word! Register today!"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "12:00",
+   "title": "FLOW 2027",
+   "text": "Every Wed from Wed 6 Jan. Look out for the new season of our Fellowship Lunch on Wednesday, starting soon! Canteen."
+  },
+  {
+   "date": "2027-01-09",
+   "time": "07:30",
+   "title": "'That Man Is You' Season 8",
+   "text": "Sat 9 Jan–Sat 3 Apr (13 Saturdays). Theme: Apostles of the New Springtime. Calling all men! Join the Sons of St Joseph for Season 8. Canteen."
+  },
+  {
+   "date": "2027-01-13",
+   "time": "19:30",
+   "title": "Parish Formation Programme: Session 7: The Mass",
+   "text": "Speaker: Fr Marcus Chew. Followed by fellowship in the canteen. Main Church."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612181040_CHS_Interactive%20Bulletin%2020261220.pdf?alt=media&token=25a7a6c3-deb3-4846-87c8-9286e401a0aa",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612241353_CHS_Interactive%20Bulletin%2020261227.pdf?alt=media&token=96afe5c2-b50b-4a1c-95b5-94ab4e3b07df",
+  "date": "2026-12-24"
  },
  "disputes": [],
  "vs_mycatholic": {

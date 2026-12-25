@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-24T12:31+08:00",
+ "fetchedAt": "2026-12-25T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -46,16 +46,16 @@
   },
   "7": {
    "from": "myCatholicSG",
-   "title": "4th Sunday of Advent",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612181040_CHS_Interactive%20Bulletin%2020261220.pdf?alt=media&token=25a7a6c3-deb3-4846-87c8-9286e401a0aa",
+   "title": "The Holy Family of Jesus, Mary & Joseph",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612241353_CHS_Interactive%20Bulletin%2020261227.pdf?alt=media&token=96afe5c2-b50b-4a1c-95b5-94ab4e3b07df",
    "page": "https://mycatholic.sg/bulletin/holyspirit"
   },
   "8": {
    "from": "myCatholicSG",
-   "title": "4th Sunday of Advent",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612181614_20.12.26_4th%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=cb711de1-b23e-468e-a007-f709792f92a7",
+   "title": "Feast of the Holy Family",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612241428_27.12.26_Feast%20of%20the%20Holy%20Family%20B%20A5.pdf?alt=media&token=c72ed078-f82c-462a-80a1-8c01260477c3",
    "page": "https://mycatholic.sg/bulletin/holytrinity"
   },
   "9": {
@@ -103,8 +103,8 @@
   "15": {
    "from": "website",
    "title": "",
-   "date": "2026-12-20",
-   "url": "https://drive.google.com/file/d/1f6OKrs1p-dQIlBD_FZsaRrMREGQbYX8K/view",
+   "date": "",
+   "url": "https://drive.google.com/file/d/1BT2_Mb0AOfLwa_R8y7PhE3sOb_b_de4A/view",
    "page": "https://www.risenchrist.org.sg/bulletin"
   },
   "16": {
@@ -131,8 +131,8 @@
   "19": {
    "from": "website",
    "title": "",
-   "date": "2026-12-20",
-   "url": "https://saint-anthony.org/wp-content/uploads/2026/12/voice_2026_12_20c2_.pdf",
+   "date": "2026-12-27",
+   "url": "https://saint-anthony.org/homepage-announcements/people-in-the-parish-episode-1-ppc-exco/",
    "page": "https://saint-anthony.org/bulletin/"
   },
   "20": {
@@ -165,9 +165,9 @@
   },
   "24": {
    "from": "myCatholicSG",
-   "title": "20 December 2026 : Fourth Sunday of Advent",
-   "date": "2026-12-19",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612191342_20261220_SJCBT%20Bulletin.pdf?alt=media&token=52bd280f-d780-4c7d-b3e7-9a9dfd8c2eba",
+   "title": "27 December 2026 : 圣家节",
+   "date": "2026-12-25",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612250252_2026_1227_%E5%9C%A3%E5%AE%B6%E8%8A%82.pdf?alt=media&token=620657fe-595f-4d3d-b2c6-c55b2d586cb6",
    "page": "https://mycatholic.sg/bulletin/stjosephbukittimah"
   },
   "25": {
@@ -208,9 +208,9 @@
   },
   "30": {
    "from": "myCatholicSG",
-   "title": "4TH SUNDAY OF ADVENT - 20 December 2026",
-   "date": "2026-12-19",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612191039_4TH_SUNDAY%20OF%20ADVENT%20-%2020%20December%202026.pdf?alt=media&token=f312597e-e938-45d4-85b8-f4295726fa91",
+   "title": "THE HOLY FAMILY OF JESUS, MARY & JOSEPH - 27 Dec 2026",
+   "date": "2026-12-24",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612241446_THE_HOLY%20FAMILY%20OF%20JESUS%2C%20MARY%20%26%20JOSEPH%20-%2027%20Dec%202026.pdf?alt=media&token=66e1716c-340e-44e3-9475-3d1a792912e2",
    "page": "https://mycatholic.sg/bulletin/stvincentdepaul"
   },
   "31": {

@@ -2,9 +2,9 @@
  "id": 8,
  "name": "Church of the Holy Trinity",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612181614_20.12.26_4th%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=cb711de1-b23e-468e-a007-f709792f92a7"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612241428_27.12.26_Feast%20of%20the%20Holy%20Family%20B%20A5.pdf?alt=media&token=c72ed078-f82c-462a-80a1-8c01260477c3"
  ],
- "fetched_at": "2026-12-18T21:02+08:00",
+ "fetched_at": "2026-12-25T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -58,7 +58,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": "Rosary Prayer before Mass"
+   "note": "Rosary before Mass"
   },
   {
    "d": 0,
@@ -88,7 +88,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": "Rosary before Mass"
   },
   {
    "d": 1,
@@ -128,7 +128,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": "Rosary before Mass"
   },
   {
    "d": 2,
@@ -158,7 +158,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": "Rosary before Mass"
   },
   {
    "d": 3,
@@ -188,7 +188,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": "Rosary before Mass"
   },
   {
    "d": 4,
@@ -218,7 +218,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary Prayer before Mass"
+   "note": "Rosary before Mass"
   },
   {
    "d": 5,
@@ -248,7 +248,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": "Rosary Prayer before Mass"
+   "note": "Rosary before Mass"
   },
   {
    "d": 6,
@@ -258,73 +258,10 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Anticipated Sunday Mass"
   }
  ],
  "dated": [
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "22:00",
-   "language": "English",
-   "location": "",
-   "title": "Carolling and Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "06:45",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "08:30",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "10:15",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "12:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "17:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-26",
-   "time": "19:30",
-   "language": "English",
-   "location": "",
-   "title": "Neocatechumenal Way Eucharist",
-   "action": "add"
-  },
   {
    "type": "Mass",
    "date": "2026-12-31",
@@ -340,7 +277,7 @@
    "time": "09:00",
    "language": "English",
    "location": "Main Church",
-   "title": "Public Holiday Mass, Solemnity of the Mother of God",
+   "title": "Solemnity of Mary, the Mother of God (public holiday Mass)",
    "action": "add"
   }
  ],
@@ -349,33 +286,54 @@
   "09:00"
  ],
  "notes": [
-  "Divine Mercy Devotion is on break in December 2026 and resumes on 8 January 2027.",
-  "Christian Meditation has no sessions in December 2026 and resumes on 5 January 2027."
+  "Divine Mercy Devotion is on a December break and resumes 8 January 2027.",
+  "Christian Meditation is on a December break and resumes 5 January 2027."
  ],
- "info": {},
+ "info": {
+  "devotions": [
+   "Rosary Prayer before Mass: Weekdays 5.25pm at the Chapel; Weekends 4.55pm at the Main Church",
+   "Prayer for Priests: Tuesdays 4.50pm at the Chapel"
+  ],
+  "office_hours": "Monday-Friday 9am-6pm; Saturday and Sunday 9am-1pm; closed on public holidays. On 31 December 2026 the office is open 9am-12pm.",
+  "good_to_know": [
+   "Wedding bookings must be made at least 1 year in advance; enquire at the Parish Office."
+  ]
+ },
  "events": [
   {
    "date": "2027-01-13",
    "time": "20:00",
    "title": "Faith Formation Session on the Liturgy",
-   "text": "By Father Kenson Koh. Interested in the Mass? Join us and discover the highest prayer of the Church! Venue: Parish Hall."
+   "text": "Parish Hall, 8-9pm, led by Fr Kenson Koh. Sign up at https://forms.gle/TPNQ65SEg1YD2ksY8."
+  },
+  {
+   "date": "2027-01-17",
+   "time": "",
+   "title": "L1 Catechism 2027 Registration",
+   "text": "Catechists assist with registration at the Foyer area; register online under the 'Catechesis' tab of your mycatholic.sg account."
+  },
+  {
+   "date": "2027-01-24",
+   "time": "",
+   "title": "L1 Catechism 2027 Registration",
+   "text": "Catechists assist with registration at the Foyer area; register online under the 'Catechesis' tab of your mycatholic.sg account."
   },
   {
    "date": "2027-01-27",
    "time": "20:00",
    "title": "Faith Formation Session on the Liturgy",
-   "text": "By Father Kenson Koh. Interested in the Mass? Join us and discover the highest prayer of the Church! Venue: Parish Hall."
+   "text": "Parish Hall, 8-9pm, led by Fr Kenson Koh. Sign up at https://forms.gle/TPNQ65SEg1YD2ksY8."
   },
   {
    "date": "2027-02-24",
    "time": "20:00",
    "title": "Faith Formation Session on the Liturgy",
-   "text": "By Father Kenson Koh. Interested in the Mass? Join us and discover the highest prayer of the Church! Venue: Parish Hall."
+   "text": "Parish Hall, 8-9pm, led by Fr Kenson Koh. Sign up at https://forms.gle/TPNQ65SEg1YD2ksY8."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612181614_20.12.26_4th%20Sunday%20of%20Advent%20B%20A5.pdf?alt=media&token=cb711de1-b23e-468e-a007-f709792f92a7",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612241428_27.12.26_Feast%20of%20the%20Holy%20Family%20B%20A5.pdf?alt=media&token=c72ed078-f82c-462a-80a1-8c01260477c3",
+  "date": "2026-12-24"
  },
  "disputes": [],
  "vs_mycatholic": {

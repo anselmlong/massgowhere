@@ -2,9 +2,9 @@
  "id": 30,
  "name": "Church of St Vincent de Paul",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612191039_4TH_SUNDAY%20OF%20ADVENT%20-%2020%20December%202026.pdf?alt=media&token=f312597e-e938-45d4-85b8-f4295726fa91"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612241446_THE_HOLY%20FAMILY%20OF%20JESUS%2C%20MARY%20%26%20JOSEPH%20-%2027%20Dec%202026.pdf?alt=media&token=66e1716c-340e-44e3-9475-3d1a792912e2"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2026-12-25T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -87,7 +87,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -137,7 +137,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -187,7 +187,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -247,7 +247,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -297,7 +297,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Devotion",
+   "type": "Other",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -366,80 +366,70 @@
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-24",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Vigil Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "11:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
+   "date": "2027-01-01",
    "time": "07:00",
    "language": "English",
    "location": "",
-   "title": "No 7am Mass on Christmas Day",
-   "action": "cancel"
+   "title": "New Year's Day - Solemnity of Mary, Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "11:00",
+   "language": "English",
+   "location": "",
+   "title": "New Year's Day - Solemnity of Mary, Mother of God",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "language": "English",
+   "location": "",
+   "title": "New Year's Day - Solemnity of Mary, Mother of God",
+   "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
- "notes": [
-  "Carols are sung 30 minutes before each Christmas Mass."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Adoration Room open every day 7am-6pm; closed on public holidays.",
+  "adoration": "Adoration Room open every day from 7am to 6pm; closed on public holidays.",
   "confession": "30 minutes before to 10 minutes before Mass, weekend Masses only.",
   "devotions": [
-   "Rosary: Sundays 30 minutes before Mass",
-   "Sacred Heart of Jesus: Fridays after the 6pm Mass"
+   "Rosary: Monday-Saturday 6.15am and 5.30pm",
+   "Rosary: Sunday, 30 minutes before Mass",
+   "Divine Mercy: Wednesdays 5pm, St Faustina Room",
+   "Sacred Heart of Jesus: Fridays after the 6pm Mass",
+   "Liturgy of the Hours (Divine Office): Monday-Friday 7.45am, St Faustina Room"
   ],
-  "office_hours": "Weekdays 9am-6pm; Saturday 9am-12pm and 5pm-6pm; Sunday 8am-12pm and 5pm-6pm; closed on public holidays.",
+  "office_hours": "Parish Office: weekdays 9am-6pm; Saturday 9am-12pm and 5pm-6pm; Sunday 8am-12pm and 5pm-6pm; closed on public holidays.",
   "good_to_know": [
-   "The carpark gate at Jalan Resak closes immediately after Mass; please exit via the autogate to Yio Chu Kang Road.",
-   "Alternative parking: Yio Chu Kang Road (Saturdays 6pm-7.15pm), Jalan Kelulut (Sundays 9am-12.15pm), and HDB carparks at Blk 988 Buangkok Green (free on Sundays and public holidays).",
-   "Strictly no parking along 1 to 19 Jalan Jarak, and do not park in front of the priests' parking lots."
+   "The carpark gate at Jalan Resak is closed immediately after Mass; please exit via the autogate to Yio Chu Kang Road.",
+   "Do not park in front of the priests' parking lots.",
+   "Alternative parking: Yio Chu Kang Road between lampposts 156 and 166 (Saturdays 6pm-7.15pm), Jalan Kelulut between lampposts 4 and 9 (Sundays 9am-12.15pm), and HDB carparks at Blk 988 Buangkok Green (free on Sundays and public holidays).",
+   "Strictly no parking along 1 to 19 Jalan Jarak."
   ]
  },
  "events": [
   {
+   "date": "2027-01-20",
+   "time": "09:00",
+   "title": "EmmausElders Fellowship @ SVDP",
+   "text": "At Fr Saussard's Cafe, 9am to 1pm, for the parish seniors ministry. Includes mobility, strength and balance exercise with a certified instructor, a talk on Dementia Awareness by a consultant from Dementia Singapore, and mind games. Register by scanning the QR code."
+  },
+  {
    "date": "2027-01-25",
    "time": "20:00",
    "title": "Week of Prayer for Christian Unity 2027",
-   "text": "At the Church of Our Lady of Perpetual Succour, 31 Siglap Hill. All Christians are invited to unite in prayer and reflection; more information is on the archdiocesan website."
+   "text": "8pm at the Church of Our Lady of Perpetual Succour, 31 Siglap Hill. An invitation to all Christians to unite in prayer and reflection. More info at the archdiocesan website."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612191039_4TH_SUNDAY%20OF%20ADVENT%20-%2020%20December%202026.pdf?alt=media&token=f312597e-e938-45d4-85b8-f4295726fa91",
-  "date": "2026-12-19"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612241446_THE_HOLY%20FAMILY%20OF%20JESUS%2C%20MARY%20%26%20JOSEPH%20-%2027%20Dec%202026.pdf?alt=media&token=66e1716c-340e-44e3-9475-3d1a792912e2",
+  "date": "2026-12-24"
  },
  "disputes": [],
  "vs_mycatholic": {
