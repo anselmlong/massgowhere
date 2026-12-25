@@ -6373,15 +6373,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-23",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "19:30",
@@ -6745,15 +6736,6 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-23",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -8982,7 +8964,7 @@
 "t": "19:00",
 "lang": "English",
 "loc": "Main Church",
-"note": ""
+"note": "Eucharistic Adoration"
 },
 {
 "k": "o",
@@ -9603,15 +9585,6 @@
 "lang": "Vietnamese",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-23",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Simbang Gabi"
 },
 {
 "k": "a",
@@ -11624,15 +11597,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-23",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "a",
 "date": "2026-12-24",
 "type": "Mass",
 "t": "23:45",
@@ -11803,6 +11767,15 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year · Celebrating Mary, the Holy Mother of God. Only 1 mass as it's a Public Holiday."
+},
+{
+"k": "r",
+"date": "2026-12-29",
+"type": "Mass",
+"t": "06:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
 }
 ],
 "23": [
@@ -12034,6 +12007,15 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2027-01-15",
+"type": "Mass",
+"t": "18:30",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
@@ -12113,6 +12095,15 @@
 "lang": "English",
 "loc": "Chapel",
 "note": ""
+},
+{
+"k": "a",
+"date": "2027-01-15",
+"type": "Mass",
+"t": "19:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Divine Mercy 25th Anniversary Mass"
 }
 ],
 "25": [
@@ -12180,15 +12171,6 @@
 "note": ""
 },
 {
-"k": "o",
-"date": "2026-12-23",
-"type": "Mass",
-"t": "10:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
 "k": "a",
 "date": "2026-12-24",
 "type": "Mass",
@@ -12202,24 +12184,6 @@
 "date": "2026-12-24",
 "type": "Mass",
 "t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-23",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-23",
-"type": "Mass",
-"t": "10:00",
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
