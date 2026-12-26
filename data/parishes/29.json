@@ -2,9 +2,9 @@
  "id": 29,
  "name": "Church of St Teresa",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F29%2Fpublic%2Fpdf%2F2610301057_CST_Bulletin%20-%201%20Nov%2026.pdf?alt=media&token=ede428ba-6ab6-4943-97a5-134485b24d18"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F29%2Fpublic%2Fpdf%2F2612261442_CST_BULLETIN%20-%2029%20Nov%2026-combined.pdf?alt=media&token=cf171fab-d3ca-4290-b227-0ef839c1636e"
  ],
- "fetched_at": "2026-10-30T12:33+08:00",
+ "fetched_at": "2026-12-26T21:02+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -12,13 +12,33 @@
  "rules": [
   {
    "d": 0,
+   "t": "07:45",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "15 minutes before Sunday 08:00 Mass"
+  },
+  {
+   "d": 0,
    "t": "08:00",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 0,
+   "t": "09:45",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "15 minutes before Sunday 10:00 Mass"
   },
   {
    "d": 0,
@@ -27,8 +47,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 0,
+   "t": "11:45",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "15 minutes before Sunday 12:00 Mass"
   },
   {
    "d": 0,
@@ -37,8 +67,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 0,
+   "t": "17:15",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "15 minutes before Sunday 17:30 Mass"
   },
   {
    "d": 0,
@@ -47,7 +87,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -57,8 +97,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary before the 6:00 PM Mass"
+   "loc": "",
+   "note": "Rosary before 18:00 Mass"
   },
   {
    "d": 1,
@@ -67,7 +107,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -77,8 +117,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary before the 6:00 PM Mass"
+   "loc": "",
+   "note": "Rosary before 18:00 Mass"
   },
   {
    "d": 2,
@@ -87,7 +127,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -97,8 +137,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary before the 6:00 PM Mass"
+   "loc": "",
+   "note": "Rosary before 18:00 Mass"
   },
   {
    "d": 3,
@@ -107,7 +147,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -117,8 +157,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary before the 6:00 PM Mass"
+   "loc": "",
+   "note": "Rosary before 18:00 Mass"
   },
   {
    "d": 4,
@@ -127,7 +167,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -137,8 +177,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Rosary before the 6:00 PM Mass"
+   "loc": "",
+   "note": "Rosary before 18:00 Mass"
   },
   {
    "d": 5,
@@ -147,16 +187,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
    "d": 5,
    "t": "19:00",
-   "weeks": [],
-   "except": [
-    1
+   "weeks": [
+    2,
+    3,
+    5
    ],
+   "except": [],
    "type": "Adoration",
    "lang": "English",
    "loc": "Chapel of Mount Carmel (Adoration Room)",
@@ -184,7 +226,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "St Teresa Room",
-   "note": "Children's Eucharistic Adoration"
+   "note": "Children’s Eucharistic Adoration"
   },
   {
    "d": 6,
@@ -196,7 +238,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": "Rosary & Reflection on the Mysteries, before the Cantonese Mass"
+   "note": "Rosary & Reflection on the Mysteries"
   },
   {
    "d": 6,
@@ -208,7 +250,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Main Church",
-   "note": "before the Cantonese Mass"
+   "note": "Sacrament of Reconciliation before Cantonese Mass"
   },
   {
    "d": 6,
@@ -220,7 +262,17 @@
    "type": "Mass",
    "lang": "Cantonese",
    "loc": "Main Church",
-   "note": "Cantonese Mass, first Saturday of the month"
+   "note": "Cantonese Mass"
+  },
+  {
+   "d": 6,
+   "t": "17:15",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": "15 minutes before Saturday 17:30 Mass"
   },
   {
    "d": 6,
@@ -229,168 +281,81 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   }
  ],
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-10-31",
-   "time": "17:30",
+   "date": "2026-12-31",
+   "time": "18:00",
    "language": "English",
-   "location": "Main Church",
-   "title": "All Saints' Day Mass (Vigil)",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
    "action": "add"
   },
   {
    "type": "Mass",
-   "date": "2026-11-01",
-   "time": "08:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "All Saints' Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-11-01",
+   "date": "2027-01-01",
    "time": "10:00",
    "language": "English",
-   "location": "Main Church",
-   "title": "All Saints' Day Mass",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
    "action": "add"
   },
   {
    "type": "Mass",
-   "date": "2026-11-01",
-   "time": "12:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "All Saints' Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-11-01",
-   "time": "17:30",
-   "language": "English",
-   "location": "Main Church",
-   "title": "All Saints' Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-11-02",
-   "time": "12:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "All Souls' Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-11-02",
+   "date": "2027-01-01",
    "time": "18:00",
    "language": "English",
-   "location": "Main Church",
-   "title": "All Souls' Day Mass (blessing of the columbaria at the end)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-11-02",
-   "time": "20:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "All Souls' Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Adoration",
-   "date": "2026-11-06",
-   "time": "20:00",
-   "language": "",
-   "location": "Main Church",
-   "title": "First Friday Holy Hour",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-11-09",
-   "time": "08:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Deepavali Public Holiday Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-11-09",
-   "time": "18:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "No evening Mass (Deepavali public holiday)",
+   "location": "",
+   "title": "No evening Mass",
    "action": "cancel"
   }
  ],
- "no_weekday_mass_on_public_holidays": true,
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "08:00"
  ],
- "notes": [
-  "On weekday public holidays the Mass is in the morning instead of the evening."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Chapel of Mount Carmel (Adoration Room) is open daily 7:00 AM to 9:00 PM. Holy Hour: first Friday of the month at 8:00 PM in the main church.",
-  "confession": "15 minutes before all weekend Masses. On first Saturdays, 3:00 PM to 3:30 PM before the Cantonese Mass.",
+  "adoration": "Chapel of Mount Carmel (Adoration Room) is open daily from 07:00 to 21:00.",
+  "confession": "Reconciliation is available 15 minutes before all weekend Masses.",
   "devotions": [
-   "Divine Mercy: Thursdays after the 6:00 PM Mass",
-   "Rosary: Mondays to Fridays at 5:15 PM before the 6:00 PM Mass",
-   "Rosary & Reflection on the Mysteries: first Saturdays at 1:30 PM"
+   "Divine Mercy every Thursday after the 18:00 Mass."
   ],
-  "office_hours": "Parish office open daily 9:00 AM to 5:00 PM; closed on public holidays.",
+  "office_hours": "Parish Office is open daily 09:00-17:00, closed on Public Holidays.",
   "good_to_know": [
    "Main Church opens 1 hour before Mass daily.",
-   "Columbarium open daily 6:00 AM to 9:00 PM.",
-   "Fresh flowers, lighted candles, food offerings and water receptacles are not allowed in the columbaria."
+   "Columbarium opens daily 06:00-21:00.",
+   "Weddings: Saturdays at 10:00 and 14:00; bookings at least one year in advance.",
+   "Infant and child baptism, anointing of the sick, and bereavement enquiries: cst.secretariat@catholic.org.sg."
   ]
  },
  "events": [
   {
-   "date": "2026-11-06",
-   "time": "20:00",
-   "title": "CTIS Certificate in Theology – Information Night",
-   "text": "St Ignatius Room (B1), SFX Seminary Building. For anyone interested in the Certificate in Theology programme starting January 2027; applications close 12 Dec 2026. Enquiries: 6902 8700."
+   "date": "2026-12-27",
+   "time": "09:00",
+   "title": "Christmas Fiesta",
+   "text": "Complimentary breakfast & lunch with games (Bouncy Castle, Balloon Sculpting & Face Painting) for children to celebrate Family Life at Cafe Lisieux, 09:00-14:00."
   },
   {
-   "date": "2026-11-13",
-   "time": "",
-   "title": "70th Beginning Experience Weekend",
-   "text": "LifeSprings Canossian Spirituality Centre, 13-15 Nov. A live-in weekend of support and healing for permanently separated, divorced or widowed men and women. $230; contact Mary at 9755 4310 or Jean at 9828 5162."
+   "date": "2026-12-31",
+   "time": "23:59",
+   "title": "Registration closes: ELISHA Leadership Journey 2027",
+   "text": "A structured six-month formation journey from Jan to Jul 2027, comprising five training courses and one stay-in retreat. No age limit. For details and registration, visit catholicleader.sg/elisha-leadership-journey-for-new-emerging-leaders/."
   },
   {
-   "date": "2026-11-13",
-   "time": "10:00",
-   "title": "Emmanuel: Walking with God in Our Golden Years",
-   "text": "St Joseph Church (Bukit Timah), St Joseph AVA Room, L1, 10:00 AM to 1:00 PM. A morning of reflection for those approaching or living retirement. $20 per person, $35 for two; register via the QR code."
-  },
-  {
-   "date": "2026-11-14",
-   "time": "14:00",
-   "title": "Certificate in Catholic Bioethics – Online Information Session",
-   "text": "On Zoom, 2:00 PM to 3:00 PM. Covers the curriculum, teaching faculty, admission requirements and application process. Register via the QR code."
-  },
-  {
-   "date": "2026-11-24",
-   "time": "08:30",
-   "title": "Kidz Bible Camp 2026: Come to the Table",
-   "text": "Church of Christ the King, 24-26 Nov, 8:30 AM to 1:00 PM (Tue & Wed) and 8:30 AM to 2:30 PM (Thu). For children aged 4 to 12; $101 per child, includes T-shirt, snacks, craft materials and lunch on the final day. Register via the QR code."
+   "date": "2027-01-31",
+   "time": "23:59",
+   "title": "Registration closes: Bible Study on the Book of Revelation",
+   "text": "11-week Bible study course featuring Jeff Cavins, Wednesdays 19:30-21:30, 31 Mar to 9 Jun 2027, at Church of St Teresa. Study material: $53.20/pax. All sessions require physical attendance."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F29%2Fpublic%2Fpdf%2F2610301057_CST_Bulletin%20-%201%20Nov%2026.pdf?alt=media&token=ede428ba-6ab6-4943-97a5-134485b24d18",
-  "date": "2026-10-30"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F29%2Fpublic%2Fpdf%2F2612261442_CST_BULLETIN%20-%2029%20Nov%2026-combined.pdf?alt=media&token=cf171fab-d3ca-4290-b227-0ef839c1636e",
+  "date": "2026-12-26"
  },
  "disputes": [],
  "vs_mycatholic": {

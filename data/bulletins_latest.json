@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-26T12:31+08:00",
+ "fetchedAt": "2026-12-26T21:01+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -67,9 +67,9 @@
   },
   "10": {
    "from": "myCatholicSG",
-   "title": "Fourth Sunday of Advent",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612181859_20261220_4th_Advent.pdf?alt=media&token=c88110aa-92e6-4554-a23e-53d43f7054b5",
+   "title": "The Holy Family",
+   "date": "2026-12-26",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612261406_20261227_Holy_Family.pdf?alt=media&token=01a3b4ed-4612-4294-9325-f3e247b6dc01",
    "page": "https://mycatholic.sg/bulletin/ladyoflourdes"
   },
   "11": {
@@ -137,9 +137,9 @@
   },
   "20": {
    "from": "myCatholicSG",
-   "title": "堂区周报 2026年12月27日 - 2027年1月2日",
+   "title": "The Voice of St Bernadette 27 December 2026 – 2 January 2027",
    "date": "2026-12-26",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261121_05_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%9C%A3%E5%AE%B6%E8%8A%82%EF%BC%8812%E6%9C%8827%E6%97%A5%EF%BC%89.pdf?alt=media&token=7a554a83-a89d-452b-92e0-e2595e729164",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261233_VOICE_27%20Dec%202026%20-%20Holy%20Family%20V2.pdf?alt=media&token=d4ec1ec5-01e4-49be-b646-7b91b127c3ef",
    "page": "https://mycatholic.sg/bulletin/stbernadette"
   },
   "21": {
@@ -165,9 +165,9 @@
   },
   "24": {
    "from": "myCatholicSG",
-   "title": "27 December 2026 : 圣家节",
-   "date": "2026-12-25",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612250252_2026_1227_%E5%9C%A3%E5%AE%B6%E8%8A%82.pdf?alt=media&token=620657fe-595f-4d3d-b2c6-c55b2d586cb6",
+   "title": "27 December 2026 : The Holy Family",
+   "date": "2026-12-26",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612262016_20261227_SJCBT%20Bulletin%20v4.pdf?alt=media&token=70de50ca-d7b6-4f27-b909-fdc42842ddd1",
    "page": "https://mycatholic.sg/bulletin/stjosephbukittimah"
   },
   "25": {
@@ -201,9 +201,9 @@
   },
   "29": {
    "from": "myCatholicSG",
-   "title": "20261220_Church Bulletin_20 Dec 2026",
-   "date": "2026-12-19",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F29%2Fpublic%2Fpdf%2F2612191236_CST_BULLETIN%20-%2020%20Dec%2026.pdf?alt=media&token=b926c2a5-1fa8-4014-aaea-5cba6b2f38fa",
+   "title": "20261227_Church Bulletin_27 Dec 2026",
+   "date": "2026-12-26",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F29%2Fpublic%2Fpdf%2F2612261442_CST_BULLETIN%20-%2029%20Nov%2026-combined.pdf?alt=media&token=cf171fab-d3ca-4290-b227-0ef839c1636e",
    "page": "https://mycatholic.sg/bulletin/stteresa"
   },
   "30": {

@@ -2,9 +2,9 @@
  "id": 20,
  "name": "Church of St Bernadette",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261121_05_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%9C%A3%E5%AE%B6%E8%8A%82%EF%BC%8812%E6%9C%8827%E6%97%A5%EF%BC%89.pdf?alt=media&token=7a554a83-a89d-452b-92e0-e2595e729164"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261233_VOICE_27%20Dec%202026%20-%20Holy%20Family%20V2.pdf?alt=media&token=d4ec1ec5-01e4-49be-b646-7b91b127c3ef"
  ],
- "fetched_at": "2026-12-26T12:31+08:00",
+ "fetched_at": "2026-12-26T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -16,7 +16,7 @@
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "Chinese",
+   "lang": "Mandarin",
    "loc": "",
    "note": ""
   },
@@ -42,15 +42,16 @@
   },
   {
    "d": 0,
-   "t": "14:00",
+   "t": "13:45",
    "weeks": [
-    4
+    4,
+    5
    ],
    "except": [],
    "type": "Mass",
    "lang": "Filipino",
    "loc": "",
-   "note": "4th Sunday of the month"
+   "note": "Filipino Mass"
   },
   {
    "d": 0,
@@ -63,7 +64,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": "1st and 3rd Sunday of the month"
+   "note": "Indonesian Mass"
   },
   {
    "d": 0,
@@ -193,22 +194,34 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Anticipated Sunday Mass"
   }
  ],
- "dated": [],
+ "dated": [
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "09:00",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, the Holy Mother of God",
+   "action": "add"
+  }
+ ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [],
+ "notes": [
+  "On public holidays, weekday Masses are replaced by a single morning Mass."
+ ],
  "info": {
   "office_hours": "Mon-Fri 9.30am-6.30pm; Sat 9.30am-7.30pm; Sun 7.30am-7.30pm; closed on public holidays.",
   "good_to_know": [
-   "Canteen: Sundays 8.30am-12pm.",
-   "Media Centre (religious goods): Saturdays 5.00pm-7.30pm, Sundays 8.30am-1.00pm; closed on public holidays.",
-   "St Bernadette Exhibition Hall: Tuesdays 4-6pm, Saturdays 10am-12pm and 3.30-5.30pm, Sundays 9am-1pm and 3-5pm; closed on public holidays.",
-   "Thrift Shop: Thursdays 10.30am-3pm, Saturdays 9am-4pm, and the last Sunday of the month 9am-1pm."
+   "Galerie Sainte Bernadette: Tue 4-6pm; Sat 10am-12pm and 3.30-5.30pm; Sun 9am-1pm and 3-5pm; closed on public holidays.",
+   "Sunday canteen: 8.30am-12pm, closed for New Year, Chinese New Year, Easter and Christmas.",
+   "Media Centre (book and gift shop): Sat 5-7.30pm, Sun 8.30am-1pm; closed until 8 Jan 2027.",
+   "Thrift Shop: Sat 9am-4pm (patio) and 1-4pm (main shop); Thu 10.30am-3pm (patio)."
   ]
  },
  "events": [
@@ -216,53 +229,29 @@
    "date": "2026-12-27",
    "time": "",
    "title": "Renewal of Marriage Vows",
-   "text": "On the Feast of the Holy Family, married couples are invited to renew their marriage vows at the Sunday Masses."
-  },
-  {
-   "date": "2026-12-27",
-   "time": "",
-   "title": "Family First booklet",
-   "text": "After Mass each family can collect a 'Family First' booklet from Catholic Family Life and set a family goal for the new year."
+   "text": "Holy Family Weekend, 26/27 December, at the weekend Masses. Married couples are invited to renew their wedding vows, with Christ at the centre of their marriage."
   },
   {
    "date": "2027-01-02",
    "time": "10:30",
-   "title": "Thrift Shop Clearance Sale",
-   "text": "At the parish hall, 10.30am-3.30pm: clothes, toys, electronics and household items; $5 fills a bag. All proceeds go to the church."
+   "title": "Thrift Shop: Everything Must Go Sale",
+   "text": "At the Parish Hall, 10.30am-3.30pm. Fill a bag with clothes, toys and homeware for $5 (extra bags $5 each); electronics heavily marked down. All proceeds go to the church."
   },
   {
-   "date": "2027-01-23",
-   "time": "15:00",
-   "title": "Christian Unity Prayer Week (Chinese prayer gathering)",
-   "text": "3pm-4pm at the Lutheran Church of Our Redeemer, 30 Duke's Road. All are welcome."
-  },
-  {
-   "date": "2027-03-27",
+   "date": "2027-02-25",
    "time": "",
-   "title": "Adult Confirmation 2027",
-   "text": "Adults who are baptised but not yet confirmed are invited to the preparation course and to receive the sacrament on Saturday 27 March 2027. Register at https://tinyurl.com/mr3ubjsb."
-  },
-  {
-   "date": "2027-04-18",
-   "time": "09:00",
-   "title": "Chinese Marriage Preparation Course (April)",
-   "text": "9am-5pm on 18 and 25 April at CANA, The Catholic Centre. S$220 per couple; register at https://acams.org.sg/acams/mpc-27-apr-form."
+   "title": "Silent Retreat: Quieting the Soul",
+   "text": "A 3-day silent, individually guided retreat for those involved in parish ministries, at Majodi Retreat Centre, Johor Bahru, 25-28 Feb 2027. Visit www.cenaclemission.com or contact the Cenacle Sisters at 65652895."
   },
   {
    "date": "2027-04-25",
-   "time": "09:00",
-   "title": "Food and Fun Carnival",
-   "text": "9am-2.30pm. Sign up to run a stall, sponsor prizes or donate towards costs: https://forms.gle/9p7ejSycSz6FdNBNA."
-  },
-  {
-   "date": "2027-10-24",
-   "time": "09:00",
-   "title": "Chinese Marriage Preparation Course (October)",
-   "text": "9am-5pm on 24 and 31 October at CANA, The Catholic Centre. S$220 per couple; register at https://acams.org.sg/acams/mpc-27-apr-form."
+   "time": "",
+   "title": "St Bern Food & Funfair 2027",
+   "text": "The parish annual Food & Funfair. Email csb.funfair@catholic.org.sg to sponsor prizes or donations, or to register a stall."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261121_05_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%9C%A3%E5%AE%B6%E8%8A%82%EF%BC%8812%E6%9C%8827%E6%97%A5%EF%BC%89.pdf?alt=media&token=7a554a83-a89d-452b-92e0-e2595e729164",
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261233_VOICE_27%20Dec%202026%20-%20Holy%20Family%20V2.pdf?alt=media&token=d4ec1ec5-01e4-49be-b646-7b91b127c3ef",
   "date": "2026-12-26"
  },
  "disputes": [],
@@ -271,9 +260,10 @@
    [
     "Mass",
     "Sunday",
-    "14:00",
+    "13:45",
     [
-     4
+     4,
+     5
     ],
     []
    ],

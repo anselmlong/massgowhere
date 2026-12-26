@@ -2,9 +2,9 @@
  "id": 10,
  "name": "Church of Our Lady of Lourdes",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612181859_20261220_4th_Advent.pdf?alt=media&token=c88110aa-92e6-4554-a23e-53d43f7054b5"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612261406_20261227_Holy_Family.pdf?alt=media&token=01a3b4ed-4612-4294-9325-f3e247b6dc01"
  ],
- "fetched_at": "2026-12-18T21:01+08:00",
+ "fetched_at": "2026-12-26T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -252,7 +252,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Anticipated Sunday Mass"
+   "note": ""
   }
  ],
  "dated": [],
@@ -264,22 +264,21 @@
  "notes": [],
  "info": {
   "adoration": "Adoration Room open daily 8:00am to 8:00pm.",
-  "confession": "Confession is available 30 minutes before Masses on Saturdays, Sundays, Tuesdays, Wednesdays and Fridays.",
+  "confession": "30 minutes before every weekend Mass.",
   "devotions": [
-   "Rosary: Mondays, Wednesdays, Thursdays and Fridays 11:45am",
+   "Rosary: Monday, Wednesday, Thursday and Friday 11:45am",
    "Divine Mercy: Tuesdays 11:45am",
    "Our Lady of Good Health, Vailankanni: Saturdays 5:30pm"
   ],
-  "office_hours": "Mon-Fri 10:00am-6:00pm; Sat 2:00pm-8:00pm; Sun 9:00am-2:00pm",
+  "office_hours": "Parish office: Mon-Fri 10:00am-6:00pm; Sat 2:00pm-8:00pm; Sun 9:00am-2:00pm.",
   "good_to_know": [
-   "The church is at 50 Ophir Road, Singapore 188690.",
-   "Parish bookshop: Saturdays 5:00pm-8:00pm, Sundays 8:30am-1:30pm; closed on public holidays."
+   "Bookshop: Saturdays 5:00pm-8:00pm, Sundays 8:30am-1:30pm; closed on public holidays."
   ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612181859_20261220_4th_Advent.pdf?alt=media&token=c88110aa-92e6-4554-a23e-53d43f7054b5",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612261406_20261227_Holy_Family.pdf?alt=media&token=01a3b4ed-4612-4294-9325-f3e247b6dc01",
+  "date": "2026-12-26"
  },
  "disputes": [],
  "vs_mycatholic": {
