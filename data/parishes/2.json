@@ -2,9 +2,9 @@
  "id": 2,
  "name": "Cathedral of the Good Shepherd",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612181809_Bulletin_20261220.pdf?alt=media&token=7d66a2e7-8980-468d-869d-322543af33d9"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612252114_Bulletin_20261227.pdf?alt=media&token=57e8d921-3609-4c7b-8474-3fbac85f657f"
  ],
- "fetched_at": "2026-12-18T21:01+08:00",
+ "fetched_at": "2026-12-26T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -17,7 +17,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -27,7 +27,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -37,7 +37,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -58,7 +58,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Rosary"
+   "note": "Rosary; password cgs"
   },
   {
    "d": 2,
@@ -78,7 +78,17 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Rosary"
+   "note": "Rosary; password cgs"
+  },
+  {
+   "d": 3,
+   "t": "11:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Breaking of the Word, before Intercessory Prayers"
   },
   {
    "d": 3,
@@ -108,7 +118,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Zoom",
-   "note": "Rosary"
+   "note": "Rosary; password cgs"
   },
   {
    "d": 4,
@@ -118,7 +128,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Annex Building Level 3",
-   "note": "Divine Mercy Devotion; not held on public holidays"
+   "note": "Divine Mercy; not held on public holidays"
   },
   {
    "d": 4,
@@ -150,7 +160,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Temporary Chapel",
-   "note": "Rosary, 4th Friday of the month"
+   "note": "Rosary; 4th Friday of the month"
   },
   {
    "d": 5,
@@ -169,63 +179,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   }
  ],
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-24",
-   "time": "17:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Eve Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Eve Mass (carolling at 8.30pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "23:59",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Midnight Mass (carolling at 11pm)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "10:30",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "17:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
    "date": "2026-12-31",
    "time": "22:00",
    "language": "English",
    "location": "Main Church",
-   "title": "New Year's Eve Thanksgiving Mass, followed by Eucharistic Adoration and Countdown to 2027",
+   "title": "Solemnity of Mary, Mother of the Church - Eve Thanksgiving Mass",
    "action": "add"
   },
   {
@@ -234,57 +199,34 @@
    "time": "10:30",
    "language": "English",
    "location": "Main Church",
-   "title": "Solemnity of Mary, Mother of the Church",
+   "title": "Solemnity of Mary, Mother of the Church - Day Mass",
    "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
- "notes": [
-  "Weekday Masses are held in the Temporary Chapel, not the Main Church.",
-  "The Divine Mercy Devotion is not held on public holidays."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Adoration Chapel open daily 7am to midnight.",
-  "confession": "In the Main Church 15 minutes before weekend Masses, when priests are available.",
+  "adoration": "Adoration Chapel open daily 7am-12mn.",
+  "confession": "Main Church, 15 minutes before every weekend Mass, when priests are available.",
   "devotions": [
-   "Rosary (on Zoom): Monday-Wednesday 9.30pm",
-   "Rosary: 4th Friday of the month 12.30pm, Temporary Chapel",
-   "Divine Mercy Devotion: Thursday 12.15pm, Annex Building Level 3 (not on public holidays)",
-   "Breaking of the Word: Thursday 8pm-9.30pm",
-   "Intercessory Prayers: Wednesday 11.45am, Annex Level 2 Room 4"
+   "Rosary (on Zoom, password cgs): Mondays-Wednesdays 9.30pm; 4th Friday of the month 12.30pm at the Temporary Chapel",
+   "Divine Mercy: Thursdays 12.15pm at Annex Building Level 3 (not on public holidays)",
+   "Breaking of the Word: Thursdays 8pm-9.30pm; Wednesdays 11am",
+   "Intercessory Prayers: Wednesdays 11.45am at Annex, Level 2 Room 4"
   ],
-  "office_hours": "Cathedral Office: Monday-Friday 9am-6pm, closed on public holidays.",
+  "office_hours": "Monday-Friday 9am-6pm; closed on public holidays.",
   "good_to_know": [
-   "The Main Church is closed Monday to Friday; it opens Saturday at 4pm and stays open all day Sunday.",
-   "The Temporary Chapel is in the JM Beurel Centre (Annex Building) Level 1, open Monday-Friday 10am-7pm.",
+   "Main Church: closed Monday-Friday; open Saturday from 4pm and all day Sunday.",
+   "Temporary Chapel: JM Beurel Centre (Annex Building) Level 1, open Monday-Friday 10am-7pm.",
    "Heritage Gallery open 10am-10pm; heritage tours can be booked at cathedral.catholic.sg/heritage.",
-   "Weddings and infant baptisms are by appointment; see cathedral.catholic.sg/marriage and cathedral.catholic.sg/baptism-and-confirmation."
+   "Address: \"A\" Queen Street, Singapore 188533; Tel 6337 2036."
   ]
  },
- "events": [
-  {
-   "date": "2026-12-31",
-   "time": "",
-   "title": "ELISHA Leadership Journey 2027 - registration closes",
-   "text": "A six-month formation programme for new and emerging leaders to deepen their discipleship and grow in leadership. Registration closes 31 December 2026."
-  },
-  {
-   "date": "2027-01-05",
-   "time": "",
-   "title": "Kerygma School 2027",
-   "text": "For ages 18-25: opening retreat 5-15 January 2027, full-day Saturday formation on 23 and 30 January and 13 and 20 February 2027, closing retreat 25 February to 1 March 2027. Fee $381.50; register at bit.ly/kerygma2027."
-  },
-  {
-   "date": "2027-01-16",
-   "time": "09:00",
-   "title": "Lead Like Jesus",
-   "text": "A foundational leadership module over two sessions, 16 and 23 January 2027 (Thursdays), 9am-5.30pm, at Agape Village, 7A Lorong 8 Toa Payoh, MPR1 (03-09). Register at www.catholicleader.sg."
-  }
- ],
+ "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612181809_Bulletin_20261220.pdf?alt=media&token=7d66a2e7-8980-468d-869d-322543af33d9",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612252114_Bulletin_20261227.pdf?alt=media&token=57e8d921-3609-4c7b-8474-3fbac85f657f",
+  "date": "2026-12-25"
  },
  "disputes": [],
  "vs_mycatholic": {

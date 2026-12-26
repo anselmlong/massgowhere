@@ -2,9 +2,9 @@
  "id": 12,
  "name": "Church of Our Lady of Perpetual Succour",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612191754_4th_Sunday%20of%20Advent%20%2020%20Dec%202026.pdf?alt=media&token=06a627d0-171b-4bf9-89af-f31902d273a7"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612260948_Feast_of%20the%20Holy%20Family%2027%20Dec%202026.pdf?alt=media&token=61fed556-af52-4987-9489-5e9ecb9b5d88"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2026-12-26T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -17,7 +17,7 @@
    "except": [],
    "type": "Mass",
    "lang": "Mandarin",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -27,7 +27,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -37,8 +37,8 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Liturgy of the Word for Children on 2nd & 4th Sundays"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 0,
@@ -47,7 +47,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -59,7 +59,7 @@
    "except": [],
    "type": "Mass",
    "lang": "Tagalog",
-   "loc": "Main Church",
+   "loc": "",
    "note": "5th Sunday of the month"
   },
   {
@@ -71,7 +71,7 @@
    "except": [],
    "type": "Mass",
    "lang": "Bahasa Indonesia",
-   "loc": "Main Church",
+   "loc": "",
    "note": "2nd Sunday of the month"
   },
   {
@@ -81,7 +81,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -91,8 +91,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 1,
+   "t": "17:15",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Main Church",
+   "note": "Rosary Prayers"
   },
   {
    "d": 1,
@@ -101,7 +111,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -111,8 +121,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 2,
+   "t": "17:15",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Main Church",
+   "note": "Rosary Prayers"
   },
   {
    "d": 2,
@@ -121,8 +141,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 2,
+   "t": "18:45",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Main Church",
+   "note": "Divine Mercy Devotion"
   },
   {
    "d": 3,
@@ -131,8 +161,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 3,
+   "t": "17:15",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Main Church",
+   "note": "Rosary Prayers"
   },
   {
    "d": 3,
@@ -141,8 +181,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 3,
+   "t": "20:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "St John/St Luke room",
+   "note": "Christian Meditation"
   },
   {
    "d": 4,
@@ -151,8 +201,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 4,
+   "t": "17:15",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Main Church",
+   "note": "Rosary Prayers"
   },
   {
    "d": 4,
@@ -161,7 +221,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -171,8 +231,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
+  },
+  {
+   "d": 5,
+   "t": "17:15",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Main Church",
+   "note": "Rosary Prayers"
   },
   {
    "d": 5,
@@ -181,7 +251,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -191,7 +261,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
+   "loc": "",
    "note": ""
   },
   {
@@ -201,8 +271,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Novena service"
+   "loc": "",
+   "note": "Novena Service"
   },
   {
    "d": 6,
@@ -211,8 +281,8 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Anticipated Sunday Mass"
+   "loc": "",
+   "note": ""
   },
   {
    "d": 6,
@@ -221,108 +291,18 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Main Church",
-   "note": "Anticipated Sunday Mass"
+   "loc": "",
+   "note": ""
   }
  ],
  "dated": [
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "17:30",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Eve Carolling",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "18:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Children's Vigil Mass (Christmas Eve)",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "20:15",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Eve Carolling",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Vigil Mass (Christmas Eve)",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "23:15",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Eve Carolling",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "07:15",
-   "language": "Mandarin",
-   "location": "Main Church",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "08:45",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "10:30",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "12:30",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "18:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
   {
    "type": "Adoration",
    "date": "2026-12-31",
    "time": "21:00",
    "language": "English",
    "location": "Main Church",
-   "title": "Year-End Holy Hour",
+   "title": "Year-End Thanksgiving Holy Hour",
    "action": "add"
   },
   {
@@ -339,8 +319,8 @@
    "date": "2026-12-31",
    "time": "18:00",
    "language": "English",
-   "location": "Main Church",
-   "title": "No 6pm evening Mass",
+   "location": "",
+   "title": "No 6.00pm evening Mass on 31 Dec",
    "action": "cancel"
   },
   {
@@ -348,43 +328,56 @@
    "date": "2027-01-01",
    "time": "10:30",
    "language": "English",
-   "location": "Main Church",
-   "title": "Solemnity of Mary Mother of God (only Mass of the day)",
+   "location": "",
+   "title": "Solemnity of Mary, Mother of God",
    "action": "add"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "06:30",
+   "language": "English",
+   "location": "",
+   "title": "No 6.30am Mass on 1 Jan (10.30am only)",
+   "action": "cancel"
   },
   {
    "type": "Mass",
    "date": "2027-01-01",
    "time": "18:00",
    "language": "English",
-   "location": "Main Church",
-   "title": "No evening Mass",
+   "location": "",
+   "title": "No evening Mass on 1 Jan",
    "action": "cancel"
+  },
+  {
+   "type": "Other",
+   "date": "2027-01-17",
+   "time": "15:00",
+   "language": "English",
+   "location": "",
+   "title": "Infant Baptism",
+   "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "08:00"
  ],
- "notes": [
-  "No Confession before Masses on 24, 25, 26 and 27 Dec 2026."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Adoration room open 6.00am to 10.15pm daily, closed every Wednesday from 10.00am to 12 noon for cleaning.",
-  "confession": "30 minutes before every weekend Mass in the Main Church.",
+  "adoration": "Adoration room open 6.00am to 10:15pm daily; closed every Wednesday 10.00am to 12 noon for cleaning.",
+  "confession": "30 minutes before every weekend Mass, in the Main Church.",
   "devotions": [
    "Divine Mercy Devotion: Tuesdays 6.45pm in the Main Church",
    "Rosary Prayers: Mondays to Fridays 5.15pm in the Main Church",
-   "Christian Meditation: Wednesdays 8pm in St John/St Luke room",
-   "Novena Service: Saturdays 3.30pm",
-   "Liturgy of the Word for Children: 2nd and 4th Sundays at the 10.30am Mass"
+   "Christian Meditation: Wednesdays 8pm in St John/St Luke room"
   ],
-  "office_hours": "Mon & Sat 9am-6pm; Tue-Fri 9am-8pm; Sun 9am-1pm; closed on public holidays. The office closes at 12pm on 24 and 31 Dec 2026.",
+  "office_hours": "Mon & Sat 9am-6pm; Tue to Fri 9am-8pm; Sun 9am-1pm; closed on public holidays. Closes at 12pm on 31 Dec 2026.",
   "good_to_know": [
-   "OLPS church carpark is open 5.30am-10.30pm daily.",
-   "Parking at St Stephen's School: Saturdays 3-7pm, Sundays 8am-2pm; no overnight parking.",
-   "No parking at St Stephen's School on 24 Dec; parking available there on 25 Dec from 8am-2pm.",
-   "Standing along the aisles is not permitted during Mass and services."
+   "OLPS church carpark open 5.30am to 10.30pm daily.",
+   "Parking at St Stephen's School: Sat 3.00pm to 7.00pm, Sun 8.00am to 2.00pm; no overnight parking.",
+   "Liturgy of the Word for Children at the 10.30am Sunday Mass on the 2nd and 4th Sundays of the month."
   ]
  },
  "events": [
@@ -392,12 +385,24 @@
    "date": "2027-01-10",
    "time": "13:30",
    "title": "Infant Baptism Preparation Session",
-   "text": "Compulsory session for parents and godparents of children to be baptised on Sun 17 Jan 2027, 3pm. Registration closes 3 Jan 2027 at 12pm; forms and documents go to the Parish Secretary (no submission by email)."
+   "text": "Compulsory preparation session for parents and godparents of infants to be baptised on 17 Jan 2027. Registration closes 3 Jan, 12pm."
+  },
+  {
+   "date": "2027-01-23",
+   "time": "09:30",
+   "title": "OLPS Welcome Tea",
+   "text": "Breakfast at the Parish Hall, 9.30 to 11.00am, with the priests and fellow parishioners. For newcomers, those who have recently moved in, or are returning to the Church; bring your family."
+  },
+  {
+   "date": "2027-01-25",
+   "time": "",
+   "title": "Prayer for Christian Unity",
+   "text": "OLPS hosts Christians from all over Singapore for a time of prayer and reflection for Christian unity."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612191754_4th_Sunday%20of%20Advent%20%2020%20Dec%202026.pdf?alt=media&token=06a627d0-171b-4bf9-89af-f31902d273a7",
-  "date": "2026-12-19"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612260948_Feast_of%20the%20Holy%20Family%2027%20Dec%202026.pdf?alt=media&token=61fed556-af52-4987-9489-5e9ecb9b5d88",
+  "date": "2026-12-26"
  },
  "disputes": [],
  "vs_mycatholic": {

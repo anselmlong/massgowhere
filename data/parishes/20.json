@@ -2,9 +2,9 @@
  "id": 20,
  "name": "Church of St Bernadette",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612181242_04_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E5%9B%9B%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%8820%E6%97%A5%EF%BC%89.pdf?alt=media&token=302fae84-15a1-43c7-aabd-61f2c0c6b2e8"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261121_05_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%9C%A3%E5%AE%B6%E8%8A%82%EF%BC%8812%E6%9C%8827%E6%97%A5%EF%BC%89.pdf?alt=media&token=7a554a83-a89d-452b-92e0-e2595e729164"
  ],
- "fetched_at": "2026-12-18T21:02+08:00",
+ "fetched_at": "2026-12-26T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -193,7 +193,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Anticipated Sunday Mass"
+   "note": ""
   }
  ],
  "dated": [],
@@ -205,29 +205,65 @@
  "info": {
   "office_hours": "Mon-Fri 9.30am-6.30pm; Sat 9.30am-7.30pm; Sun 7.30am-7.30pm; closed on public holidays.",
   "good_to_know": [
-   "Parish canteen: Sundays 8.30am-12.00pm; closed on 20 December and 3 January.",
-   "Media centre (religious goods): Saturdays 5.00pm-7.30pm, Sundays 8.30am-1.00pm; closed on public holidays.",
-   "St Bernadette exhibition gallery: Tuesdays 4pm-6pm, Saturdays 10am-12pm and 3.30pm-5.30pm, Sundays 9am-1pm and 3pm-5pm; closed on public holidays.",
-   "Thrift shop: Thursdays 10.30am-3pm, Saturdays 9am-4pm, and the last Sunday of the month 9am-1pm."
+   "Canteen: Sundays 8.30am-12pm.",
+   "Media Centre (religious goods): Saturdays 5.00pm-7.30pm, Sundays 8.30am-1.00pm; closed on public holidays.",
+   "St Bernadette Exhibition Hall: Tuesdays 4-6pm, Saturdays 10am-12pm and 3.30-5.30pm, Sundays 9am-1pm and 3-5pm; closed on public holidays.",
+   "Thrift Shop: Thursdays 10.30am-3pm, Saturdays 9am-4pm, and the last Sunday of the month 9am-1pm."
   ]
  },
  "events": [
   {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "Renewal of Marriage Vows",
+   "text": "On the Feast of the Holy Family, married couples are invited to renew their marriage vows at the Sunday Masses."
+  },
+  {
+   "date": "2026-12-27",
+   "time": "",
+   "title": "Family First booklet",
+   "text": "After Mass each family can collect a 'Family First' booklet from Catholic Family Life and set a family goal for the new year."
+  },
+  {
+   "date": "2027-01-02",
+   "time": "10:30",
+   "title": "Thrift Shop Clearance Sale",
+   "text": "At the parish hall, 10.30am-3.30pm: clothes, toys, electronics and household items; $5 fills a bag. All proceeds go to the church."
+  },
+  {
+   "date": "2027-01-23",
+   "time": "15:00",
+   "title": "Christian Unity Prayer Week (Chinese prayer gathering)",
+   "text": "3pm-4pm at the Lutheran Church of Our Redeemer, 30 Duke's Road. All are welcome."
+  },
+  {
    "date": "2027-03-27",
    "time": "",
-   "title": "Adult Confirmation preparation course",
-   "text": "For baptised adults who have not yet received Confirmation; register online at tinyurl.com/mr3ubjsb to prepare for the sacrament on Saturday 27 March 2027."
+   "title": "Adult Confirmation 2027",
+   "text": "Adults who are baptised but not yet confirmed are invited to the preparation course and to receive the sacrament on Saturday 27 March 2027. Register at https://tinyurl.com/mr3ubjsb."
+  },
+  {
+   "date": "2027-04-18",
+   "time": "09:00",
+   "title": "Chinese Marriage Preparation Course (April)",
+   "text": "9am-5pm on 18 and 25 April at CANA, The Catholic Centre. S$220 per couple; register at https://acams.org.sg/acams/mpc-27-apr-form."
   },
   {
    "date": "2027-04-25",
    "time": "09:00",
    "title": "Food and Fun Carnival",
-   "text": "Sunday 9.00am-2.30pm. Sign up online to run a stall, sponsor prizes or donate towards the carnival costs."
+   "text": "9am-2.30pm. Sign up to run a stall, sponsor prizes or donate towards costs: https://forms.gle/9p7ejSycSz6FdNBNA."
+  },
+  {
+   "date": "2027-10-24",
+   "time": "09:00",
+   "title": "Chinese Marriage Preparation Course (October)",
+   "text": "9am-5pm on 24 and 31 October at CANA, The Catholic Centre. S$220 per couple; register at https://acams.org.sg/acams/mpc-27-apr-form."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612181242_04_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E5%9B%9B%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%8820%E6%97%A5%EF%BC%89.pdf?alt=media&token=302fae84-15a1-43c7-aabd-61f2c0c6b2e8",
-  "date": "2026-12-18"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261121_05_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%9C%A3%E5%AE%B6%E8%8A%82%EF%BC%8812%E6%9C%8827%E6%97%A5%EF%BC%89.pdf?alt=media&token=7a554a83-a89d-452b-92e0-e2595e729164",
+  "date": "2026-12-26"
  },
  "disputes": [],
  "vs_mycatholic": {

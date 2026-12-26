@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-25T21:01+08:00",
+ "fetchedAt": "2026-12-26T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -11,9 +11,9 @@
   },
   "2": {
    "from": "myCatholicSG",
-   "title": "20 December 2026",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612181809_Bulletin_20261220.pdf?alt=media&token=7d66a2e7-8980-468d-869d-322543af33d9",
+   "title": "27 December 2026",
+   "date": "2026-12-25",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612252114_Bulletin_20261227.pdf?alt=media&token=57e8d921-3609-4c7b-8474-3fbac85f657f",
    "page": "https://mycatholic.sg/bulletin/cathedral"
   },
   "3": {
@@ -81,9 +81,9 @@
   },
   "12": {
    "from": "myCatholicSG",
-   "title": "OLPS Weekly Bulletin 20 Dec 2026",
-   "date": "2026-12-19",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612191754_4th_Sunday%20of%20Advent%20%2020%20Dec%202026.pdf?alt=media&token=06a627d0-171b-4bf9-89af-f31902d273a7",
+   "title": "OLPS Weekly Bulletin 27 Dec 2026",
+   "date": "2026-12-26",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612260948_Feast_of%20the%20Holy%20Family%2027%20Dec%202026.pdf?alt=media&token=61fed556-af52-4987-9489-5e9ecb9b5d88",
    "page": "https://mycatholic.sg/bulletin/perpertualsuccour"
   },
   "13": {
@@ -137,9 +137,9 @@
   },
   "20": {
    "from": "myCatholicSG",
-   "title": "堂区周报 2026年12月20日 - 2026年12月26日",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612181242_04_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%B0%86%E4%B8%B4%E6%9C%9F%E7%AC%AC%E5%9B%9B%E4%B8%BB%E6%97%A5%20%EF%BC%8812%E6%9C%8820%E6%97%A5%EF%BC%89.pdf?alt=media&token=302fae84-15a1-43c7-aabd-61f2c0c6b2e8",
+   "title": "堂区周报 2026年12月27日 - 2027年1月2日",
+   "date": "2026-12-26",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261121_05_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E5%9C%A3%E5%AE%B6%E8%8A%82%EF%BC%8812%E6%9C%8827%E6%97%A5%EF%BC%89.pdf?alt=media&token=7a554a83-a89d-452b-92e0-e2595e729164",
    "page": "https://mycatholic.sg/bulletin/stbernadette"
   },
   "21": {
@@ -151,9 +151,9 @@
   },
   "22": {
    "from": "myCatholicSG",
-   "title": "SFXBulletin_2026_12_20",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612181717_Bulletin_2026_12_20.pdf?alt=media&token=5a01be10-8bb9-4a3b-905c-c8859815934e",
+   "title": "SFXBulletin_2026_12_27",
+   "date": "2026-12-26",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612261226_Bulletin_2026_12_27.pdf?alt=media&token=6ba87518-0575-40cc-b13e-07643ab983b4",
    "page": "https://mycatholic.sg/bulletin/stfrancisxavier"
   },
   "23": {
@@ -180,7 +180,7 @@
   "26": {
    "from": "website",
    "title": "",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "url": "https://www.stmary.sg/announcements",
    "page": "https://www.stmary.sg/announcements",
    "kind": "announcements"
@@ -188,8 +188,8 @@
   "27": {
    "from": "website",
    "title": "",
-   "date": "2026-12-20",
-   "url": "https://sh1.sendinblue.com/mk/sc/uCEtLwrSr_KHAspD644J76bt7UEmFawSJz2UvwUdLJWpmuYKeZsgNUESXirBXXCbYSinzUgSODVW2YG7Gue_Gea2TBRYIhg?t=1797652819001",
+   "date": "2026-12-27",
+   "url": "https://sh1.sendinblue.com/mk/sc/5FjRlAnwyN3br45vvIZ3J8pVw15HwKq1WoQZ366wNhagtIbEX00KChnEQholLIcFbU907q1dhwJFnxgTFRwKNm2qKs-rMJ0?t=1798255745312",
    "page": "https://stmichael.catholic.sg/bulletins/"
   },
   "28": {
@@ -215,9 +215,9 @@
   },
   "31": {
    "from": "myCatholicSG",
-   "title": "Third Sunday of Advent",
-   "date": "2026-12-12",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2612121157_1213_2026.pdf?alt=media&token=89c88233-1365-4889-8df6-f9ba43c48950",
+   "title": "The Holy Family",
+   "date": "2026-12-26",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F31%2Fpublic%2Fpdf%2F2612260930_1227_2026.pdf?alt=media&token=2cc8a4d3-8828-4ded-8122-939b4df38e19",
    "page": "https://mycatholic.sg/bulletin/stspeterandpaul"
   },
   "32": {
