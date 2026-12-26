@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-24",
+"asOf": "2026-12-26",
 "rules": {
 "1": [
 {
@@ -6238,24 +6238,6 @@
 "1": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "12:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "08:30",
@@ -6373,24 +6355,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "19:30",
-"lang": "Mandarin",
-"loc": "Main Church",
-"note": "Christmas Eve"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "11:00",
@@ -6406,27 +6370,9 @@
 "lang": "Mandarin",
 "loc": "Main Church",
 "note": "Christmas Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Midnight Mass"
 }
 ],
 "2": [
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "13:15",
-"lang": "English",
-"loc": "JM Beurel Centre Level 1",
-"note": ""
-},
 {
 "k": "r",
 "date": "2026-12-25",
@@ -6444,15 +6390,6 @@
 "lang": "English",
 "loc": "JM Beurel Centre Level 1",
 "note": ""
-},
-{
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "17:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
 },
 {
 "k": "o",
@@ -6483,30 +6420,12 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "17:00",
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas Day"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Midnight Mass"
 },
 {
 "k": "a",
@@ -6528,15 +6447,6 @@
 }
 ],
 "3": [
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2026-12-25",
@@ -6572,24 +6482,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Vigil Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Vigil Mass"
 },
 {
 "k": "a",
@@ -6667,15 +6559,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "09:00",
@@ -6729,33 +6612,6 @@
 "note": ""
 },
 {
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:55",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
 "k": "a",
 "date": "2026-12-25",
 "type": "Mass",
@@ -6778,15 +6634,6 @@
 "date": "2027-01-01",
 "type": "Adoration",
 "t": "11:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -7014,15 +6861,6 @@
 "t": "18:15",
 "lang": "English",
 "loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Main Church",
 "note": ""
 },
 {
@@ -7497,15 +7335,6 @@
 "5": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Vespers followed by Mass"
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "06:30",
@@ -7722,33 +7551,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "19:00",
-"lang": "Mandarin",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "09:30",
@@ -7931,15 +7733,6 @@
 "6": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "06:30",
@@ -8072,24 +7865,6 @@
 "lang": "Mandarin",
 "loc": "Church - 4th Floor Big Room",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Pre-Mass Carolling @ 8.20pm"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Pre-Mass Carolling: 11.20pm"
 },
 {
 "k": "a",
@@ -8608,24 +8383,6 @@
 "7": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "07:00",
@@ -8743,15 +8500,6 @@
 },
 {
 "k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "17:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Children's Mass"
-},
-{
-"k": "o",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "09:00",
@@ -8767,15 +8515,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "o",
@@ -8983,15 +8722,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
 }
 ],
 "8": [
@@ -9015,15 +8745,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-31",
 "type": "Mass",
 "t": "18:00",
@@ -9033,78 +8754,15 @@
 },
 {
 "k": "a",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "06:45",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Day Mass"
-},
-{
-"k": "a",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "08:30",
-"lang": "Mandarin",
-"loc": "Main Church",
-"note": "Christmas · Christmas Day Mass"
-},
-{
-"k": "a",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "10:15",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Day Mass"
-},
-{
-"k": "a",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "12:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Day Mass"
-},
-{
-"k": "a",
-"date": "2026-12-25",
-"type": "Mass",
-"t": "17:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Day Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Carolling & Mass"
-},
-{
-"k": "a",
 "date": "2026-12-31",
 "type": "Mass",
 "t": "18:00",
 "lang": "English",
-"loc": "Main Church",
-"note": "Thanksgiving Mass"
+"loc": "Chapel",
+"note": ""
 }
 ],
 "9": [
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2026-12-25",
@@ -9122,33 +8780,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "17:00",
-"lang": "Mandarin",
-"loc": "Main Church",
-"note": "Christmas · Mandarin Mass / Christmas Eve 2026 / Carolling 1/2 hr before each Christmas Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Eve 2026 / Carolling 1/2 hr before each Christmas Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Eve 2026 / Carolling 1/2 hr before each Christmas Mass"
 },
 {
 "k": "a",
@@ -9244,39 +8875,12 @@
 },
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "19:00",
-"lang": "Tamil",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-31",
 "type": "Mass",
 "t": "19:00",
 "lang": "Tamil",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "20:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Carolling begins at 8pm"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "Tamil",
-"loc": "Main Church",
-"note": "Christmas · Carolling begins at 11:30pm"
 },
 {
 "k": "a",
@@ -9453,15 +9057,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Adoration",
 "t": "18:30",
@@ -9531,24 +9126,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Eve"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
 },
 {
 "k": "a",
@@ -9633,24 +9210,6 @@
 }
 ],
 "12": [
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Devotion",
-"t": "17:15",
-"lang": "English",
-"loc": "Main Church",
-"note": "Rosary (Intentions for Priests)"
-},
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2026-12-25",
@@ -9830,33 +9389,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Holy Hour with Devotion to the Sacred Heart of Jesus"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Vigil Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Children's Christmas Vigil Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Midnight Mass - 12 midnight"
 },
 {
 "k": "a",
@@ -10141,15 +9673,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "12:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-31",
 "type": "Mass",
 "t": "12:15",
@@ -10169,15 +9692,6 @@
 {
 "k": "r",
 "date": "2026-12-25",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-24",
 "type": "Mass",
 "t": "18:30",
 "lang": "English",
@@ -10222,15 +9736,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
-},
-{
-"k": "a",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "10:00",
@@ -10264,15 +9769,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "20:00",
-"lang": "Mandarin",
-"loc": "Main Church",
-"note": ""
 }
 ],
 "14": [
@@ -10350,24 +9846,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Eve Mass - Pageant starts at 7.15pm"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "22:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Eve Mass - Carolling starts at 10pm"
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "07:30",
@@ -10419,15 +9897,6 @@
 "type": "Mass",
 "t": "15:00",
 "lang": "Tagalog",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
 "loc": "Main Church",
 "note": ""
 },
@@ -10565,24 +10034,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "19:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Vigil Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Vigil Mass"
 },
 {
 "k": "a",
@@ -10885,24 +10336,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve (English) - Christmas Carol at 8.30pm"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve (English) - Christmas Carol at 10.30pm"
-},
-{
-"k": "a",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "09:30",
@@ -11004,15 +10437,6 @@
 "17": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "12:15",
@@ -11043,24 +10467,6 @@
 "date": "2027-01-01",
 "type": "Mass",
 "t": "12:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -11123,15 +10529,6 @@
 "18": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "06:30",
@@ -11174,33 +10571,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve Mass"
 },
 {
 "k": "a",
@@ -11251,15 +10621,6 @@
 "19": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "18:30",
@@ -11293,33 +10654,6 @@
 "lang": "Tagalog",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "19:30",
-"lang": "Mandarin",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Eve - Midnight Mass"
 },
 {
 "k": "a",
@@ -11359,15 +10693,6 @@
 }
 ],
 "20": [
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2026-12-25",
@@ -11460,24 +10785,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve Vigil Mass. Christmas Carolling @ 8.30pm"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve Midnight Mass. Christmas Carolling @ 11pm"
-},
-{
-"k": "a",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "09:00",
@@ -11543,15 +10850,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "06:30",
@@ -11579,30 +10877,12 @@
 },
 {
 "k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "Tamil",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "o",
 "date": "2026-12-31",
 "type": "Mass",
 "t": "18:30",
 "lang": "Multi-Lingual",
 "loc": "Main Church",
 "note": "Year-End Thanksgiving Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:45",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Pageant starts at 11pm"
 },
 {
 "k": "a",
@@ -11621,15 +10901,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "Mandarin",
-"loc": "Main Church",
-"note": "Christmas · Christmas carols start at 8.45pm"
 },
 {
 "k": "a",
@@ -11662,15 +10933,6 @@
 "22": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "06:30",
@@ -11704,33 +10966,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "17:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Children's Pageant followed by Vigil Mass, The Nativity of the Lord"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · @8.30pm, there will be carolling before Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · @11.30pm, there will be carolling before Mass"
 },
 {
 "k": "a",
@@ -11779,33 +11014,6 @@
 }
 ],
 "23": [
-{
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Pageant at 5:30pm"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Reflection/Carols at 10:30pm"
-},
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "a",
 "date": "2026-12-25",
@@ -11918,15 +11126,6 @@
 "24": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Chapel Of St Joseph",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "06:30",
@@ -12017,33 +11216,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "Mandarin",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:55",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "08:00",
@@ -12109,15 +11281,6 @@
 "25": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "18:30",
@@ -12172,24 +11335,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "19:00",
-"lang": "Spanish",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "10:00",
@@ -12219,15 +11364,6 @@
 "26": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "07:00",
@@ -12288,51 +11424,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "12:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "17:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Christmas Crib Service followed by Children's mass at 6pm"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "20:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Cantare followed by mass at 9pm"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
-"lang": "Tamil",
-"loc": "St Clare Hall",
-"note": "Christmas · Adoration followed by midnight mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Cantare at 11.10pm followed by midnight mass"
 },
 {
 "k": "a",
@@ -12417,15 +11508,6 @@
 }
 ],
 "27": [
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2026-12-25",
@@ -12524,24 +11606,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
 },
 {
 "k": "a",
@@ -12700,24 +11764,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "09:00",
@@ -12765,15 +11811,6 @@
 "29": [
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "18:00",
@@ -12798,24 +11835,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "17:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Vigil Mass"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Midnight Mass"
 },
 {
 "k": "a",
@@ -13019,15 +12038,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "09:00",
@@ -13165,24 +12175,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Morning lauds followed by Mass"
-},
-{
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "07:00",
@@ -13255,15 +12247,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · 9.20pm Office Readings with Carols"
-},
-{
-"k": "a",
 "date": "2026-12-25",
 "type": "Mass",
 "t": "08:30",
@@ -13315,15 +12298,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Mary, the Holy Mother of God"
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "07:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Morning lauds followed by Mass"
 },
 {
 "k": "a",
@@ -13445,15 +12419,6 @@
 "note": ""
 },
 {
-"k": "r",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
 "k": "o",
 "date": "2026-12-25",
 "type": "Mass",
@@ -13467,15 +12432,6 @@
 "date": "2026-12-25",
 "type": "Mass",
 "t": "11:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas"
-},
-{
-"k": "o",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "20:00",
 "lang": "English",
 "loc": "Main Church",
 "note": "Christmas"
@@ -13569,15 +12525,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-24",
-"type": "Mass",
-"t": "23:59",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas · Midnight Mass"
 },
 {
 "k": "a",
