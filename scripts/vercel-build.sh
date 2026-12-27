@@ -13,8 +13,12 @@ done
 find . -type f ! -name 'data.json' ! -path './parish/*' | while read -r f; do
   cp "$f" "../dist/$f"
 done
-# The page's own scripts and stylesheet get the commit in their link (app.js?v=1a2b3c4d), so browsers can keep them for
-# a year (vercel.json) and a new deploy is still picked up at once: index.html itself is checked on every visit.
+# The page's own scripts and stylesheets get a hash of their contents in their link (app.js?v=1a2b3c4d), so a deploy that
+# only brings new Mass times doesn't make browsers download them again, and a changed file is picked up at once:
+# index.html itself is checked on every visit. They are kept a day, not for good (vercel.json): the server ignores ?v=,
+# so a link opened mid-deploy can fetch the old file, and that must not outlive the day.
 cd ..
-v=$(printf '%.8s' "${VERCEL_GIT_COMMIT_SHA:-$(date +%s)}")
-sed -i -E "s#(src=\"(schedule|rank|services|way|app)\.js)\"#\1?v=$v\"#g; s#href=\"style\.css\"#href=\"style.css?v=$v\"#" dist/index.html
+for f in $(grep -oE '(src|href)="[^":/][^":]*\.(js|css)"' dist/index.html | cut -d'"' -f2); do
+  hash=$(git hash-object "dist/$f")
+  sed -i "s#\"$f\"#\"$f?v=$(printf '%.8s' "$hash")\"#" dist/index.html
+done
