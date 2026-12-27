@@ -2,9 +2,9 @@
  "id": 1,
  "name": "Blessed Sacrament Church",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612191755_CHURCH_BULLETIN%20%2020%20Dec%20-26%20Dec%202026.pdf?alt=media&token=1d26307f-7307-4d2e-844f-d10a154010dd"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612271054_CHURCH_BULLETIN%20%2027%20Dec%20-02%20Jan%202027.pdf?alt=media&token=6ffb4dbb-b47c-4e11-840d-d77a177a8383"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2026-12-27T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -50,7 +50,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": ""
+   "note": "Last Sunday of the month"
   },
   {
    "d": 0,
@@ -74,7 +74,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "3rd Sunday only"
   },
   {
    "d": 0,
@@ -310,7 +310,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Sunset Mass"
   },
   {
    "d": 6,
@@ -322,97 +322,80 @@
    "type": "Mass",
    "lang": "Tamil",
    "loc": "",
-   "note": ""
+   "note": "3rd Saturday only"
   }
  ],
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-24",
-   "time": "19:30",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Eve Mandarin Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:30",
+   "date": "2026-12-31",
+   "time": "21:00",
    "language": "English",
    "location": "",
-   "title": "Christmas Eve English Mass",
+   "title": "New Year's Eve Thanksgiving Mass and Solemnity of Mary, the Holy Mother of God",
    "action": "add"
   },
   {
    "type": "Mass",
-   "date": "2026-12-25",
-   "time": "09:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Day Mandarin Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "11:00",
+   "date": "2026-12-31",
+   "time": "18:30",
    "language": "English",
    "location": "",
-   "title": "Christmas Day English Mass",
+   "title": "No 6.30pm weekday Mass",
+   "action": "cancel"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-01",
+   "time": "10:00",
+   "language": "English",
+   "location": "",
+   "title": "Solemnity of Mary, the Holy Mother of God and New Year's Day",
    "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
- "notes": [
-  "Christmas Eve and Christmas Day have special Mass times; regular weekday Mass times may differ on those days. Check with the parish."
- ],
+ "notes": [],
  "info": {
-  "adoration": "1st Fri: 7pm Eucharistic Adoration (Sacred Heart of Jesus). 1st Sat: 9am Eucharistic Adoration (Immaculate Heart of Mary).",
-  "confession": "Confession available 15 minutes before Masses.",
+  "adoration": "Eucharistic Adoration: 1st Friday 7pm (Sacred Heart of Jesus); 1st Saturday 9am (Immaculate Heart of Mary).",
+  "confession": "Confession is available 15 minutes before every Mass.",
   "devotions": [
-   "Every Fri: 8pm Divine Mercy",
-   "2nd Fri: 7.45pm Intercessory Prayers",
-   "Every Sat: 5pm Novena to Our Blessed Mother"
+   "Divine Mercy: Fridays 8pm",
+   "Intercessory Prayers: 2nd Friday 7.45pm",
+   "Novena to Our Blessed Mother: Saturdays 5pm"
   ],
-  "office_hours": "Parish Office: Tel 64740582 | Opening Hours: 10am-6pm",
-  "good_to_know": [
-   "Anointing of the Sick: make an appointment with the Secretariat.",
-   "Holy Matrimony: couples must inform the Priest at least 6 months before booking the Church for the Wedding Mass/Service.",
-   "Infant Baptism: every 2nd Sunday of the month at 5.30pm Mass. Contact Parish Office to register interest 2 weeks in advance.",
-   "Bereavement: contact the Secretariat for help and advice before contacting a Funeral Director."
-  ]
+  "office_hours": "10am-6pm. Half day 9am-1pm on 24 and 31 Dec; closed on 25 Dec 2026 (Christmas Day) and 1 Jan 2027 (New Year's Day)."
  },
  "events": [
   {
-   "date": "2026-12-24",
-   "time": "19:00",
-   "title": "Carolling in Chinese",
-   "text": "Carolling in Chinese."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "20:50",
-   "title": "Christmas Pageant",
-   "text": "Christmas Pageant."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "23:20",
-   "title": "Christmas Pageant",
-   "text": "Christmas Pageant."
+   "date": "2026-12-27",
+   "time": "",
+   "title": "Advent Installation: interactive audio journey",
+   "text": "Open in the church grounds from 5 Dec 2026 to 10 Jan 2027. Put on earphones and walk through the story of Christmas, available in English and Mandarin."
   },
   {
    "date": "2026-12-27",
    "time": "",
-   "title": "Feast of The Holy Family",
-   "text": "Celebration of Feast of The Holy Family on Sun, 27th Dec (incl. Sunset Mass on 26th Dec)."
+   "title": "Share your Christmas and New Year wishes",
+   "text": "Write a wish and hang it on the parish Christmas tree; the wishes will be brought together and offered to the Lord at the 10am Mass on 1 Jan 2027. All are welcome."
+  },
+  {
+   "date": "2027-01-03",
+   "time": "",
+   "title": "Swearing-in of the new Chinese Committee",
+   "text": "The new Chinese Committee will take its oath at the Chinese Mass on 3 Jan 2027. All Chinese groups and parishioners are invited to support them."
+  },
+  {
+   "date": "2027-01-05",
+   "time": "",
+   "title": "Kerygma School 2027",
+   "text": "For young adults aged 18-25: opening retreat 5-15 Jan, weeks of Christian Living on 23 & 30 Jan and 13 & 20 Feb, closing retreat 25 Feb - 1 Mar. Fee $381.50; email joel.oyp@catholic.org.sg or register at bit.ly/kerygma2027."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612191755_CHURCH_BULLETIN%20%2020%20Dec%20-26%20Dec%202026.pdf?alt=media&token=1d26307f-7307-4d2e-844f-d10a154010dd",
-  "date": "2026-12-19"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F1%2Fpublic%2Fpdf%2F2612271054_CHURCH_BULLETIN%20%2027%20Dec%20-02%20Jan%202027.pdf?alt=media&token=6ffb4dbb-b47c-4e11-840d-d77a177a8383",
+  "date": "2026-12-27"
  },
  "disputes": [],
  "vs_mycatholic": {
