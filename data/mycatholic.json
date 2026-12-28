@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-26",
+"asOf": "2026-12-28",
 "rules": {
 "1": [
 {
@@ -6388,15 +6388,6 @@
 "4": [
 {
 "k": "r",
-"date": "2026-12-26",
-"type": "Mass",
-"t": "20:00",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": "Simbang Gabi"
-},
-{
-"k": "r",
 "date": "2027-01-02",
 "type": "Mass",
 "t": "20:00",
@@ -8438,6 +8429,26 @@
 "note": "Solemnity of Mary, the Mother of God"
 }
 ],
+"9": [
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Mass",
+"t": "18:15",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Adoration",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+}
+],
 "10": [
 {
 "k": "r",
@@ -9934,15 +9945,6 @@
 "note": ""
 },
 {
-"k": "r",
-"date": "2026-12-26",
-"type": "Mass",
-"t": "19:30",
-"lang": "Tagalog",
-"loc": "Main Church",
-"note": ""
-},
-{
 "k": "a",
 "date": "2026-12-31",
 "type": "Mass",
@@ -10646,30 +10648,12 @@
 "28": [
 {
 "k": "r",
-"date": "2026-12-26",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "06:30",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-26",
-"type": "Mass",
-"t": "10:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Feast of St Stephen"
 },
 {
 "k": "a",
