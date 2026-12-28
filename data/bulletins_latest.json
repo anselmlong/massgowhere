@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-27T12:31+08:00",
+ "fetchedAt": "2026-12-28T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -75,8 +75,8 @@
   "11": {
    "from": "myCatholicSG",
    "title": "27 Dec 2026 & 3 Jan 2027",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F11%2Fpublic%2Fpdf%2F2612241142_BULLETIN_(DOUBLE-SIDE).pdf?alt=media&token=a4c4e4e0-622c-4b88-acb7-ded7668aa3c3",
+   "date": "2026-12-28",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F11%2Fpublic%2Fpdf%2F2612281124_Bulletin_27%20Dec%202026%20%26%203%20Jan%202027.pdf?alt=media&token=954bc0c7-16cc-4314-ba5a-d2a82971be9e",
    "page": "https://mycatholic.sg/bulletin/nativityofblessedvirgin"
   },
   "12": {
