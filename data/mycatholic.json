@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-29",
+"asOf": "2026-12-30",
 "rules": {
 "1": [
 {
@@ -3085,16 +3085,6 @@
 "weeks": [],
 "except": [],
 "type": "Mass",
-"t": "08:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Mandarin"
-},
-{
-"d": 0,
-"weeks": [],
-"except": [],
-"type": "Mass",
 "t": "10:00",
 "lang": "English",
 "loc": "Main Church",
@@ -3178,6 +3168,16 @@
 "t": "07:00",
 "lang": "English",
 "loc": "Chapel",
+"note": ""
+},
+{
+"d": 0,
+"weeks": [],
+"except": [],
+"type": "Mass",
+"t": "08:00",
+"lang": "Mandarin",
+"loc": "Main Church",
 "note": ""
 }
 ],
@@ -6307,6 +6307,24 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year's Day Mass"
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Adoration",
+"t": "22:00",
+"lang": "English",
+"loc": "Damien Hall",
+"note": "Vigil from 10pm to 7am - Masses at 10pm and 6.00am"
+},
+{
+"k": "r",
+"date": "2027-02-05",
+"type": "Adoration",
+"t": "22:00",
+"lang": "English",
+"loc": "Damien Hall",
+"note": "Vigil from 10pm to 7am - Masses at 10pm and 6.00am"
 }
 ],
 "2": [
@@ -6367,6 +6385,24 @@
 "note": ""
 },
 {
+"k": "r",
+"date": "2027-02-05",
+"type": "Mass",
+"t": "18:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "07:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
 "k": "a",
 "date": "2026-12-31",
 "type": "Mass",
@@ -6383,6 +6419,42 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Solemnity of Mary, Mother of God"
+},
+{
+"k": "a",
+"date": "2027-02-05",
+"type": "Mass",
+"t": "16:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Chinese New Year Eve"
+},
+{
+"k": "a",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Chinese New Year"
+},
+{
+"k": "a",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "08:30",
+"lang": "Mandarin",
+"loc": "Main Church",
+"note": "Chinese New Year"
+},
+{
+"k": "a",
+"date": "2027-02-06",
+"type": "Mass",
+"t": "10:00",
+"lang": "English",
+"loc": "Main Church",
+"note": "Chinese New Year"
 }
 ],
 "4": [
@@ -6695,24 +6767,6 @@
 {
 "k": "a",
 "date": "2026-12-31",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-28",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-28",
 "type": "Mass",
 "t": "06:30",
 "lang": "English",
@@ -9865,6 +9919,78 @@
 "lang": "English",
 "loc": "Chapel",
 "note": "Hari Raya Puasa (P.H.)"
+},
+{
+"k": "r",
+"date": "2027-03-26",
+"type": "Devotion",
+"t": "19:45",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-26",
+"type": "Mass",
+"t": "19:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-26",
+"type": "Mass",
+"t": "12:30",
+"lang": "English",
+"loc": "Main Church",
+"note": "Lunch Time Mass"
+},
+{
+"k": "r",
+"date": "2027-03-26",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-27",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-27",
+"type": "Mass",
+"t": "17:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-27",
+"type": "Confession",
+"t": "16:30",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-03-25",
+"type": "Mass",
+"t": "07:00",
+"lang": "English",
+"loc": "Chapel",
+"note": ""
 }
 ],
 "17": [
@@ -9890,7 +10016,7 @@
 "k": "o",
 "date": "2026-12-31",
 "type": "Mass",
-"t": "22:00",
+"t": "22:30",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
