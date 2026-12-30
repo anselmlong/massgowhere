@@ -2,14 +2,24 @@
  "id": 32,
  "name": "Church of the Transfiguration",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612221704_27_Dec%202026.pdf?alt=media&token=1ffc8d28-df35-4367-8502-4fdb74cd56cc"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612301156_27_Dec%202026%20(2).pdf?alt=media&token=cb029b5c-20d7-4de5-936f-af2c3a50d8b0"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2026-12-30T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
  ],
  "rules": [
+  {
+   "d": 0,
+   "t": "08:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "L2 Confessionals",
+   "note": "When priest is available"
+  },
   {
    "d": 0,
    "t": "08:30",
@@ -22,6 +32,16 @@
   },
   {
    "d": 0,
+   "t": "10:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "L2 Confessionals",
+   "note": "When priest is available"
+  },
+  {
+   "d": 0,
    "t": "11:00",
    "weeks": [],
    "except": [],
@@ -29,6 +49,16 @@
    "lang": "English",
    "loc": "",
    "note": ""
+  },
+  {
+   "d": 0,
+   "t": "16:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "L2 Confessionals",
+   "note": "When priest is available"
   },
   {
    "d": 0,
@@ -48,17 +78,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday morning Mass"
-  },
-  {
-   "d": 1,
-   "t": "15:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "L3 Room 3.4",
-   "note": "St Thérèse Intercessory Prayer"
+   "note": ""
   },
   {
    "d": 1,
@@ -68,7 +88,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday evening Mass"
+   "note": ""
   },
   {
    "d": 2,
@@ -78,7 +98,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday morning Mass"
+   "note": ""
   },
   {
    "d": 2,
@@ -88,16 +108,6 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday evening Mass"
-  },
-  {
-   "d": 2,
-   "t": "20:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "Adoration Room",
    "note": ""
   },
   {
@@ -108,17 +118,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday morning Mass"
-  },
-  {
-   "d": 3,
-   "t": "15:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "L3 Room 3.4",
-   "note": "St Thérèse Intercessory Prayer"
+   "note": ""
   },
   {
    "d": 3,
@@ -128,7 +128,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday evening Mass"
+   "note": ""
   },
   {
    "d": 4,
@@ -138,7 +138,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday morning Mass"
+   "note": ""
   },
   {
    "d": 4,
@@ -148,16 +148,6 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday evening Mass"
-  },
-  {
-   "d": 4,
-   "t": "20:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "L3 Auditorium",
    "note": ""
   },
   {
@@ -180,17 +170,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday morning Mass"
-  },
-  {
-   "d": 5,
-   "t": "15:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "L3 Room 3.4",
-   "note": "St Thérèse Intercessory Prayer"
+   "note": ""
   },
   {
    "d": 5,
@@ -200,17 +180,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekday evening Mass"
-  },
-  {
-   "d": 5,
-   "t": "20:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "Chinese",
-   "loc": "L4 Room 4.2",
-   "note": "Chinese Prayer Group"
+   "note": ""
   },
   {
    "d": 5,
@@ -225,6 +195,16 @@
    "note": "Holy Hour with Reparation"
   },
   {
+   "d": 5,
+   "t": "20:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "L4 Room 4.2",
+   "note": "Chinese Prayer Group"
+  },
+  {
    "d": 6,
    "t": "06:30",
    "weeks": [],
@@ -232,7 +212,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Saturday morning Mass"
+   "note": ""
+  },
+  {
+   "d": 6,
+   "t": "15:30",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "L2 Confessionals",
+   "note": "When priest is available"
   },
   {
    "d": 6,
@@ -242,7 +232,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Weekend Mass"
+   "note": ""
   }
  ],
  "dated": [],
@@ -250,26 +240,16 @@
  "public_holiday_masses": [
   "08:30"
  ],
- "notes": [],
+ "notes": [
+  "Confession is subject to priest availability."
+ ],
  "info": {
-  "adoration": "Adoration Room: weekdays 7am-10pm, weekends 7am-8pm, public holidays 9am-5pm. Closed Mondays 9am-2pm for cleaning (1st Mondays 9am-4pm).",
-  "confession": "30 minutes before every weekend Mass, at the L2 Confessionals, when a priest is available.",
-  "devotions": [
-   "Rosary: 40 minutes before weekday evening Mass and before all weekend Masses",
-   "Rosary: after the 8.30am public holiday Mass",
-   "St Thérèse Intercessory Prayer: Mon, Wed & Fri 3pm, L3 Room 3.4",
-   "Chinese Prayer Group: Fridays 8pm, L4 Room 4.2",
-   "Eucharistic Healing Session: 1st Thursday 8pm, Church Hall"
-  ],
-  "office_hours": "Weekdays 9am-7pm (lunch 12-1pm); Saturday 9am-4pm (lunch 12-1pm); Sunday 9am-12pm.",
-  "good_to_know": [
-   "The church is at 51 Punggol Central, Singapore 828725; parish office 6341 9718."
-  ]
+  "adoration": "Adoration Room: Weekday 07:00–22:00; Weekend 07:00–20:00; Public holiday 09:00–17:00; closed Mondays 09:00–14:00 for cleaning (1st Mondays 09:00–16:00)."
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612221704_27_Dec%202026.pdf?alt=media&token=1ffc8d28-df35-4367-8502-4fdb74cd56cc",
-  "date": "2026-12-22"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612301156_27_Dec%202026%20(2).pdf?alt=media&token=cb029b5c-20d7-4de5-936f-af2c3a50d8b0",
+  "date": "2026-12-30"
  },
  "disputes": [],
  "vs_mycatholic": {
