@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-30T12:31+08:00",
+ "fetchedAt": "2026-12-31T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -18,9 +18,9 @@
   },
   "3": {
    "from": "myCatholicSG",
-   "title": "CTK LEAVEN 27 DECEMBER 2026",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612240954_CTK_LEAVEN%20%2027%20Dec%20Final.pdf?alt=media&token=4a63bec3-d78e-4d84-8ce3-8af434588f3c",
+   "title": "CTK LEAVEN 3 JANUARY 2027",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612311143_CTK_LEAVEN%20%203%20Jan%20Final.pdf?alt=media&token=6f06caeb-0ce7-481a-8b5a-bdedf80b2034",
    "page": "https://mycatholic.sg/bulletin/christtheking"
   },
   "4": {
@@ -39,9 +39,9 @@
   },
   "6": {
    "from": "myCatholicSG",
-   "title": "Holy Family Of Jesus, Mary & Joseph",
-   "date": "2026-12-23",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612231920_Holy_Family%20Of%20Jesus%2C%20Mary%20%26%20Joseph.pdf?alt=media&token=740304e8-49a5-45f1-b6ad-44b13224c7d2",
+   "title": "The Epiphany Of The Lord",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612311120_The_Epiphany%20Of%20The%20Lord.pdf?alt=media&token=496bb30e-9371-48a2-b2a3-8b8b876e0acc",
    "page": "https://mycatholic.sg/bulletin/holyfamily"
   },
   "7": {
@@ -53,9 +53,9 @@
   },
   "8": {
    "from": "myCatholicSG",
-   "title": "Feast of the Holy Family",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612241428_27.12.26_Feast%20of%20the%20Holy%20Family%20B%20A5.pdf?alt=media&token=c72ed078-f82c-462a-80a1-8c01260477c3",
+   "title": "Epiphany of the Lord",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311114_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=b74ee68f-8bb6-4c7f-8e76-b1a952a81ec4",
    "page": "https://mycatholic.sg/bulletin/holytrinity"
   },
   "9": {
@@ -110,22 +110,22 @@
   "16": {
    "from": "website",
    "title": "",
-   "date": "2027-01-02",
+   "date": "2027-01-09",
    "url": "https://drive.google.com/file/d/10s-AiiOUOwCGxlq-ZTLe6dpVPham2iSE/view?usp=drive_link",
    "page": "https://www.churchofthesacredheart.sg/bulletin"
   },
   "17": {
    "from": "myCatholicSG",
-   "title": "Bulletin 27th December till 2nd January 2027",
-   "date": "2026-12-23",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612231538_4._Novena%2027%20December%20to%202%20January%202027%20OMPH.pdf?alt=media&token=dd8345ca-f752-4e28-81d8-219c45d9a9f6",
+   "title": "Bulletin 3rd January till 9th January 2027",
+   "date": "2026-12-30",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612301631_1._Novena%203%20January%20to%209%20January%20EVAN.pdf?alt=media&token=d32aaece-4e16-403f-9fb9-e2923040d86d",
    "page": "https://mycatholic.sg/bulletin/novena"
   },
   "18": {
    "from": "myCatholicSG",
-   "title": "26 & 27 December 2026",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612241204_Dec_26%20%26%2027%202026.pdf?alt=media&token=89190175-8815-4017-a090-ddb09e52293b",
+   "title": "2 & 3 January 2027",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612310912_2_%26%203%20Jan%202027.pdf?alt=media&token=1fcb610a-dcff-47b2-8136-0ed379eb567a",
    "page": "https://mycatholic.sg/bulletin/stanne"
   },
   "19": {
@@ -151,9 +151,9 @@
   },
   "22": {
    "from": "myCatholicSG",
-   "title": "SFXBulletin_2026_12_27",
-   "date": "2026-12-26",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612261226_Bulletin_2026_12_27.pdf?alt=media&token=6ba87518-0575-40cc-b13e-07643ab983b4",
+   "title": "SFXBulletin_2027_01_03",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612311157_Bulletin_2027_01_03.pdf?alt=media&token=f630b0e4-83aa-4896-90c0-3b415b9e82b3",
    "page": "https://mycatholic.sg/bulletin/stfrancisxavier"
   },
   "23": {
@@ -222,9 +222,9 @@
   },
   "32": {
    "from": "myCatholicSG",
-   "title": "Holy Family - 27th Dec 2026",
+   "title": "Epiphany of the Lord - 3rd Jan 2027",
    "date": "2026-12-30",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612301156_27_Dec%202026%20(2).pdf?alt=media&token=cb029b5c-20d7-4de5-936f-af2c3a50d8b0",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612301350_03_Jan%202027.pdf?alt=media&token=98a53c90-e64e-487a-9551-260802ded13a",
    "page": "https://mycatholic.sg/bulletin/transfiguration"
   }
  }

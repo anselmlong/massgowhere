@@ -2,9 +2,9 @@
  "id": 17,
  "name": "Church of St Alphonsus (Novena Church)",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612231538_4._Novena%2027%20December%20to%202%20January%202027%20OMPH.pdf?alt=media&token=dd8345ca-f752-4e28-81d8-219c45d9a9f6"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612301631_1._Novena%203%20January%20to%209%20January%20EVAN.pdf?alt=media&token=d32aaece-4e16-403f-9fb9-e2923040d86d"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2026-12-31T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -168,7 +168,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena devotions"
+   "note": "Novena"
   },
   {
    "d": 6,
@@ -188,7 +188,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena devotions"
+   "note": "Novena"
   },
   {
    "d": 6,
@@ -198,7 +198,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena devotions"
+   "note": "Novena"
   },
   {
    "d": 6,
@@ -208,7 +208,7 @@
    "type": "Devotion",
    "lang": "Mandarin",
    "loc": "",
-   "note": "Novena devotions"
+   "note": "Novena"
   },
   {
    "d": 6,
@@ -218,7 +218,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena devotions"
+   "note": "Novena"
   },
   {
    "d": 6,
@@ -238,7 +238,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena devotions"
+   "note": "Novena"
   },
   {
    "d": 6,
@@ -258,69 +258,29 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": "Sunset"
   }
  ],
- "dated": [
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of Mary, Mother of God (public holiday Mass)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "18:30",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of Mary, Mother of God (public holiday Mass)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-03",
-   "time": "14:30",
-   "language": "English",
-   "location": "",
-   "title": "Children's Mass",
-   "action": "add"
-  }
- ],
- "no_weekday_mass_on_public_holidays": true,
+ "dated": [],
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "09:00",
   "18:30"
  ],
- "notes": [
-  "No weekday Mass on public holidays."
- ],
+ "notes": [],
  "info": {
-  "confession": "30 minutes before every weekday, public holiday and Sunday Mass; Saturdays 8.30am-10am, 4.30pm-5.30pm and 6pm-6.30pm.",
+  "confession": "On Sundays and public holidays, confession is 30 minutes before Mass.",
   "devotions": [
-   "Novena devotions: Saturdays 8am, 10am, 12pm, 2pm (Mandarin), 4pm and 5.30pm"
+   "Novena Devotions on Saturday: 08:00, 10:00, 12:00, 14:00 (Mandarin), 16:00, 17:30."
   ],
-  "office_hours": "Reception: Mon-Fri 9am-8pm (lunch hour 11.45am-12.45pm); Sat 7.30am-8pm; Sun 8.30am-1.30pm and 4.30pm-7pm; closed on public holidays.",
   "good_to_know": [
-   "No booking is required for Masses.",
-   "There is no standing room in the main church.",
-   "Reception is open 9am-1pm only on 31 December and closed on 1 January 2027."
+   "No booking is required. There will not be standing room allowed in the main church."
   ]
  },
- "events": [
-  {
-   "date": "2027-01-03",
-   "time": "14:00",
-   "title": "Children's Mass formation",
-   "text": "Formation for children at 2pm, followed by the Children's Mass at 2.30pm."
-  }
- ],
+ "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612231538_4._Novena%2027%20December%20to%202%20January%202027%20OMPH.pdf?alt=media&token=dd8345ca-f752-4e28-81d8-219c45d9a9f6",
-  "date": "2026-12-23"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F17%2Fpublic%2Fpdf%2F2612301631_1._Novena%203%20January%20to%209%20January%20EVAN.pdf?alt=media&token=d32aaece-4e16-403f-9fb9-e2923040d86d",
+  "date": "2026-12-30"
  },
  "disputes": [],
  "vs_mycatholic": {

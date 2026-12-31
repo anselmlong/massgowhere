@@ -2,14 +2,24 @@
  "id": 18,
  "name": "St Anne's Church",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612241204_Dec_26%20%26%2027%202026.pdf?alt=media&token=89190175-8815-4017-a090-ddb09e52293b"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612310912_2_%26%203%20Jan%202027.pdf?alt=media&token=1fcb610a-dcff-47b2-8136-0ed379eb567a"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2026-12-31T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
  ],
  "rules": [
+  {
+   "d": 0,
+   "t": "07:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "Church",
+   "note": ""
+  },
   {
    "d": 0,
    "t": "07:30",
@@ -22,12 +32,32 @@
   },
   {
    "d": 0,
+   "t": "09:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "Church",
+   "note": ""
+  },
+  {
+   "d": 0,
    "t": "09:30",
    "weeks": [],
    "except": [],
    "type": "Mass",
    "lang": "English",
    "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
+   "t": "11:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "Church",
    "note": ""
   },
   {
@@ -49,7 +79,7 @@
    ],
    "except": [],
    "type": "Mass",
-   "lang": "Mandarin",
+   "lang": "Chinese",
    "loc": "Church",
    "note": ""
   },
@@ -63,6 +93,16 @@
    "type": "Mass",
    "lang": "Tamil",
    "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
+   "t": "16:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "Church",
    "note": ""
   },
   {
@@ -165,7 +205,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "Church",
-   "note": "Monthly parish Holy Hour"
+   "note": "Holy Hour"
   },
   {
    "d": 5,
@@ -199,6 +239,28 @@
   },
   {
    "d": 6,
+   "t": "15:15",
+   "weeks": [
+    2
+   ],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Main Church Hall",
+   "note": "Divine Mercy Devotion"
+  },
+  {
+   "d": 6,
+   "t": "16:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "Church",
+   "note": ""
+  },
+  {
+   "d": 6,
    "t": "16:30",
    "weeks": [],
    "except": [],
@@ -210,30 +272,21 @@
  ],
  "dated": [
   {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "19:30",
-   "language": "English",
-   "location": "Main Church Hall",
-   "title": "Thanksgiving Mass & Silent Adoration",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "08:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Day Public Holiday Mass",
-   "action": "add"
-  },
-  {
    "type": "Adoration",
    "date": "2027-01-07",
    "time": "19:15",
-   "language": "English",
+   "language": "",
    "location": "Main Church Hall",
-   "title": "Monthly Parish Holy Hour",
+   "title": "Holy Hour",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2027-01-09",
+   "time": "15:15",
+   "language": "",
+   "location": "Main Church Hall",
+   "title": "Divine Mercy Devotion",
    "action": "add"
   }
  ],
@@ -242,21 +295,49 @@
   "08:00"
  ],
  "notes": [
-  "No evening Mass on public holidays."
+  "No evening Mass on public holidays.",
+  "The 7 Jan Holy Hour is in the Main Church Hall; the regular Holy Hour is in Church; check with the parish.",
+  "The 9 Jan Divine Mercy devotion is listed as Monday; the regular schedule says every 2nd Saturday; check with the parish."
  ],
  "info": {
-  "adoration": "Holy Hour: 1st Thursday of the month, 7.15pm in the Church.",
-  "confession": "30 minutes before English weekend Masses, in the Church.",
-  "office_hours": "Mon-Fri 9am-6pm; Sat 9am-1pm; 2nd and last Sunday of the month 9am-12pm. Year-end: 28-30 Dec 9am-6pm, 31 Dec 9am-12pm, closed 1 Jan, reopens 4 Jan.",
+  "adoration": "Holy Hour: 1st Thursday of the month at 7.15pm in Church.",
+  "confession": "30 mins before English weekend Masses in Church.",
+  "devotions": [
+   "Divine Mercy Devotion: every 2nd Saturday of the month at 3.15pm in the Main Church Hall."
+  ],
   "good_to_know": [
-   "Church open Mon-Sat 6am-10pm, Sun 6am-6pm; on weekday public holidays 7am-1pm.",
-   "Book & Gift Service Centre open Sat 4pm-6pm, Sun 8am-1pm."
+   "Church opening hours: Mon–Sat 6am–10pm; Sun 6am–6pm; public holidays on weekdays 7am–1pm."
   ]
  },
- "events": [],
+ "events": [
+  {
+   "date": "2027-01-06",
+   "time": "20:15",
+   "title": "Prayer for New Year Blessings",
+   "text": "TBB talk series 'Having a Blessed New Year!'. No registration required. All are welcome."
+  },
+  {
+   "date": "2027-01-13",
+   "time": "20:15",
+   "title": "Knowing the One from Whom Blessings Flow",
+   "text": "TBB talk series 'Having a Blessed New Year!'. No registration required. All are welcome."
+  },
+  {
+   "date": "2027-01-20",
+   "time": "20:15",
+   "title": "Living in the Flow of Blessings",
+   "text": "TBB talk series 'Having a Blessed New Year!'. No registration required. All are welcome."
+  },
+  {
+   "date": "2027-01-27",
+   "time": "20:15",
+   "title": "Being Channels of the Flow of Blessings",
+   "text": "TBB talk series 'Having a Blessed New Year!'. No registration required. All are welcome."
+  }
+ ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612241204_Dec_26%20%26%2027%202026.pdf?alt=media&token=89190175-8815-4017-a090-ddb09e52293b",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F18%2Fpublic%2Fpdf%2F2612310912_2_%26%203%20Jan%202027.pdf?alt=media&token=1fcb610a-dcff-47b2-8136-0ed379eb567a",
+  "date": "2026-12-31"
  },
  "disputes": [],
  "vs_mycatholic": {

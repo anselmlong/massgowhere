@@ -2,9 +2,9 @@
  "id": 22,
  "name": "Church of St Francis Xavier",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612261226_Bulletin_2026_12_27.pdf?alt=media&token=6ba87518-0575-40cc-b13e-07643ab983b4"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612311157_Bulletin_2027_01_03.pdf?alt=media&token=f630b0e4-83aa-4896-90c0-3b415b9e82b3"
  ],
- "fetched_at": "2026-12-26T12:32+08:00",
+ "fetched_at": "2026-12-31T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -138,7 +138,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "until 18:00"
   },
   {
    "d": 5,
@@ -168,7 +168,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "until 12:00"
   },
   {
    "d": 6,
@@ -178,71 +178,85 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekend Mass"
   }
  ],
- "dated": [
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "23:00",
-   "language": "English",
-   "location": "",
-   "title": "Thanksgiving Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "Mary, the Holy Mother of God",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "09:00"
  ],
  "notes": [
-  "No Confession before Mass.",
-  "Confession is not available on public holidays after the 9am Mass.",
-  "Adoration Room is closed on public holidays."
+  "On public holidays the Adoration Room, parish office and gates are closed; the gates close after the 9am Mass."
  ],
  "info": {
-  "adoration": "Adoration Room: Mon-Sun 7am-11pm. Closed on Public Holidays.",
-  "confession": "Contact Parish Office to make an appointment."
+  "adoration": "Adoration Room open Mon-Sun 7am-11pm; closed on public holidays.",
+  "confession": "Fridays 4pm-6pm and Saturdays 10am-12pm. Contact the Parish Office to make an appointment. There is currently no Confession before Mass.",
+  "office_hours": "Mon-Fri 9.30am-6.30pm; Sat-Sun 8.30am-1pm; closed on public holidays.",
+  "good_to_know": [
+   "Main gate and back gate open Mon-Sun 5am-11pm; both close on public holidays after the 9am Mass.",
+   "Parish library open Sundays 8am-1pm and 4pm-5.30pm."
+  ]
  },
  "events": [
   {
-   "date": "2027-01-08",
-   "time": "",
-   "title": "Eternal Rest: The Art of Dying Well",
-   "text": "Join LiFE Ministry for four sessions on Eternal Rest: The Art of Dying Well. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
+   "date": "2027-01-04",
+   "time": "20:00",
+   "title": "Intercessory Prayer",
+   "text": "Pray together in the presence of the Blessed Sacrament at the Mount Tabor Adoration Room. Submit prayer requests at www.sfxchurch.sg/intercessory-prayer; all requests are kept confidential."
   },
   {
-   "date": "2027-01-15",
-   "time": "",
+   "date": "2027-01-08",
+   "time": "20:00",
    "title": "Eternal Rest: The Art of Dying Well",
-   "text": "Join LiFE Ministry for four sessions on Eternal Rest: The Art of Dying Well. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
+   "text": "Four sessions with LiFE Ministry on Fridays 8, 15, 22 and 29 Jan, 8pm-10pm, in JPII Hall. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
+  },
+  {
+   "date": "2027-01-10",
+   "time": "09:00",
+   "title": "The Genesis of Jesus in the Gospel of Matthew",
+   "text": "Bible study by the Biblical Apostolate Team, 9am-10.30am in the Jeremiah Room, Parish Centre Level 2. Reads Matthew 1-2 against Genesis, Isaiah and 2 Samuel."
+  },
+  {
+   "date": "2027-01-18",
+   "time": "20:00",
+   "title": "Week of Prayer for Christian Unity: Tamil Methodist Church",
+   "text": "English and Tamil service, 8pm-9pm at 8 Short Street, S188214. Open to all, no registration required."
+  },
+  {
+   "date": "2027-01-19",
+   "time": "17:00",
+   "title": "Week of Prayer for Christian Unity: Trinity Theological College",
+   "text": "With the Catholic Theological Institute of Singapore, 5pm-6pm at 490 Upper Bukit Timah Road, S678093. Open to all, no registration required."
   },
   {
    "date": "2027-01-22",
-   "time": "",
-   "title": "Eternal Rest: The Art of Dying Well",
-   "text": "Join LiFE Ministry for four sessions on Eternal Rest: The Art of Dying Well. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
+   "time": "20:00",
+   "title": "Week of Prayer for Christian Unity: Mar Thoma Syrian Church",
+   "text": "Prayer service 8pm-9pm at 29 Jalan Keli, S577933. Open to all, no registration required."
   },
   {
-   "date": "2027-01-29",
-   "time": "",
-   "title": "Eternal Rest: The Art of Dying Well",
-   "text": "Join LiFE Ministry for four sessions on Eternal Rest: The Art of Dying Well. Enquiries: Raymond (9752 9723) or Ignatius (9664 2127)."
+   "date": "2027-01-23",
+   "time": "15:00",
+   "title": "Week of Prayer for Christian Unity: Lutheran Church of Our Redeemer",
+   "text": "Mandarin service, 3pm-4pm at 30 Duke's Road, S268912. Open to all, no registration required."
+  },
+  {
+   "date": "2027-01-24",
+   "time": "14:00",
+   "title": "Week of Prayer for Christian Unity: The Bible Society of Singapore",
+   "text": "Prayer service 2pm-3pm at The Bible House, 7 Armenian Street, S179932. Open to all, no registration required."
+  },
+  {
+   "date": "2027-01-25",
+   "time": "20:00",
+   "title": "Week of Prayer for Christian Unity: Church of Our Lady of Perpetual Succour",
+   "text": "Prayer service 8pm-9pm at 31 Siglap Hill, S456085. Open to all, no registration required."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612261226_Bulletin_2026_12_27.pdf?alt=media&token=6ba87518-0575-40cc-b13e-07643ab983b4",
-  "date": "2026-12-26"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F22%2Fpublic%2Fpdf%2F2612311157_Bulletin_2027_01_03.pdf?alt=media&token=f630b0e4-83aa-4896-90c0-3b415b9e82b3",
+  "date": "2026-12-31"
  },
  "disputes": [],
  "vs_mycatholic": {

@@ -2,9 +2,9 @@
  "id": 3,
  "name": "Church of Christ the King",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612240954_CTK_LEAVEN%20%2027%20Dec%20Final.pdf?alt=media&token=4a63bec3-d78e-4d84-8ce3-8af434588f3c"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612311143_CTK_LEAVEN%20%203%20Jan%20Final.pdf?alt=media&token=6f06caeb-0ce7-481a-8b5a-bdedf80b2034"
  ],
- "fetched_at": "2026-12-24T12:32+08:00",
+ "fetched_at": "2026-12-31T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -205,49 +205,31 @@
  ],
  "dated": [
   {
-   "type": "Devotion",
-   "date": "2026-12-27",
-   "time": "13:00",
+   "type": "Mass",
+   "date": "2027-02-06",
+   "time": "07:00",
    "language": "English",
-   "location": "CTK Canteen",
-   "title": "Devotion to St Peregrine",
+   "location": "",
+   "title": "Chinese New Year Day Mass",
    "action": "add"
   },
   {
    "type": "Mass",
-   "date": "2026-12-31",
-   "time": "18:00",
-   "language": "English",
+   "date": "2027-02-06",
+   "time": "08:30",
+   "language": "Mandarin",
    "location": "",
-   "title": "Vigil Mass for the Solemnity of Mary, the Holy Mother of God",
+   "title": "Chinese New Year Day Mass (Mandarin)",
    "action": "add"
   },
   {
    "type": "Mass",
-   "date": "2027-01-01",
-   "time": "07:30",
+   "date": "2027-02-06",
+   "time": "10:00",
    "language": "English",
    "location": "",
-   "title": "Solemnity of Mary, the Holy Mother of God",
+   "title": "Chinese New Year Day Mass",
    "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of Mary, the Holy Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "No 6pm Mass on New Year's Day",
-   "action": "cancel"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
@@ -257,42 +239,43 @@
  ],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room open Mon-Sun 7am-9.30pm; on public holidays 7am-12 noon.",
-  "confession": "Half an hour before all weekend Masses.",
+  "adoration": "Adoration Room open Mon-Sun 7am to 9.30pm; on public holidays 7am to 12 noon.",
+  "confession": "Available half an hour before all weekend Masses.",
   "devotions": [
-   "Sacred Heart Devotion: Fridays after the 6pm evening Mass, in the Main Church.",
-   "Nightly Rosary via Zoom: 8.30pm, except Tuesdays."
+   "Divine Mercy Devotion: Tuesdays 8pm in the Main Church",
+   "Sacred Heart Devotion: Fridays after the 6pm evening Mass in the Main Church"
   ],
-  "office_hours": "Mon-Fri 9am-6pm; Sat & Sun 9am-1pm; closed on public holidays. The Parish Office is closed on 31 December from 1pm and all day on 1 January 2027.",
-  "good_to_know": [
-   "Catholic Family Life pro-bono counselling is available face-to-face at CTK every Monday at 7.30pm and 8.45pm, or via Zoom Monday to Saturday; book at pbc.familylife.sg or call 6631 8963.",
-   "The canteen is closed on 27 December 2026 and reopens on 3 January 2027.",
-   "For anointing of the sick or a house blessing, contact the Parish Office on 6459 9958."
-  ]
+  "office_hours": "Mon-Fri 9am to 6pm; Sat & Sun 9am to 1pm; closed on public holidays."
  },
  "events": [
   {
    "date": "2027-01-03",
    "time": "11:30",
    "title": "Commissioning of Sacristans & Altar Servers",
-   "text": "Sacristans and altar servers will be commissioned at the 11.30am Mass. All are invited to pray for them as they dedicate themselves to serving God and the parish community."
+   "text": "Our sacristans and altar servers are commissioned at the 11.30am Mass. All are welcome to join in praying for them."
   },
   {
-   "date": "2027-01-26",
-   "time": "19:00",
-   "title": "Free Legal Consultation",
-   "text": "Free legal advice for low-income individuals, held on the last Tuesday of each month at 7pm. There is no session in December 2026; the clinic resumes in January 2027."
+   "date": "2027-01-10",
+   "time": "11:30",
+   "title": "Commissioning of Catechists",
+   "text": "Our catechists are commissioned at the 11.30am Mass. All are welcome to join in praying for them."
+  },
+  {
+   "date": "2027-02-09",
+   "time": "20:00",
+   "title": "Infant Baptism Preparation Session",
+   "text": "Preparation session at 8pm for the next infant baptism. Parents and godparents must attend. Registration closes 2 February 2027."
   },
   {
    "date": "2027-02-14",
    "time": "15:00",
    "title": "Infant Baptism",
-   "text": "Baptism day at 3pm. Registration closes 2 February 2027; the preparation session is on 9 February 2027 at 8pm, and parents and godparents must attend."
+   "text": "Infant baptism at 3pm. Registration closes 2 February 2027; enquire at the Parish Office."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612240954_CTK_LEAVEN%20%2027%20Dec%20Final.pdf?alt=media&token=4a63bec3-d78e-4d84-8ce3-8af434588f3c",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F3%2Fpublic%2Fpdf%2F2612311143_CTK_LEAVEN%20%203%20Jan%20Final.pdf?alt=media&token=6f06caeb-0ce7-481a-8b5a-bdedf80b2034",
+  "date": "2026-12-31"
  },
  "disputes": [],
  "vs_mycatholic": {

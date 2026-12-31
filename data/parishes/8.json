@@ -2,9 +2,9 @@
  "id": 8,
  "name": "Church of the Holy Trinity",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612241428_27.12.26_Feast%20of%20the%20Holy%20Family%20B%20A5.pdf?alt=media&token=c72ed078-f82c-462a-80a1-8c01260477c3"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311114_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=b74ee68f-8bb6-4c7f-8e76-b1a952a81ec4"
  ],
- "fetched_at": "2026-12-25T12:31+08:00",
+ "fetched_at": "2026-12-31T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -58,7 +58,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": "Rosary before Mass"
+   "note": "Rosary Prayer before Mass"
   },
   {
    "d": 0,
@@ -88,7 +88,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary before Mass"
+   "note": "Rosary Prayer before Mass"
   },
   {
    "d": 1,
@@ -128,7 +128,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary before Mass"
+   "note": "Rosary Prayer before Mass"
   },
   {
    "d": 2,
@@ -158,7 +158,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary before Mass"
+   "note": "Rosary Prayer before Mass"
   },
   {
    "d": 3,
@@ -188,7 +188,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary before Mass"
+   "note": "Rosary Prayer before Mass"
   },
   {
    "d": 4,
@@ -218,7 +218,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Chapel",
-   "note": "Rosary before Mass"
+   "note": "Rosary Prayer before Mass"
   },
   {
    "d": 5,
@@ -248,7 +248,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Main Church",
-   "note": "Rosary before Mass"
+   "note": "Rosary Prayer before Mass"
   },
   {
    "d": 6,
@@ -258,26 +258,62 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Anticipated Sunday Mass"
+   "note": ""
   }
  ],
  "dated": [
   {
    "type": "Mass",
-   "date": "2026-12-31",
-   "time": "18:00",
+   "date": "2027-01-09",
+   "time": "19:30",
    "language": "English",
-   "location": "Chapel",
-   "title": "Mass of the Day, Octave of Christmas",
+   "location": "",
+   "title": "Neocatechumenal Way Eucharist",
    "action": "add"
   },
   {
    "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:00",
+   "date": "2027-01-23",
+   "time": "10:30",
+   "language": "Tamil",
+   "location": "Chapel",
+   "title": "Pongal Mass",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2027-01-05",
+   "time": "20:00",
    "language": "English",
-   "location": "Main Church",
-   "title": "Solemnity of Mary, the Mother of God (public holiday Mass)",
+   "location": "",
+   "title": "Christian Meditation",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2027-01-06",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Neocatechumenal Way Word Celebration",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2027-01-07",
+   "time": "20:00",
+   "language": "English",
+   "location": "",
+   "title": "Lector Breaking of the Word",
+   "action": "add"
+  },
+  {
+   "type": "Devotion",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "language": "English",
+   "location": "",
+   "title": "Divine Mercy",
    "action": "add"
   }
  ],
@@ -285,55 +321,85 @@
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [
-  "Divine Mercy Devotion is on a December break and resumes 8 January 2027.",
-  "Christian Meditation is on a December break and resumes 5 January 2027."
- ],
- "info": {
-  "devotions": [
-   "Rosary Prayer before Mass: Weekdays 5.25pm at the Chapel; Weekends 4.55pm at the Main Church",
-   "Prayer for Priests: Tuesdays 4.50pm at the Chapel"
-  ],
-  "office_hours": "Monday-Friday 9am-6pm; Saturday and Sunday 9am-1pm; closed on public holidays. On 31 December 2026 the office is open 9am-12pm.",
-  "good_to_know": [
-   "Wedding bookings must be made at least 1 year in advance; enquire at the Parish Office."
-  ]
- },
+ "notes": [],
+ "info": {},
  "events": [
+  {
+   "date": "2027-01-04",
+   "time": "19:45",
+   "title": "RCIA Mandarin",
+   "text": "Until 21:30."
+  },
+  {
+   "date": "2027-01-05",
+   "time": "19:00",
+   "title": "Legion of Mary (Mandarin)",
+   "text": "Until 21:30."
+  },
+  {
+   "date": "2027-01-06",
+   "time": "09:00",
+   "title": "Church Cleaning by Willing Hands",
+   "text": "From 09:00 onwards."
+  },
+  {
+   "date": "2027-01-06",
+   "time": "10:00",
+   "title": "JOY Ministry, for the Elderly",
+   "text": "Until 12:00."
+  },
+  {
+   "date": "2027-01-07",
+   "time": "10:00",
+   "title": "Legion of Mary",
+   "text": "Until 12:00."
+  },
+  {
+   "date": "2027-01-07",
+   "time": "20:00",
+   "title": "Legion of Mary",
+   "text": "Until 21:30."
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
+   "title": "Legion of Mary (Mandarin)",
+   "text": "Until 21:00."
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:30",
+   "title": "Legion of Mary",
+   "text": "Until 21:30."
+  },
+  {
+   "date": "2027-01-09",
+   "time": "08:00",
+   "title": "Church Cleaning by Willing Hands",
+   "text": "From 08:00 onwards."
+  },
+  {
+   "date": "2027-01-09",
+   "time": "15:00",
+   "title": "Legion of Mary",
+   "text": "Until 17:00."
+  },
   {
    "date": "2027-01-13",
    "time": "20:00",
    "title": "Faith Formation Session on the Liturgy",
-   "text": "Parish Hall, 8-9pm, led by Fr Kenson Koh. Sign up at https://forms.gle/TPNQ65SEg1YD2ksY8."
-  },
-  {
-   "date": "2027-01-17",
-   "time": "",
-   "title": "L1 Catechism 2027 Registration",
-   "text": "Catechists assist with registration at the Foyer area; register online under the 'Catechesis' tab of your mycatholic.sg account."
-  },
-  {
-   "date": "2027-01-24",
-   "time": "",
-   "title": "L1 Catechism 2027 Registration",
-   "text": "Catechists assist with registration at the Foyer area; register online under the 'Catechesis' tab of your mycatholic.sg account."
+   "text": "By Father Kenson Koh. Venue: Parish Hall. Until 21:00."
   },
   {
    "date": "2027-01-27",
    "time": "20:00",
    "title": "Faith Formation Session on the Liturgy",
-   "text": "Parish Hall, 8-9pm, led by Fr Kenson Koh. Sign up at https://forms.gle/TPNQ65SEg1YD2ksY8."
-  },
-  {
-   "date": "2027-02-24",
-   "time": "20:00",
-   "title": "Faith Formation Session on the Liturgy",
-   "text": "Parish Hall, 8-9pm, led by Fr Kenson Koh. Sign up at https://forms.gle/TPNQ65SEg1YD2ksY8."
+   "text": "By Father Kenson Koh. Venue: Parish Hall. Until 21:00."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612241428_27.12.26_Feast%20of%20the%20Holy%20Family%20B%20A5.pdf?alt=media&token=c72ed078-f82c-462a-80a1-8c01260477c3",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311114_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=b74ee68f-8bb6-4c7f-8e76-b1a952a81ec4",
+  "date": "2026-12-31"
  },
  "disputes": [],
  "vs_mycatholic": {

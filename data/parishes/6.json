@@ -2,9 +2,9 @@
  "id": 6,
  "name": "Church of the Holy Family",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612231920_Holy_Family%20Of%20Jesus%2C%20Mary%20%26%20Joseph.pdf?alt=media&token=740304e8-49a5-45f1-b6ad-44b13224c7d2"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612311120_The_Epiphany%20Of%20The%20Lord.pdf?alt=media&token=496bb30e-9371-48a2-b2a3-8b8b876e0acc"
  ],
- "fetched_at": "2026-12-24T12:32+08:00",
+ "fetched_at": "2026-12-31T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -12,10 +12,30 @@
  "rules": [
   {
    "d": 0,
+   "t": "07:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
    "t": "07:30",
    "weeks": [],
    "except": [],
    "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
+   "t": "09:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -32,10 +52,30 @@
   },
   {
    "d": 0,
+   "t": "11:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
    "t": "11:30",
    "weeks": [],
    "except": [],
    "type": "Mass",
+   "lang": "English",
+   "loc": "",
+   "note": ""
+  },
+  {
+   "d": 0,
+   "t": "17:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
    "lang": "English",
    "loc": "",
    "note": ""
@@ -98,7 +138,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Divine Mercy Devotion"
+   "note": ""
   },
   {
    "d": 3,
@@ -170,7 +210,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "",
-   "note": "First Friday Adoration"
+   "note": ""
   },
   {
    "d": 6,
@@ -190,7 +230,17 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Novena Devotion"
+   "note": ""
+  },
+  {
+   "d": 6,
+   "t": "17:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": ""
   },
   {
    "d": 6,
@@ -200,7 +250,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Sunset Mass"
+   "note": ""
+  },
+  {
+   "d": 6,
+   "t": "19:00",
+   "weeks": [],
+   "except": [],
+   "type": "Confession",
+   "lang": "English",
+   "loc": "",
+   "note": ""
   },
   {
    "d": 6,
@@ -215,111 +275,21 @@
  ],
  "dated": [
   {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "20:20",
+   "type": "Devotion",
+   "date": "2027-01-02",
+   "time": "15:45",
    "language": "English",
-   "location": "",
-   "title": "Christmas Carolling",
+   "location": "Grotto",
+   "title": "Monthly Rosary Prayer at the Grotto",
    "action": "add"
   },
   {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:00",
+   "type": "Devotion",
+   "date": "2027-01-08",
+   "time": "20:00",
    "language": "English",
-   "location": "",
-   "title": "Christmas Eve Mass",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "23:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Carolling",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-25",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Carolling",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "09:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-25",
-   "time": "11:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Carolling",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "11:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-25",
-   "time": "13:40",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Carolling",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "14:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Day Mass (Mandarin)",
-   "action": "add"
-  },
-  {
-   "type": "Other",
-   "date": "2026-12-25",
-   "time": "17:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Carolling",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "17:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:30",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Day Mass",
+   "location": "Adoration Room",
+   "title": "Intercessory Prayer Session",
    "action": "add"
   },
   {
@@ -328,7 +298,7 @@
    "time": "17:45",
    "language": "English",
    "location": "Main Church",
-   "title": "Rosary (Cancer Support Group)",
+   "title": "Cancer Support Group: Rosary",
    "action": "add"
   },
   {
@@ -337,7 +307,16 @@
    "time": "18:30",
    "language": "English",
    "location": "Main Church",
-   "title": "Cancer Support Group Mass",
+   "title": "Cancer Support Group: Mass",
+   "action": "add"
+  },
+  {
+   "type": "Adoration",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "language": "English",
+   "location": "Main Church",
+   "title": "Evening of Eucharistic & Healing",
    "action": "add"
   }
  ],
@@ -347,85 +326,87 @@
  ],
  "notes": [],
  "info": {
-  "adoration": "Adoration Room open daily, 6am–10.30pm.",
-  "confession": "30 minutes before all weekend Masses.",
-  "devotions": [
-   "Divine Mercy Devotion: Tuesdays 7pm",
-   "Novena Devotion: Saturdays 4.30pm",
-   "First Friday Adoration: Fridays 7pm"
-  ],
-  "office_hours": "Weekdays 9am–1pm, 2–8pm; Saturdays 9am–1pm, 2–5pm; Sundays 8.30am–1pm.",
-  "good_to_know": [
-   "Columbarium open daily 6am–10pm; lift hours daily 9am–7pm, public holidays 8.30am–12 noon.",
-   "For Last Rites or urgent care for the seriously ill, call 6344 0046 to reach the priest on duty.",
-   "Katong Catholic Shop: Tues–Fri 12 noon–6.30pm, Sat–Sun 8.30am–5.30pm; closed Mondays and public holidays."
-  ]
+  "adoration": "Adoration Room: Daily, 6am–10.30pm.",
+  "confession": "Confession: 30 minutes before all weekend Masses.",
+  "office_hours": "Weekdays: 9am–1pm, 2–8pm; Saturdays: 9am–1pm, 2–5pm; Sundays: 8.30am–1pm"
  },
  "events": [
   {
    "date": "2027-01-06",
    "time": "20:00",
    "title": "Opening the Word of Life",
-   "text": "Reading and reflection on the coming Sunday's Eucharistic readings (Baptism of the Lord, Year B). 8–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall; all welcome."
-  },
-  {
-   "date": "2027-01-08",
-   "time": "20:00",
-   "title": "Intercessory Prayer Session",
-   "text": "8–9.30pm in the Adoration Room. Come to worship, give thanks and pray for all needs; petitions and thanksgivings can be posted via the QR code."
+   "text": "Reading & Reflection on the Sunday's Eucharistic Readings – Baptism of the Lord Year B; 8.00pm–9.30pm, Pastoral Centre Level 1 Multi-Purpose Hall."
   },
   {
    "date": "2027-01-11",
    "time": "09:30",
-   "title": "Faith Alive in 2027 – Part 1 (morning)",
-   "text": "Video programme 'Knowing God's Help' by David Payne, 9.30–10.45am at Church Level 4 Function Hall Dome. All are welcome."
+   "title": "Faith Alive in 2027 – Part 1: Knowing God’s Help",
+   "text": "9.30am–10.45am, Church Level 4 Function Hall Dome."
   },
   {
    "date": "2027-01-13",
    "time": "20:00",
-   "title": "Faith Alive in 2027 – Part 1 (evening)",
-   "text": "Video programme 'Knowing God's Help' by David Payne, 8–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall. All are welcome."
-  },
-  {
-   "date": "2027-01-15",
-   "time": "17:45",
-   "title": "Cancer Support Group",
-   "text": "Rosary at 5.45pm followed by Mass at 6.30pm in the Main Church. Cancer patients, survivors, caregivers, families and friends are welcome."
+   "title": "Faith Alive in 2027 – Part 1: Knowing God’s Help",
+   "text": "8.00pm–9.30pm, Pastoral Centre Level 1 Multi-Purpose Hall."
   },
   {
    "date": "2027-01-20",
    "time": "20:00",
    "title": "Opening the Word of Life",
-   "text": "Reading and reflection on the coming Sunday's Eucharistic readings (3rd Sunday in Ordinary Time, Year B). 8–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall."
+   "text": "Readings for the 3rd Sunday in Ordinary Time Year B; 8.00pm–9.30pm, Pastoral Centre Level 1 Multi-Purpose Hall."
   },
   {
    "date": "2027-01-24",
    "time": "",
-   "title": "Infant Baptism Preparation (January 2027)",
-   "text": "Preparation on 24 Jan and Baptism on 31 Jan. Apply by 10 Jan at holyfamily.org.sg/infant-baptism."
+   "title": "Infant Baptism Preparation",
+   "text": "Apply by 10 Jan at w.holyfamily.org.sg/infant-baptism."
   },
   {
    "date": "2027-01-25",
    "time": "09:30",
-   "title": "Faith Alive in 2027 – Part 2 (morning)",
-   "text": "Video programme 'The Eucharist Makes Us Holy' by Cardinal Raniero Cantalamessa, 9.30–10.45am at Church Level 4 Function Hall Dome."
+   "title": "Faith Alive in 2027 – Part 2: The Eucharist Makes Us Holy",
+   "text": "9.30am–10.45am, Church Level 4 Function Hall Dome."
+  },
+  {
+   "date": "2027-01-26",
+   "time": "19:45",
+   "title": "Mysteries of the Rosary – Sorrowful Mysteries",
+   "text": "7-part series, 7.45pm–9.30pm (Potluck fellowship from 7pm), Pastoral Centre Level 3 – St. Ephrem room."
   },
   {
    "date": "2027-01-27",
    "time": "20:00",
-   "title": "Faith Alive in 2027 – Part 2 (evening)",
-   "text": "Video programme 'The Eucharist Makes Us Holy' by Cardinal Raniero Cantalamessa, 8–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall."
+   "title": "Faith Alive in 2027 – Part 2: The Eucharist Makes Us Holy",
+   "text": "8.00pm–9.30pm, Pastoral Centre Level 1 Multi-Purpose Hall."
   },
   {
-   "date": "2027-02-25",
-   "time": "20:00",
-   "title": "Opening the Word of Life",
-   "text": "Reading and reflection on the coming Sunday's Eucharistic readings (3rd Sunday in Lent, Year B). 8–9.30pm at Pastoral Centre Level 1 Multi-Purpose Hall."
+   "date": "2027-01-31",
+   "time": "",
+   "title": "Infant Baptism",
+   "text": ""
+  },
+  {
+   "date": "2027-02-02",
+   "time": "19:45",
+   "title": "Mysteries of the Rosary – Sorrowful Mysteries",
+   "text": "7-part series, 7.45pm–9.30pm (Potluck fellowship from 7pm), Pastoral Centre Level 3 – St. Ephrem room."
+  },
+  {
+   "date": "2027-02-16",
+   "time": "19:45",
+   "title": "Mysteries of the Rosary – Sorrowful Mysteries",
+   "text": "7-part series, 7.45pm–9.30pm (Potluck fellowship from 7pm), Pastoral Centre Level 3 – St. Ephrem room."
+  },
+  {
+   "date": "2027-02-23",
+   "time": "19:45",
+   "title": "Mysteries of the Rosary – Sorrowful Mysteries",
+   "text": "7-part series, 7.45pm–9.30pm (Potluck fellowship from 7pm), Pastoral Centre Level 3 – St. Ephrem room."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612231920_Holy_Family%20Of%20Jesus%2C%20Mary%20%26%20Joseph.pdf?alt=media&token=740304e8-49a5-45f1-b6ad-44b13224c7d2",
-  "date": "2026-12-23"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F6%2Fpublic%2Fpdf%2F2612311120_The_Epiphany%20Of%20The%20Lord.pdf?alt=media&token=496bb30e-9371-48a2-b2a3-8b8b876e0acc",
+  "date": "2026-12-31"
  },
  "disputes": [],
  "vs_mycatholic": {

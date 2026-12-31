@@ -2,14 +2,24 @@
  "id": 32,
  "name": "Church of the Transfiguration",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612301156_27_Dec%202026%20(2).pdf?alt=media&token=cb029b5c-20d7-4de5-936f-af2c3a50d8b0"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612301350_03_Jan%202027.pdf?alt=media&token=98a53c90-e64e-487a-9551-260802ded13a"
  ],
- "fetched_at": "2026-12-30T12:33+08:00",
+ "fetched_at": "2026-12-31T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
  ],
  "rules": [
+  {
+   "d": 0,
+   "t": "07:50",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before Mass"
+  },
   {
    "d": 0,
    "t": "08:00",
@@ -18,7 +28,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "L2 Confessionals",
-   "note": "When priest is available"
+   "note": "30 minutes before Mass, when a priest is available"
   },
   {
    "d": 0,
@@ -28,7 +38,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekend Mass"
+  },
+  {
+   "d": 0,
+   "t": "10:20",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before Mass"
   },
   {
    "d": 0,
@@ -38,7 +58,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "L2 Confessionals",
-   "note": "When priest is available"
+   "note": "30 minutes before Mass, when a priest is available"
   },
   {
    "d": 0,
@@ -48,7 +68,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekend Mass"
+  },
+  {
+   "d": 0,
+   "t": "16:20",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before Mass"
   },
   {
    "d": 0,
@@ -58,7 +88,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "L2 Confessionals",
-   "note": "When priest is available"
+   "note": "30 minutes before Mass, when a priest is available"
   },
   {
    "d": 0,
@@ -68,7 +98,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekend Mass"
   },
   {
    "d": 1,
@@ -78,7 +108,27 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday morning Mass"
+  },
+  {
+   "d": 1,
+   "t": "15:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "L3 Room 3.4",
+   "note": "St Therese Intercessory Prayer"
+  },
+  {
+   "d": 1,
+   "t": "17:50",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before evening Mass"
   },
   {
    "d": 1,
@@ -88,7 +138,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday evening Mass"
   },
   {
    "d": 2,
@@ -98,7 +148,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday morning Mass"
+  },
+  {
+   "d": 2,
+   "t": "17:50",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before evening Mass"
   },
   {
    "d": 2,
@@ -108,7 +168,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday evening Mass"
+  },
+  {
+   "d": 2,
+   "t": "20:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Adoration Room",
+   "note": "Intercessory Prayer"
   },
   {
    "d": 3,
@@ -118,7 +188,27 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday morning Mass"
+  },
+  {
+   "d": 3,
+   "t": "15:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "L3 Room 3.4",
+   "note": "St Therese Intercessory Prayer"
+  },
+  {
+   "d": 3,
+   "t": "17:50",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before evening Mass"
   },
   {
    "d": 3,
@@ -128,7 +218,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday evening Mass"
   },
   {
    "d": 4,
@@ -138,7 +228,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday morning Mass"
+  },
+  {
+   "d": 4,
+   "t": "17:50",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before evening Mass"
   },
   {
    "d": 4,
@@ -148,7 +248,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday evening Mass"
+  },
+  {
+   "d": 4,
+   "t": "20:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "L3 Auditorium",
+   "note": "Divine Mercy Devotion"
   },
   {
    "d": 4,
@@ -170,7 +280,27 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday morning Mass"
+  },
+  {
+   "d": 5,
+   "t": "15:00",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "L3 Room 3.4",
+   "note": "St Therese Intercessory Prayer"
+  },
+  {
+   "d": 5,
+   "t": "17:50",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before evening Mass"
   },
   {
    "d": 5,
@@ -180,7 +310,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekday evening Mass"
   },
   {
    "d": 5,
@@ -212,7 +342,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Saturday morning Mass"
+  },
+  {
+   "d": 6,
+   "t": "15:20",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Rosary, 40 minutes before Mass"
   },
   {
    "d": 6,
@@ -222,7 +362,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "L2 Confessionals",
-   "note": "When priest is available"
+   "note": "30 minutes before Mass, when a priest is available"
   },
   {
    "d": 6,
@@ -232,7 +372,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": ""
+   "note": "Weekend Mass"
   }
  ],
  "dated": [],
@@ -240,15 +380,27 @@
  "public_holiday_masses": [
   "08:30"
  ],
- "notes": [
-  "Confession is subject to priest availability."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Adoration Room: Weekday 07:00–22:00; Weekend 07:00–20:00; Public holiday 09:00–17:00; closed Mondays 09:00–14:00 for cleaning (1st Mondays 09:00–16:00)."
+  "adoration": "Adoration Room: weekdays 7am-10pm, weekends 7am-8pm, public holidays 9am-5pm. Closed on Mondays 9am-2pm for cleaning (1st Mondays 9am-4pm).",
+  "confession": "30 minutes before all weekend Masses, at the L2 confessionals, when a priest is available.",
+  "devotions": [
+   "Divine Mercy Devotion: Thursdays 8pm, L3 Auditorium",
+   "Eucharistic Healing Session: 1st Thursdays 8pm, Church Hall",
+   "Holy Hour with Reparation: 1st Fridays 8pm, Church Hall",
+   "Chinese Prayer Group: Fridays 8pm, L4 Room 4.2",
+   "Intercessory Prayer: Tuesdays 8pm, Adoration Room",
+   "St Therese Intercessory Prayer: Mondays, Wednesdays and Fridays 3pm, L3 Room 3.4"
+  ],
+  "office_hours": "Weekdays 9am-7pm (lunch break 12pm-1pm); Saturdays 9am-4pm (lunch break 12pm-1pm); Sundays 9am-12pm.",
+  "good_to_know": [
+   "The church is at 51 Punggol Central, Singapore 828725.",
+   "Parish office: 6341 9718, secretary@transfiguration.sg."
+  ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612301156_27_Dec%202026%20(2).pdf?alt=media&token=cb029b5c-20d7-4de5-936f-af2c3a50d8b0",
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F32%2Fpublic%2Fpdf%2F2612301350_03_Jan%202027.pdf?alt=media&token=98a53c90-e64e-487a-9551-260802ded13a",
   "date": "2026-12-30"
  },
  "disputes": [],
