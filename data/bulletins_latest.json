@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2027-01-01T12:31+08:00",
+ "fetchedAt": "2027-01-01T21:01+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -32,9 +32,9 @@
   },
   "5": {
    "from": "myCatholicSG",
-   "title": "The Holy Family",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612240707_English_Bulletin%2027%20Dec.pdf?alt=media&token=3c8b0d0d-ccaf-492a-a79e-df741361ae05",
+   "title": "The Epiphany of the Lord",
+   "date": "2027-01-01",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2701011331_English_Bulletin%203%20Jan.pdf?alt=media&token=94d2162f-fb67-45d1-957a-50f9bc7aef5c",
    "page": "https://mycatholic.sg/bulletin/holycross"
   },
   "6": {
@@ -188,8 +188,8 @@
   "27": {
    "from": "website",
    "title": "",
-   "date": "2026-12-27",
-   "url": "https://sh1.sendinblue.com/mk/sc/5FjRlAnwyN3br45vvIZ3J8pVw15HwKq1WoQZ366wNhagtIbEX00KChnEQholLIcFbU907q1dhwJFnxgTFRwKNm2qKs-rMJ0?t=1798255745312",
+   "date": "2027-01-03",
+   "url": "https://sh1.sendinblue.com/mk/sc/Cl0hdWm3uy9PMas6tVZeRDqeWxAjnUxc7zGUpNrn_3C_qP2dHqbj_qhPFJY5DY9IrR6vGU5kPCrTUqJVcYtehZTfwllJkUo?t=1798801687397",
    "page": "https://stmichael.catholic.sg/bulletins/"
   },
   "28": {

@@ -2,9 +2,9 @@
  "id": 27,
  "name": "Church of St Michael",
  "source_urls": [
-  "https://sh1.sendinblue.com/mk/sc/5FjRlAnwyN3br45vvIZ3J8pVw15HwKq1WoQZ366wNhagtIbEX00KChnEQholLIcFbU907q1dhwJFnxgTFRwKNm2qKs-rMJ0?t=1798255745312"
+  "https://sh1.sendinblue.com/mk/sc/Cl0hdWm3uy9PMas6tVZeRDqeWxAjnUxc7zGUpNrn_3C_qP2dHqbj_qhPFJY5DY9IrR6vGU5kPCrTUqJVcYtehZTfwllJkUo?t=1798801687397"
  ],
- "fetched_at": "2026-12-26T12:31+08:00",
+ "fetched_at": "2027-01-01T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -211,117 +211,74 @@
    "note": "Anticipatory Mass for Sunday"
   }
  ],
- "dated": [
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "language": "English",
-   "location": "",
-   "title": "Thanksgiving Eucharistic Celebration",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "07:30",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of Mary, Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:30",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of Mary, Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "06:30",
-   "language": "English",
-   "location": "",
-   "title": "No 6.30am Mass on the Solemnity of Mary, Mother of God",
-   "action": "cancel"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "No 6pm Mass on the Solemnity of Mary, Mother of God",
-   "action": "cancel"
-  },
-  {
-   "type": "Adoration",
-   "date": "2027-01-08",
-   "time": "19:00",
-   "language": "English",
-   "location": "Worship Hall",
-   "title": "Holy Hour",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "07:30"
  ],
  "notes": [
-  "Weekday Masses follow a different schedule on public holidays.",
-  "Public holidays that fall on a Sunday are observed on the following Monday."
+  "On public holidays, only the 7.30am weekday Mass is celebrated.",
+  "When a public holiday falls on a Sunday, it is observed on the following Monday."
  ],
  "info": {
-  "confession": "30 minutes before the weekend Masses: Saturdays 5pm; Sundays 9am, 11am and 5pm.",
+  "confession": "30 minutes before the weekend Masses: Saturday 5pm; Sunday 9am, 11am and 5pm.",
   "good_to_know": [
    "Church of St Michael, 17 St Michael's Road, Singapore 327976; tel 6291 9272."
   ]
  },
  "events": [
   {
-   "date": "2026-12-28",
-   "time": "09:30",
-   "title": "Christmas Fiesta for Seniors",
-   "text": "9.30am to 1pm. All seniors are invited for a morning of fun, friendship and festive cheer. Register at https://tinyurl.com/CSMChristmasGathering."
-  },
-  {
    "date": "2027-01-07",
    "time": "20:00",
    "title": "RCIA: The Common Prayer and the Holy Rosary",
-   "text": "8pm at St Michael's Room in CSM. Open to any Catholic who wants to rediscover the faith; just drop by."
+   "text": "RCIA session in the St Michael Room, open to anyone who missed out on catechism or wants to know more about the faith. Topic: the common prayer and the Holy Rosary."
   },
   {
    "date": "2027-01-14",
    "time": "20:00",
    "title": "RCIA: Devotions and Sacramentals",
-   "text": "8pm at St Michael's Room in CSM. Open to any Catholic who wants to rediscover the faith; just drop by."
+   "text": "RCIA session in the St Michael Room. Topic: devotions and sacramentals. All are welcome."
+  },
+  {
+   "date": "2027-01-16",
+   "time": "",
+   "title": "Praise & Worship",
+   "text": "Gathering in the Worship Hall to sing, pray and worship together. All are welcome."
   },
   {
    "date": "2027-01-21",
    "time": "20:00",
    "title": "RCIA: The Last Things",
-   "text": "8pm at St Michael's Room in CSM. Open to any Catholic who wants to rediscover the faith; just drop by."
+   "text": "RCIA session in the St Michael Room. Topic: the last things. All are welcome."
+  },
+  {
+   "date": "2027-01-24",
+   "time": "15:30",
+   "title": "Lectio Divina Workshop",
+   "text": "Lectors Ministry workshop on praying with Scripture: how to read, reflect, respond and rest in God's Word. Register at https://tinyurl.com/CSMLectioDivina."
   },
   {
    "date": "2027-01-28",
    "time": "20:00",
    "title": "RCIA: Culture and Faith",
-   "text": "8pm at St Michael's Room in CSM. Open to any Catholic who wants to rediscover the faith; just drop by."
+   "text": "RCIA session in the St Michael Room. Topic: culture and faith. All are welcome."
   },
   {
    "date": "2027-02-27",
    "time": "10:00",
    "title": "Called & Gifted Workshop",
-   "text": "27 Feb and 6 Mar 2027, 10am-3pm, and 13 Mar 2027, 10am-12pm, at MPR1, Level 3, Agape Village, 7A Lor 8 Toa Payoh. Fee $220 including GST and lunch for sessions 1 and 2. Email enquiry.clc@catholic.org.sg to register."
+   "text": "Charism discernment workshop at MPR1, Level 3, Agape Village, 7A Lor 8 Toa Payoh: 27 Feb and 6 Mar 2027, 10am-3pm, and 13 Mar 2027, 10am-12pm. Fee $220 including lunch for the first two sessions. Email enquiry.clc@catholic.org.sg to register."
+  },
+  {
+   "date": "2027-05-30",
+   "time": "",
+   "title": "Catholic Tour of Africa",
+   "text": "Pilgrimage to Zambia, Zimbabwe, Botswana and Kenya, 30 May to 11 June 2027, led by Fr Cary Chan. Contact Mary at 9069 3523 or Flo at 9338 6963, mail@agapepilgrim.com."
   }
  ],
  "bulletin": {
-  "url": "https://sh1.sendinblue.com/mk/sc/5FjRlAnwyN3br45vvIZ3J8pVw15HwKq1WoQZ366wNhagtIbEX00KChnEQholLIcFbU907q1dhwJFnxgTFRwKNm2qKs-rMJ0?t=1798255745312",
-  "date": "2026-12-27"
+  "url": "https://sh1.sendinblue.com/mk/sc/Cl0hdWm3uy9PMas6tVZeRDqeWxAjnUxc7zGUpNrn_3C_qP2dHqbj_qhPFJY5DY9IrR6vGU5kPCrTUqJVcYtehZTfwllJkUo?t=1798801687397",
+  "date": "2027-01-03"
  },
  "disputes": [],
  "vs_mycatholic": {

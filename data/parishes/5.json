@@ -2,9 +2,9 @@
  "id": 5,
  "name": "Church of the Holy Cross",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612240707_English_Bulletin%2027%20Dec.pdf?alt=media&token=3c8b0d0d-ccaf-492a-a79e-df741361ae05"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2701011331_English_Bulletin%203%20Jan.pdf?alt=media&token=94d2162f-fb67-45d1-957a-50f9bc7aef5c"
  ],
- "fetched_at": "2026-12-24T12:32+08:00",
+ "fetched_at": "2027-01-01T21:02+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -55,10 +55,10 @@
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 1,
@@ -78,7 +78,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 1,
@@ -88,17 +88,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 2,
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 2,
@@ -118,7 +118,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 2,
@@ -128,17 +128,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 3,
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 3,
@@ -158,7 +158,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 3,
@@ -168,17 +168,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 4,
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 4,
@@ -198,7 +198,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 4,
@@ -208,17 +208,17 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 5,
    "t": "06:15",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Lauds (Morning Prayer)"
+   "note": "Lauds"
   },
   {
    "d": 5,
@@ -238,7 +238,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Lunchtime Mass"
+   "note": ""
   },
   {
    "d": 5,
@@ -248,7 +248,7 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Evening Mass"
+   "note": ""
   },
   {
    "d": 5,
@@ -303,78 +303,65 @@
    "note": "Sunset Mass"
   }
  ],
- "dated": [
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "Thanksgiving Mass (New Year's Eve)",
-   "action": "add"
-  },
-  {
-   "type": "Adoration",
-   "date": "2027-01-08",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "Parish Holy Hour",
-   "action": "add"
-  }
- ],
- "no_weekday_mass_on_public_holidays": true,
+ "dated": [],
+ "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "07:30"
  ],
- "notes": [],
+ "notes": [
+  "The Sacrament of Reconciliation sessions are a 12-session course, not regular confession times.",
+  "The Parish Holy Hour on 8 Jan 2027 is in addition to the regular 1st Friday Holy Hour."
+ ],
  "info": {
-  "adoration": "Adoration Room open daily until 10pm. Holy Hour: 1st Friday of the month at 8pm.",
-  "devotions": [
-   "Novena Devotion: Saturdays 3.30pm"
-  ]
+  "adoration": "Adoration Room: Daily till 10pm."
  },
  "events": [
   {
-   "date": "2027-01-02",
+   "date": "2027-01-04",
    "time": "20:00",
-   "title": "Movie Night - Good Sam",
-   "text": "Auditorium. Free dinner at the canteen from 7pm; register at tinyurl.com/movie-night-2Jan."
+   "title": "Lumen Gentium Discovering the Church as the People of God",
+   "text": "Mondays • 8pm • 11 sessions. What does it mean to belong to the Church, and what part do we each play in her mission? Join Fr Terence Pereira to explore Lumen Gentium, a key document of the Second Vatican Council. Together, we will reflect on what it teaches us about the Church and our call to holin"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "20:00",
+   "title": "Sacrament of Reconciliation",
+   "text": "Wednesdays • 8pm • 12 sessions. What happens when we go to Confession, and how can we prepare for it? Join Fr Terence Pereira to explore how we can encounter God’s mercy in this sacrament and what it truly means to receive his forgiveness. Whether you go to Confession regularly, or have not been in "
   },
   {
    "date": "2027-01-07",
    "time": "19:30",
-   "title": "Faith Enrichment - RCIA: Confession and Anointing",
-   "text": "All Saints Hall, 7.30-9.30pm. All are welcome, no pre-registration needed."
+   "title": "Faith Enrichment - RCIA",
+   "text": "Thursdays • 7.30 - 9.30pm • All Saints Hall. You are invited to attend the sessions to enrich your faith. Pre-registration is NOT required. All are welcome! 07 Jan: Confession and Anointing. 14 Jan: Marriage and the Priesthood. 21 Jan: Social Justice."
   },
   {
-   "date": "2027-01-14",
-   "time": "19:30",
-   "title": "Faith Enrichment - RCIA: Marriage and the Priesthood",
-   "text": "All Saints Hall, 7.30-9.30pm. All are welcome, no pre-registration needed."
+   "date": "2027-01-16",
+   "time": "11:00",
+   "title": "Catechism Ministry Briefing for Parents",
+   "text": "Postponed to 16 Jan 2027. 11am - 12pm. Auditorium. Parents who missed the briefing held on 22 Nov are kindly requested to attend this briefing. Fr Terence Pereira will be giving the briefing to help parents understand the orientation for Catechism 2027. This briefing is for parents of: Children aged"
   },
   {
    "date": "2027-01-16",
    "time": "19:30",
    "title": "Sizzle & Sauce @ Holy Cross",
-   "text": "Church Foyer. BBQ fellowship; tickets $10 for adults, $5 for children under 12; register at tinyurl.com/BBQ-16Jan."
-  },
-  {
-   "date": "2027-01-21",
-   "time": "19:30",
-   "title": "Faith Enrichment - RCIA: Social Justice",
-   "text": "All Saints Hall, 7.30-9.30pm. All are welcome, no pre-registration needed."
+   "text": "Saturday • 16 January 2027 • 7.30pm • Church Foyer. We invite you to a time of fellowship with a BBQ. We hope that we will get to know one another more over a sizzling fun time and bond as a parish. Ticket details: Adults: SGD 10. Children (below 12 years): SGD 5. To register, please scan the QR cod"
   },
   {
    "date": "2027-01-29",
    "time": "20:00",
    "title": "Evening Discovery: Ask Our Priests Anything",
-   "text": "Auditorium. Open Q&A with the priests about the Catholic faith; register at tinyurl.com/AMA-Jan2027."
+   "text": "Friday • 29 Jan 2027 • 8pm • Auditorium. Bring the questions you've always wanted to ask! Join our priests for an open Q&A about the Catholic faith — why we do what we do at Mass, and what it means to live our faith day to day. Whether you'd like to ask a question or simply listen and learn, you're "
+  },
+  {
+   "date": "2027-02-14",
+   "time": "18:30",
+   "title": "CNY 14 Feb 2027",
+   "text": "Sunday • 14 Feb 2027 • 6.30pm • NUSS Kent Ridge Guild House. To register, please scan the QR code or use link: tinyurl.com/CNY14Feb2027. To find out more, please contact: Irene: 8113 6087, Alice: 8501 2959."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2612240707_English_Bulletin%2027%20Dec.pdf?alt=media&token=3c8b0d0d-ccaf-492a-a79e-df741361ae05",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2701011331_English_Bulletin%203%20Jan.pdf?alt=media&token=94d2162f-fb67-45d1-957a-50f9bc7aef5c",
+  "date": "2027-01-01"
  },
  "disputes": [],
  "vs_mycatholic": {
