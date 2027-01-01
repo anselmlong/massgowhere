@@ -2,9 +2,9 @@
  "id": 8,
  "name": "Church of the Holy Trinity",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311114_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=b74ee68f-8bb6-4c7f-8e76-b1a952a81ec4"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311745_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=ce20b4a8-4611-480a-bff6-1782b5dcd984"
  ],
- "fetched_at": "2026-12-31T12:32+08:00",
+ "fetched_at": "2027-01-01T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -264,56 +264,11 @@
  "dated": [
   {
    "type": "Mass",
-   "date": "2027-01-09",
-   "time": "19:30",
-   "language": "English",
-   "location": "",
-   "title": "Neocatechumenal Way Eucharist",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
    "date": "2027-01-23",
    "time": "10:30",
    "language": "Tamil",
    "location": "Chapel",
    "title": "Pongal Mass",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2027-01-05",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "Christian Meditation",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2027-01-06",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "Neocatechumenal Way Word Celebration",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2027-01-07",
-   "time": "20:00",
-   "language": "English",
-   "location": "",
-   "title": "Lector Breaking of the Word",
-   "action": "add"
-  },
-  {
-   "type": "Devotion",
-   "date": "2027-01-08",
-   "time": "19:00",
-   "language": "English",
-   "location": "",
-   "title": "Divine Mercy",
    "action": "add"
   }
  ],
@@ -322,83 +277,58 @@
   "09:00"
  ],
  "notes": [],
- "info": {},
+ "info": {
+  "devotions": [
+   "Rosary Prayer before Mass: weekdays 5.25pm at the Chapel; weekends 4.55pm at the Main Church",
+   "Prayer for Priests: Tuesdays 4.50pm at the Chapel",
+   "Divine Mercy: Fridays 7pm"
+  ],
+  "office_hours": "Monday-Friday 9am-6pm; Saturday and Sunday 9am-1pm; closed on public holidays",
+  "good_to_know": [
+   "The church is at 20 Tampines St 11, Singapore 529455.",
+   "Wedding bookings must be made one year in advance; enquire at the Parish Office."
+  ]
+ },
  "events": [
   {
-   "date": "2027-01-04",
-   "time": "19:45",
-   "title": "RCIA Mandarin",
-   "text": "Until 21:30."
-  },
-  {
    "date": "2027-01-05",
-   "time": "19:00",
-   "title": "Legion of Mary (Mandarin)",
-   "text": "Until 21:30."
-  },
-  {
-   "date": "2027-01-06",
-   "time": "09:00",
-   "title": "Church Cleaning by Willing Hands",
-   "text": "From 09:00 onwards."
-  },
-  {
-   "date": "2027-01-06",
-   "time": "10:00",
-   "title": "JOY Ministry, for the Elderly",
-   "text": "Until 12:00."
-  },
-  {
-   "date": "2027-01-07",
-   "time": "10:00",
-   "title": "Legion of Mary",
-   "text": "Until 12:00."
-  },
-  {
-   "date": "2027-01-07",
    "time": "20:00",
-   "title": "Legion of Mary",
-   "text": "Until 21:30."
+   "title": "Christian Meditation",
+   "text": "8pm-9.30pm. Open to all who wish to join."
   },
   {
-   "date": "2027-01-08",
-   "time": "19:00",
-   "title": "Legion of Mary (Mandarin)",
-   "text": "Until 21:00."
-  },
-  {
-   "date": "2027-01-08",
-   "time": "19:30",
-   "title": "Legion of Mary",
-   "text": "Until 21:30."
-  },
-  {
-   "date": "2027-01-09",
-   "time": "08:00",
-   "title": "Church Cleaning by Willing Hands",
-   "text": "From 08:00 onwards."
-  },
-  {
-   "date": "2027-01-09",
-   "time": "15:00",
-   "title": "Legion of Mary",
-   "text": "Until 17:00."
+   "date": "2027-01-06",
+   "time": "10:00",
+   "title": "JOY Ministry for the Elderly",
+   "text": "10am-12pm, for the elderly of the parish."
   },
   {
    "date": "2027-01-13",
    "time": "20:00",
    "title": "Faith Formation Session on the Liturgy",
-   "text": "By Father Kenson Koh. Venue: Parish Hall. Until 21:00."
+   "text": "Parish Hall, 8pm-9pm, led by Father Kenson Koh. Also on 27 Jan and 24 Feb 2027. Sign up with the QR code or at https://forms.gle/TPNQ65SEg1YD2ksY8."
+  },
+  {
+   "date": "2027-01-17",
+   "time": "",
+   "title": "L1 Catechism 2027 Registration",
+   "text": "Register online in your mycatholic.sg account under the 'Catechesis' tab; catechists also help with registration at the Foyer on 17 and 24 January 2027."
   },
   {
    "date": "2027-01-27",
    "time": "20:00",
    "title": "Faith Formation Session on the Liturgy",
-   "text": "By Father Kenson Koh. Venue: Parish Hall. Until 21:00."
+   "text": "Parish Hall, 8pm-9pm, led by Father Kenson Koh. Sign up with the QR code or at https://forms.gle/TPNQ65SEg1YD2ksY8."
+  },
+  {
+   "date": "2027-02-24",
+   "time": "20:00",
+   "title": "Faith Formation Session on the Liturgy",
+   "text": "Parish Hall, 8pm-9pm, led by Father Kenson Koh. Sign up with the QR code or at https://forms.gle/TPNQ65SEg1YD2ksY8."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311114_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=b74ee68f-8bb6-4c7f-8e76-b1a952a81ec4",
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311745_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=ce20b4a8-4611-480a-bff6-1782b5dcd984",
   "date": "2026-12-31"
  },
  "disputes": [],

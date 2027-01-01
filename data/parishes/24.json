@@ -2,9 +2,9 @@
  "id": 24,
  "name": "St Joseph's Church (Bukit Timah)",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612262016_20261227_SJCBT%20Bulletin%20v4.pdf?alt=media&token=70de50ca-d7b6-4f27-b909-fdc42842ddd1"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612311300_20270103_SJCBT%20Bulletin%20v2.pdf?alt=media&token=0f661aef-23f6-4ef3-a3a0-886eb13fc858"
  ],
- "fetched_at": "2026-12-26T21:02+08:00",
+ "fetched_at": "2027-01-01T12:33+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -18,7 +18,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": "15 minutes before weekend Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -38,7 +38,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": "15 minutes before weekend Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -58,7 +58,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": "15 minutes before weekend Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -78,7 +78,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": "15 minutes before weekend Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -97,7 +97,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -107,7 +107,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -117,7 +117,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -127,7 +127,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -137,7 +137,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -147,7 +147,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -169,7 +169,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -179,7 +179,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -204,7 +204,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "",
-   "note": "First Thursday Holy Hour"
+   "note": "Holy Hour"
   },
   {
    "d": 4,
@@ -216,7 +216,7 @@
    "type": "Adoration",
    "lang": "English",
    "loc": "Chapel of St Joseph",
-   "note": "Holy Hour for Vocations"
+   "note": "Holy Hour for Vocations; led by seminarians from St Francis Xavier Major Seminary"
   },
   {
    "d": 5,
@@ -225,7 +225,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -235,7 +235,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -257,7 +257,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "Chapel of St Joseph",
+   "loc": "",
    "note": ""
   },
   {
@@ -268,7 +268,7 @@
    "type": "Confession",
    "lang": "English",
    "loc": "Reconciliation Rooms in Church",
-   "note": "15 minutes before weekend Mass"
+   "note": ""
   },
   {
    "d": 6,
@@ -283,60 +283,46 @@
  ],
  "dated": [
   {
-   "type": "Adoration",
-   "date": "2027-01-01",
-   "time": "07:00",
-   "language": "English",
-   "location": "",
-   "title": "Holy Hour",
-   "action": "add"
-  },
-  {
    "type": "Mass",
    "date": "2027-01-06",
    "time": "18:30",
    "language": "English",
    "location": "Chapel of St Joseph",
-   "title": "No 6.30pm Mass",
+   "title": "",
+   "action": "cancel"
+  },
+  {
+   "type": "Mass",
+   "date": "2027-01-14",
+   "time": "18:30",
+   "language": "English",
+   "location": "Chapel of St Joseph",
+   "title": "",
    "action": "cancel"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
  "notes": [
-  "From 3 April 2027, Saturday and Sunday evening Masses move to 16:30.",
-  "First Thursday Holy Hour replaces First Friday Holy Hour from 2027."
+  "From 3 April 2027, Saturday and Sunday evening Masses move to 16:30."
  ],
  "info": {
-  "adoration": "Adoration Room is open Mon–Fri 07:00–21:00, Sat 09:30–19:00, Sun 08:00–19:00, and public holidays 08:00–16:00.",
-  "confession": "Confessions are 15 minutes before all weekend Masses in the Reconciliation Rooms in Church.",
+  "adoration": "Adoration Room: Mon–Fri 07:00–21:00; Sat 09:30–19:00; Sun 08:00–19:00; Public Holidays 08:00–16:00.",
+  "confession": "15 mins before all weekend Masses in the Reconciliation Rooms in Church.",
   "devotions": [
-   "First Thursday Mass and Holy Hour: 19:30 Mass, 20:00 Holy Hour (from 2027).",
-   "First Friday Devotion to the Sacred Heart: Masses at 06:30 and 18:30.",
-   "Divine Mercy: Every Friday 20:00 except First Friday.",
-   "Holy Hour for Vocations: Every Third Thursday 20:00.",
-   "Garden Rosary: First Saturday after the 17:30 Mass.",
-   "Grotto Rosary: Every 13th after the 18:30 Mass (weekdays only)."
+   "Holy Hour: First Thursday @ 20:00 (unless otherwise stated).",
+   "Mass in Honour of St Joseph: First Wednesday @ 20:00 in Main Church.",
+   "Divine Mercy: Every Friday @ 20:00 (except First Fri) in the Chapel of St Joseph.",
+   "Holy Hour for Vocations: Every Third Thursday @ 20:00 in the Chapel of St Joseph.",
+   "Blessing of Expectant Mothers: Every Fourth Sunday."
   ],
-  "office_hours": "Gate opening hours: 06:00 to 22:00.",
+  "office_hours": "Gate Opening Hours: 06:00–22:00.",
   "good_to_know": [
-   "From 3 April 2027, evening Masses on Saturday and Sunday will be at 16:30 instead of 17:30.",
-   "First Thursday Holy Hour replaces First Friday Holy Hour from 2027."
+   "Columbarium / Rosary Garden / Stations of the Cross: Mon–Sun 08:00–20:00.",
+   "Media Centre (Bookshop): Sat 16:30–19:00; Sun 08:30–13:00; Every 2nd Sunday 08:30–13:00, 17:30–19:00."
   ]
  },
  "events": [
-  {
-   "date": "2026-12-26",
-   "time": "",
-   "title": "Historical Exhibition",
-   "text": "Open daily 9am to 9pm until 27 Dec. In #02-01 of the Parish Community Hall."
-  },
-  {
-   "date": "2027-01-02",
-   "time": "",
-   "title": "Epiphany - Blessing of Incense and Chalk",
-   "text": "Parishioners can bring chalk and incense to be blessed at Mass."
-  },
   {
    "date": "2027-01-03",
    "time": "19:00",
@@ -351,26 +337,26 @@
   },
   {
    "date": "2027-01-08",
-   "time": "19:30",
-   "title": "Break open the Word",
-   "text": "Every Friday, 7:30 p.m. for youths, teens to thirties. Come unplug with the Youth Faith and Bible community."
+   "time": "20:00",
+   "title": "Breaking Open the Word",
+   "text": "Every Friday at 7:30pm; check with the parish."
   },
   {
    "date": "2027-01-16",
    "time": "",
-   "title": "Small Catholic Communities",
-   "text": "1st General Gathering of Small Catholic Communities in 2027. Meet your Catholic neighbours, immerse in community and fellowship, rekindle your light to service your communities and learn more about your faith. Please scan the QR Code for registration."
+   "title": "Small Catholic Communities: 1st General Gathering",
+   "text": "Calling all parishioners to come for the 1st General Gathering of Small Catholic Communities in 2027! This is a good time to meet your Catholic neighbours, immerse in community and fellowship with each other; as we rekindle our light to service our communities and learn more about our faith. Please "
   },
   {
    "date": "2027-01-17",
    "time": "",
    "title": "The Search",
-   "text": "Every Sunday starting January 17. Teens 12-19 years: 9.30am-11.00am. Adults 20+ years: 11.15am-12.34pm at St Joseph AVA Room. All are welcome including non-Christians!"
+   "text": "Every Sunday starting January 17: Teens 12-19 years 09:30–11:00; Adults 20+ years 11:15–12:34 at St Joseph AVA Room. Register at https://tinyurl.com/TheSearchBegins2027 (teens) or tinyurl.com/TheSearch2027 (adults)."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612262016_20261227_SJCBT%20Bulletin%20v4.pdf?alt=media&token=70de50ca-d7b6-4f27-b909-fdc42842ddd1",
-  "date": "2026-12-26"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612311300_20270103_SJCBT%20Bulletin%20v2.pdf?alt=media&token=0f661aef-23f6-4ef3-a3a0-886eb13fc858",
+  "date": "2026-12-31"
  },
  "disputes": [],
  "vs_mycatholic": {

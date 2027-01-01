@@ -2,9 +2,9 @@
  "id": 7,
  "name": "Church of the Holy Spirit",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612241353_CHS_Interactive%20Bulletin%2020261227.pdf?alt=media&token=96afe5c2-b50b-4a1c-95b5-94ab4e3b07df"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612311542_CHS_Interactive%20Bulletin%2020270103.pdf?alt=media&token=725b9c5e-4019-48f6-b603-bd1c725dde29"
  ],
- "fetched_at": "2026-12-25T12:32+08:00",
+ "fetched_at": "2027-01-01T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -168,49 +168,25 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Saturday Sunset"
+   "note": "Saturday sunset Mass"
   }
  ],
- "dated": [
-  {
-   "type": "Adoration",
-   "date": "2026-12-31",
-   "time": "19:00",
-   "language": "English",
-   "location": "",
-   "title": "Eucharistic adoration",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "19:30",
-   "language": "English",
-   "location": "",
-   "title": "Year-end Thanksgiving Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "Mary, the Holy Mother of God (World Day of Peace)",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [
-  "No evening Mass and no Holy Hour on New Year's Day."
- ],
+ "notes": [],
  "info": {
-  "adoration": "Adoration Room: Daily 8am–9.30pm. Chapel: Monday–Friday 8am–6.30pm; Saturday 8am–12nn; closed on Sundays and public holidays."
+  "adoration": "Adoration Room: Daily 8am-9.30pm. Chapel: Monday-Friday 8am-6.30pm, Saturday 8am-12nn; closed on Sundays and public holidays."
  },
  "events": [
+  {
+   "date": "2027-01-06",
+   "time": "",
+   "title": "Fellowship Lunch on Wednesday (FLOW)",
+   "text": "Every Wed from Wed 6 Jan | 12.00nn-1.00pm | Canteen. The new season of Fellowship Lunch on Wednesday starts this week!"
+  },
   {
    "date": "2027-01-06",
    "time": "",
@@ -218,27 +194,27 @@
    "text": "Every Wed from Wed 6 Jan. Join our Bible Apostolate Ministry for the Breaking of the Word! Register today!"
   },
   {
-   "date": "2027-01-06",
-   "time": "12:00",
-   "title": "FLOW 2027",
-   "text": "Every Wed from Wed 6 Jan. Look out for the new season of our Fellowship Lunch on Wednesday, starting soon! Canteen."
-  },
-  {
    "date": "2027-01-09",
-   "time": "07:30",
-   "title": "'That Man Is You' Season 8",
-   "text": "Sat 9 Jan–Sat 3 Apr (13 Saturdays). Theme: Apostles of the New Springtime. Calling all men! Join the Sons of St Joseph for Season 8. Canteen."
+   "time": "",
+   "title": "That Man is You Season 8",
+   "text": "Sat 9 Jan-Sat 3 Apr (13 Saturdays) | 7.30-9.00am | Canteen. Theme: Apostles of the New Springtime. Calling all men! Join the Sons of St Joseph. Enquiries by email."
   },
   {
    "date": "2027-01-13",
-   "time": "19:30",
+   "time": "",
    "title": "Parish Formation Programme: Session 7: The Mass",
-   "text": "Speaker: Fr Marcus Chew. Followed by fellowship in the canteen. Main Church."
+   "text": "Wed 13 Jan | 7.30-9.15pm | Main Church, followed by fellowship in the canteen. Speaker: Fr Marcus Chew. Come and hear Fr Marcus as he shares how we can truly and fully participate in the Mass."
+  },
+  {
+   "date": "2027-03-12",
+   "time": "",
+   "title": "Verbum Dei 5th Family Camp",
+   "text": "12-14 Mar 2027 | Le Grandeur Palm Resort Johor. Living in Faith, Peace & Love as a family. Activities for children above 4 years old will be available. Fun, Food & Fellowship. Contact Diana (96890919 or vdeifamilies@gmail.com)."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612241353_CHS_Interactive%20Bulletin%2020261227.pdf?alt=media&token=96afe5c2-b50b-4a1c-95b5-94ab4e3b07df",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612311542_CHS_Interactive%20Bulletin%2020270103.pdf?alt=media&token=725b9c5e-4019-48f6-b603-bd1c725dde29",
+  "date": "2026-12-31"
  },
  "disputes": [],
  "vs_mycatholic": {

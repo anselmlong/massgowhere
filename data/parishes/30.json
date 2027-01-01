@@ -2,9 +2,9 @@
  "id": 30,
  "name": "Church of St Vincent de Paul",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612241446_THE_HOLY%20FAMILY%20OF%20JESUS%2C%20MARY%20%26%20JOSEPH%20-%2027%20Dec%202026.pdf?alt=media&token=66e1716c-340e-44e3-9475-3d1a792912e2"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2701011008_THE_EPIPHANY%20OF%20THE%20LORD%20-%203%20January%202027.pdf?alt=media&token=75f1b51c-6d8d-436b-a74d-4536c31ffc00"
  ],
- "fetched_at": "2026-12-25T12:32+08:00",
+ "fetched_at": "2027-01-01T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -87,7 +87,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -137,7 +137,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -187,7 +187,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -247,7 +247,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -297,7 +297,7 @@
    "t": "07:45",
    "weeks": [],
    "except": [],
-   "type": "Other",
+   "type": "Devotion",
    "lang": "English",
    "loc": "St Faustina Room",
    "note": "Liturgy of the Hours (Divine Office)"
@@ -363,35 +363,7 @@
    "note": "Sunset Mass"
   }
  ],
- "dated": [
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "07:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Day - Solemnity of Mary, Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "11:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Day - Solemnity of Mary, Mother of God",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "18:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Day - Solemnity of Mary, Mother of God",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
  "notes": [],
@@ -403,13 +375,13 @@
    "Rosary: Sunday, 30 minutes before Mass",
    "Divine Mercy: Wednesdays 5pm, St Faustina Room",
    "Sacred Heart of Jesus: Fridays after the 6pm Mass",
-   "Liturgy of the Hours (Divine Office): Monday-Friday 7.45am, St Faustina Room"
+   "Liturgy of the Hours (Divine Office): Mon-Fri 7.45am, St Faustina Room"
   ],
-  "office_hours": "Parish Office: weekdays 9am-6pm; Saturday 9am-12pm and 5pm-6pm; Sunday 8am-12pm and 5pm-6pm; closed on public holidays.",
+  "office_hours": "Weekdays 9am to 6pm; Saturday 9am to 12pm and 5pm to 6pm; Sunday 8am to 12pm and 5pm to 6pm; closed on public holidays.",
   "good_to_know": [
-   "The carpark gate at Jalan Resak is closed immediately after Mass; please exit via the autogate to Yio Chu Kang Road.",
+   "The carpark gate at Jalan Resak closes immediately after Mass; exit via the autogate to Yio Chu Kang Road.",
    "Do not park in front of the priests' parking lots.",
-   "Alternative parking: Yio Chu Kang Road between lampposts 156 and 166 (Saturdays 6pm-7.15pm), Jalan Kelulut between lampposts 4 and 9 (Sundays 9am-12.15pm), and HDB carparks at Blk 988 Buangkok Green (free on Sundays and public holidays).",
+   "Alternative parking: Yio Chu Kang Road between lampposts 156 and 166 (Saturdays 6pm-7.15pm) and Jalan Kelulut between lampposts 4 and 9 (Sundays 9am-12.15pm).",
    "Strictly no parking along 1 to 19 Jalan Jarak."
   ]
  },
@@ -418,18 +390,24 @@
    "date": "2027-01-20",
    "time": "09:00",
    "title": "EmmausElders Fellowship @ SVDP",
-   "text": "At Fr Saussard's Cafe, 9am to 1pm, for the parish seniors ministry. Includes mobility, strength and balance exercise with a certified instructor, a talk on Dementia Awareness by a consultant from Dementia Singapore, and mind games. Register by scanning the QR code."
+   "text": "At Fr Saussard's Cafe, 9am to 1pm, for the parish seniors ministry. Includes exercise for mobility, strength and balance, a talk on Dementia Awareness and mind games. Register by scanning the QR code."
   },
   {
    "date": "2027-01-25",
    "time": "20:00",
    "title": "Week of Prayer for Christian Unity 2027",
    "text": "8pm at the Church of Our Lady of Perpetual Succour, 31 Siglap Hill. An invitation to all Christians to unite in prayer and reflection. More info at the archdiocesan website."
+  },
+  {
+   "date": "2027-02-14",
+   "time": "",
+   "title": "Lenten Recollection for Young Adults (registration closes)",
+   "text": "Organised by the Verbum Dei Missionaries and Lay Disciples for young adults aged 21 to 35; theme 'Courage, it is I'. Register at tinyurl.com/vdeisgfeb27 or by QR code; registration ends 14 Feb 2027. Enquiries: vdeisingapore@gmail.com."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612241446_THE_HOLY%20FAMILY%20OF%20JESUS%2C%20MARY%20%26%20JOSEPH%20-%2027%20Dec%202026.pdf?alt=media&token=66e1716c-340e-44e3-9475-3d1a792912e2",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2701011008_THE_EPIPHANY%20OF%20THE%20LORD%20-%203%20January%202027.pdf?alt=media&token=75f1b51c-6d8d-436b-a74d-4536c31ffc00",
+  "date": "2027-01-01"
  },
  "disputes": [],
  "vs_mycatholic": {

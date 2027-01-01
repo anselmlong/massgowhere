@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2026-12-31T12:31+08:00",
+ "fetchedAt": "2027-01-01T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -46,16 +46,16 @@
   },
   "7": {
    "from": "myCatholicSG",
-   "title": "The Holy Family of Jesus, Mary & Joseph",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612241353_CHS_Interactive%20Bulletin%2020261227.pdf?alt=media&token=96afe5c2-b50b-4a1c-95b5-94ab4e3b07df",
+   "title": "The Epiphany of the Lord",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F7%2Fpublic%2Fpdf%2F2612311542_CHS_Interactive%20Bulletin%2020270103.pdf?alt=media&token=725b9c5e-4019-48f6-b603-bd1c725dde29",
    "page": "https://mycatholic.sg/bulletin/holyspirit"
   },
   "8": {
    "from": "myCatholicSG",
    "title": "Epiphany of the Lord",
    "date": "2026-12-31",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311114_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=b74ee68f-8bb6-4c7f-8e76-b1a952a81ec4",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F8%2Fpublic%2Fpdf%2F2612311745_03.01.27_Epiphany%20of%20the%20Lord%20B%20A5.pdf?alt=media&token=ce20b4a8-4611-480a-bff6-1782b5dcd984",
    "page": "https://mycatholic.sg/bulletin/holytrinity"
   },
   "9": {
@@ -88,23 +88,23 @@
   },
   "13": {
    "from": "myCatholicSG",
-   "title": "Bulletin - The Holy Family",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612241133_2026_12%2027%20-%20The%20Holy%20Family.pdf?alt=media&token=1714762e-80f2-417d-b054-852160a941d9",
+   "title": "Bulletin: The Epiphany of the Lord",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612311442_2027_01%2003%20-%20The%20Epiphany%20of%20the%20Lord.pdf?alt=media&token=79cc23bb-d1cd-4043-b845-1e8ece63c7ba",
    "page": "https://mycatholic.sg/bulletin/queenofpeace"
   },
   "14": {
    "from": "myCatholicSG",
-   "title": "Bulletin - 27 Dec 2026",
-   "date": "2026-12-21",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F14%2Fpublic%2Fpdf%2F2612211153_Bulletin_-%2027%20DEC%202026.pdf?alt=media&token=6be55248-f636-499a-a431-6d87f7fe9043",
+   "title": "Bulletin - 03 Jan 2027",
+   "date": "2027-01-01",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F14%2Fpublic%2Fpdf%2F2701010905_Bulletin_-%2003JAN2027.pdf?alt=media&token=d6c18286-e3ee-4413-80ab-1a6799adb1b9",
    "page": "https://mycatholic.sg/bulletin/starofthesea"
   },
   "15": {
    "from": "website",
    "title": "",
-   "date": "",
-   "url": "https://drive.google.com/file/d/1BT2_Mb0AOfLwa_R8y7PhE3sOb_b_de4A/view",
+   "date": "2027-01-03",
+   "url": "https://drive.google.com/file/d/1A1EB15QDp1w-suAR8blUsTRlkXntP641/view",
    "page": "https://www.risenchrist.org.sg/bulletin"
   },
   "16": {
@@ -165,22 +165,22 @@
   },
   "24": {
    "from": "myCatholicSG",
-   "title": "27 December 2026 : The Holy Family",
-   "date": "2026-12-26",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612262016_20261227_SJCBT%20Bulletin%20v4.pdf?alt=media&token=70de50ca-d7b6-4f27-b909-fdc42842ddd1",
+   "title": "03 January 2027 : The Epiphany of the Lord",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F24%2Fpublic%2Fpdf%2F2612311300_20270103_SJCBT%20Bulletin%20v2.pdf?alt=media&token=0f661aef-23f6-4ef3-a3a0-886eb13fc858",
    "page": "https://mycatholic.sg/bulletin/stjosephbukittimah"
   },
   "25": {
    "from": "website",
    "title": "",
-   "date": "2026-12-27",
-   "url": "https://drive.google.com/file/d/1WTSxqXCjAq3z7a8B_9RvUUNZI45x0vW-/view?usp=sharing",
+   "date": "2027-01-03",
+   "url": "https://drive.google.com/file/d/1iRn6-qYIALpm5Fc2s1SoEf83mz7iLtFz/view?usp=sharing",
    "page": "https://sjcvs.org.sg/"
   },
   "26": {
    "from": "website",
    "title": "",
-   "date": "2026-12-24",
+   "date": "2027-01-01",
    "url": "https://www.stmary.sg/announcements",
    "page": "https://www.stmary.sg/announcements",
    "kind": "announcements"
@@ -195,8 +195,8 @@
   "28": {
    "from": "myCatholicSG",
    "title": "St Stephen Bulletin",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612181055_St_StephenBulletin_20122026.pdf?alt=media&token=5a3d2971-0ae8-4320-90e6-8d5680960fd9",
+   "date": "2026-12-31",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F28%2Fpublic%2Fpdf%2F2612311242_St_StephenBulletin_03012027.pdf?alt=media&token=74824d44-97de-47a8-ba9f-2856c3e153af",
    "page": "https://mycatholic.sg/bulletin/ststephen"
   },
   "29": {
@@ -208,9 +208,9 @@
   },
   "30": {
    "from": "myCatholicSG",
-   "title": "THE HOLY FAMILY OF JESUS, MARY & JOSEPH - 27 Dec 2026",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2612241446_THE_HOLY%20FAMILY%20OF%20JESUS%2C%20MARY%20%26%20JOSEPH%20-%2027%20Dec%202026.pdf?alt=media&token=66e1716c-340e-44e3-9475-3d1a792912e2",
+   "title": "THE EPIPHANY OF THE LORD - 3 JANUARY 2027",
+   "date": "2027-01-01",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F30%2Fpublic%2Fpdf%2F2701011008_THE_EPIPHANY%20OF%20THE%20LORD%20-%203%20January%202027.pdf?alt=media&token=75f1b51c-6d8d-436b-a74d-4536c31ffc00",
    "page": "https://mycatholic.sg/bulletin/stvincentdepaul"
   },
   "31": {

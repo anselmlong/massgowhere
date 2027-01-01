@@ -2,9 +2,9 @@
  "id": 13,
  "name": "Church of Our Lady Queen of Peace",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612241133_2026_12%2027%20-%20The%20Holy%20Family.pdf?alt=media&token=1714762e-80f2-417d-b054-852160a941d9"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612311442_2027_01%2003%20-%20The%20Epiphany%20of%20the%20Lord.pdf?alt=media&token=79cc23bb-d1cd-4043-b845-1e8ece63c7ba"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2027-01-01T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -17,7 +17,7 @@
    "except": [],
    "type": "Mass",
    "lang": "Mandarin",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -27,7 +27,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -37,7 +37,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -47,7 +47,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -57,7 +57,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -67,7 +67,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -77,7 +77,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -87,7 +87,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -97,7 +97,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -107,7 +107,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -117,7 +117,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -127,7 +127,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -139,8 +139,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
-   "note": "Sacred Heart Devotion, 1st Friday of the month"
+   "loc": "Church of Our Lady Queen of Peace",
+   "note": "Sacred Heart Devotion"
   },
   {
    "d": 5,
@@ -149,7 +149,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -159,32 +159,8 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
-  },
-  {
-   "d": 5,
-   "t": "18:30",
-   "weeks": [
-    1
-   ],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Sacred Heart Devotion, after the 6.30pm evening Mass"
-  },
-  {
-   "d": 5,
-   "t": "18:30",
-   "weeks": [
-    -1
-   ],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Divine Mercy Chaplet, recited after the 6.30pm Mass"
   },
   {
    "d": 6,
@@ -193,7 +169,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": ""
   },
   {
@@ -203,7 +179,7 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
+   "loc": "Church of Our Lady Queen of Peace",
    "note": "Novena Devotion"
   },
   {
@@ -213,171 +189,60 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
-   "note": "Sunset Mass"
+   "loc": "Church of Our Lady Queen of Peace",
+   "note": "Saturday Sunset Mass"
   }
  ],
  "dated": [
   {
-   "type": "Other",
-   "date": "2026-12-24",
-   "time": "19:30",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Eve Carolling (Mandarin)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "20:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Eve Mass (Mandarin)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "23:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve Mass (English)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "08:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Day Mass (Mandarin)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "10:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "12:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "17:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "16:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year's Eve Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "08:00",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Mary, Mother of God (Mandarin)",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "10:00",
-   "language": "English",
-   "location": "",
-   "title": "Mary, Mother of God",
-   "action": "add"
-  },
-  {
    "type": "Devotion",
-   "date": "2027-01-29",
-   "time": "18:30",
+   "date": "2027-01-07",
+   "time": "19:30",
    "language": "English",
-   "location": "Church",
-   "title": "Divine Mercy Devotion resumes",
+   "location": "HOD 3.1A",
+   "title": "God the Father Devotional Prayers",
    "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": false,
- "public_holiday_masses": [
-  "09:00"
- ],
- "notes": [
-  "No Friday Divine Mercy Devotion in December; it resumes on 29 January 2027."
- ],
+ "public_holiday_masses": [],
+ "notes": [],
  "info": {
-  "adoration": "Adoration Room open 10am to 9pm.",
+  "adoration": "Adoration Room: 10am to 9pm",
   "devotions": [
-   "Novena Devotion: Saturdays 4.15pm",
-   "Sacred Heart Devotion: 1st Friday of the month, 12 noon and after the 6.30pm evening Mass",
-   "Divine Mercy Chaplet: recited after the 6.30pm Mass on the last Friday of the month"
-  ],
-  "good_to_know": [
-   "Address: 4 Sandy Lane, Singapore 437321.",
-   "Parish secretariat: 6744 2879; admin@queenofpeace.sg."
+   "Divine Mercy Chaplet: recited after 6.30pm Mass every last Fri of the month",
+   "Sacred Heart Devotion: 1st Friday of the month at 12.00 noon & after evening Mass"
   ]
  },
  "events": [
   {
-   "date": "2026-12-24",
-   "time": "",
-   "title": "Advent Journey audio experience at the Church of the Blessed Sacrament",
-   "text": "An audio-guided walk past 8 large illustrated panels telling the Christmas story, in English or Chinese, at the Church of the Blessed Sacrament, 1 Commonwealth Drive. Runs 5 December 2026 to 10 January 2027, daily 7am to 10pm; bring earphones and a charged phone."
+   "date": "2027-01-17",
+   "time": "14:00",
+   "title": "Important Briefing For All Parents of Children Attending Catechism at QOP",
+   "text": "Parents of Children attending Foundation and Levels 1 to 5. Venue: House of David, 4th level, room 4.1. Led by Fr Fred and the Catmin ministry."
   },
   {
-   "date": "2026-12-27",
-   "time": "",
-   "title": "Families First - Begin the Year Together",
-   "text": "Pick up your Families First booklet after Mass and take time to reflect, pray and make a shared family resolution for 2027. One booklet per household."
-  },
-  {
-   "date": "2027-01-23",
-   "time": "15:00",
-   "title": "Christian Unity Prayer Week - Chinese prayer gathering",
-   "text": "3pm to 4pm at the Lutheran Church of Our Redeemer, 30 Duke's Road, during the Week of Prayer for Christian Unity (18-25 January 2027)."
-  },
-  {
-   "date": "2027-04-03",
-   "time": "",
-   "title": "Infant Baptism",
-   "text": "Next scheduled infant baptism. Submit the application form with the required documents to the Parish Office by 20 March 2027."
+   "date": "2027-01-17",
+   "time": "15:30",
+   "title": "Important Briefing For All Parents of Children Attending Catechism at QOP",
+   "text": "Parents of Youth attending Levels 6 -10. Venue: House of David, 4th level, room 4.1. Led by Fr Fred and the Catmin ministry."
   },
   {
    "date": "2027-05-10",
    "time": "09:00",
-   "title": "The Bible Timeline: The Story of Salvation (morning sessions)",
-   "text": "24-week programme at the Church of Our Lady Queen of Peace, Mondays 9am to 11.30am from 10 May 2027. Study materials $60. Enquiries: Catherine 9438 9181 (WhatsApp only) or scan the QR code to register."
+   "title": "THE BIBLE TIMELINE: The Story of Salvation",
+   "text": "Morning sessions commencing 10th May 2027 (Every Monday) - 9.00 a.m. to 11.30 a.m. Venue: Church of Our Lady Queen of Peace. Duration: 24-week programme. Cost: Study Materials at $60.00. Enquiries: Catherine (9438 9181) (via WhatsApp only) or scan QR code for registration."
   },
   {
    "date": "2027-05-11",
    "time": "19:30",
-   "title": "The Bible Timeline: The Story of Salvation (evening sessions)",
-   "text": "24-week programme at the Church of Our Lady Queen of Peace, Tuesdays 7.30pm to 9.45pm from 11 May 2027. Study materials $60. Enquiries: Catherine 9438 9181 (WhatsApp only) or scan the QR code to register."
+   "title": "THE BIBLE TIMELINE: The Story of Salvation",
+   "text": "Evening Sessions commencing 11th May 2027 (Every Tuesday) - 7.30 p.m. to 9.45 p.m. Venue: Church of Our Lady Queen of Peace. Duration: 24-week programme. Cost: Study Materials at $60.00. Enquiries: Catherine (9438 9181) (via WhatsApp only) or scan QR code for registration."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612241133_2026_12%2027%20-%20The%20Holy%20Family.pdf?alt=media&token=1714762e-80f2-417d-b054-852160a941d9",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F13%2Fpublic%2Fpdf%2F2612311442_2027_01%2003%20-%20The%20Epiphany%20of%20the%20Lord.pdf?alt=media&token=79cc23bb-d1cd-4043-b845-1e8ece63c7ba",
+  "date": "2026-12-31"
  },
  "disputes": [],
  "vs_mycatholic": {
