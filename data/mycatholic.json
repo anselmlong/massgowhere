@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-30",
+"asOf": "2027-01-01",
 "rules": {
 "1": [
 {
@@ -9542,15 +9542,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-30",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-02-05",
 "type": "Mass",
 "t": "20:00",
@@ -9611,15 +9602,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year · Public Holiday"
-},
-{
-"k": "a",
-"date": "2026-12-30",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 },
 {
 "k": "a",
@@ -11033,6 +11015,15 @@
 "date": "2027-02-10",
 "type": "Mass",
 "t": "20:00",
+"lang": "English",
+"loc": "Main Church",
+"note": ""
+},
+{
+"k": "r",
+"date": "2027-01-01",
+"type": "Devotion",
+"t": "18:30",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
