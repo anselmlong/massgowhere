@@ -6238,15 +6238,6 @@
 "1": [
 {
 "k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "08:30",
@@ -6289,15 +6280,6 @@
 "lang": "English",
 "loc": "Damian Hall",
 "note": "Intercessory prayers"
-},
-{
-"k": "o",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "21:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Thanksgiving Mass"
 },
 {
 "k": "o",
@@ -6345,36 +6327,9 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year's Day"
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "New Year's Eve"
-},
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "13:15",
-"lang": "English",
-"loc": "JM Beurel Centre Level 1",
-"note": ""
 }
 ],
 "3": [
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2027-01-01",
@@ -6401,15 +6356,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Solemnity of Mary, Mother of God - Vigil Mass"
 },
 {
 "k": "a",
@@ -6753,24 +6699,6 @@
 "t": "10:00",
 "lang": "English",
 "loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "06:30",
-"lang": "English",
-"loc": "Chapel",
 "note": ""
 },
 {
@@ -8140,15 +8068,6 @@
 "7": [
 {
 "k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "07:00",
@@ -8416,36 +8335,9 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Palm Sunday with Palm Procession"
-},
-{
-"k": "o",
-"date": "2026-12-31",
-"type": "Adoration",
-"t": "19:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Eucharistic Adoration"
-},
-{
-"k": "o",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Year-End Thanksgiving Mass"
 }
 ],
 "8": [
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
 {
 "k": "r",
 "date": "2027-01-01",
@@ -8458,15 +8350,6 @@
 {
 "k": "r",
 "date": "2027-01-01",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Chapel",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
 "type": "Mass",
 "t": "18:00",
 "lang": "English",
@@ -8596,15 +8479,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "19:00",
-"lang": "Tamil",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-02-10",
 "type": "Mass",
 "t": "19:00",
@@ -8638,33 +8512,6 @@
 "lang": "Tamil",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "23:30",
-"lang": "Tamil",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Adoration",
-"t": "23:00",
-"lang": "Tamil",
-"loc": "Main Church",
-"note": "With Benediction"
 },
 {
 "k": "a",
@@ -8769,15 +8616,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2027-01-08",
 "type": "Confession",
 "t": "18:30",
@@ -8814,24 +8652,6 @@
 }
 ],
 "12": [
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Devotion",
-"t": "17:15",
-"lang": "English",
-"loc": "Main Church",
-"note": "Rosary (Intentions for Priests)"
-},
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2027-01-01",
@@ -9053,24 +8873,6 @@
 "date": "2027-03-22",
 "type": "Mass",
 "t": "06:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "22:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Thanksgiving Mass"
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Adoration",
-"t": "21:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -9394,34 +9196,7 @@
 },
 {
 "k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Christmas Eve"
-},
-{
-"k": "r",
 "date": "2027-01-01",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "12:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-31",
 "type": "Mass",
 "t": "18:30",
 "lang": "English",
@@ -9445,15 +9220,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year"
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "16:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 }
 ],
 "14": [
@@ -9483,15 +9249,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "Begins immediately after the 6.30pm Mass"
-},
-{
-"k": "o",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Year-End Thanksgiving Mass"
 },
 {
 "k": "a",
@@ -9933,27 +9690,9 @@
 "17": [
 {
 "k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "12:15",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "o",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "22:30",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -9988,15 +9727,6 @@
 "note": ""
 },
 {
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
 "k": "a",
 "date": "2027-01-01",
 "type": "Mass",
@@ -10004,27 +9734,9 @@
 "lang": "English",
 "loc": "Main Church",
 "note": "New Year's Day Mass"
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "Year End Thanksgiving Mass followed by Half-Hour Exposition of Blessed Sacrament"
 }
 ],
 "19": [
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2027-01-01",
@@ -10033,15 +9745,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "19:30",
-"lang": "English",
-"loc": "Main Church",
-"note": "New Year · Thanksgiving Mass (No 6:30pm Mass)"
 },
 {
 "k": "a",
@@ -10165,15 +9868,6 @@
 "note": ""
 },
 {
-"k": "o",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "Multi-Lingual",
-"loc": "Main Church",
-"note": "Year-End Thanksgiving Mass"
-},
-{
 "k": "a",
 "date": "2027-01-01",
 "type": "Mass",
@@ -10210,15 +9904,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "23:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Thanksgiving Mass. Reflection at 10.30pm"
 },
 {
 "k": "a",
@@ -10278,15 +9963,6 @@
 }
 ],
 "24": [
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Chapel Of St Joseph",
-"note": ""
-},
 {
 "k": "r",
 "date": "2027-01-01",
@@ -10352,15 +10028,6 @@
 },
 {
 "k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
 "date": "2027-01-01",
 "type": "Adoration",
 "t": "07:00",
@@ -10398,15 +10065,6 @@
 ],
 "25": [
 {
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
 "k": "a",
 "date": "2027-01-01",
 "type": "Mass",
@@ -10441,27 +10099,9 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "12:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
 }
 ],
 "26": [
-{
-"k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
 {
 "k": "r",
 "date": "2027-01-01",
@@ -10485,24 +10125,6 @@
 "date": "2027-01-01",
 "type": "Mass",
 "t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Adoration",
-"t": "18:30",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "19:00",
 "lang": "English",
 "loc": "Main Church",
 "note": ""
@@ -10548,15 +10170,6 @@
 {
 "k": "r",
 "date": "2027-01-01",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
-"date": "2026-12-31",
 "type": "Mass",
 "t": "18:00",
 "lang": "English",
@@ -10625,15 +10238,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "19:00",
-"lang": "Bilingual",
-"loc": "Main Church",
-"note": "Thanksgiving EC"
 },
 {
 "k": "a",
@@ -10726,15 +10330,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "20:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "Thanksgiving Mass"
 },
 {
 "k": "a",
@@ -11050,15 +10645,6 @@
 },
 {
 "k": "r",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": ""
-},
-{
-"k": "r",
 "date": "2027-01-01",
 "type": "Mass",
 "t": "07:00",
@@ -11092,15 +10678,6 @@
 "lang": "English",
 "loc": "Main Church",
 "note": ""
-},
-{
-"k": "a",
-"date": "2026-12-31",
-"type": "Mass",
-"t": "18:00",
-"lang": "English",
-"loc": "Main Church",
-"note": "No IJ Devotion"
 },
 {
 "k": "a",
