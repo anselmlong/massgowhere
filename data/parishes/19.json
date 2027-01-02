@@ -2,9 +2,9 @@
  "id": 19,
  "name": "Church of St Anthony",
  "source_urls": [
-  "https://saint-anthony.org/wp-content/uploads/2026/12/voice_2026_12_20c2_.pdf"
+  "https://saint-anthony.org/wp-content/uploads/2027/01/Voice-2027_01_03_compressed.pdf"
  ],
- "fetched_at": "2026-12-18T12:34+08:00",
+ "fetched_at": "2027-01-02T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -35,10 +35,10 @@
    "t": "17:00",
    "weeks": [],
    "except": [],
-   "type": "Mass",
-   "lang": "Mandarin",
-   "loc": "",
-   "note": ""
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "Church Hall",
+   "note": "Divine Mercy Devotion"
   },
   {
    "d": 0,
@@ -71,18 +71,6 @@
    "note": ""
   },
   {
-   "d": 2,
-   "t": "20:00",
-   "weeks": [
-    1
-   ],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "St Agnes Room",
-   "note": "Divine Mercy Devotion"
-  },
-  {
    "d": 3,
    "t": "18:30",
    "weeks": [],
@@ -111,7 +99,7 @@
    ],
    "type": "Devotion",
    "lang": "English",
-   "loc": "",
+   "loc": "Church Hall",
    "note": "Divine Mercy Devotion"
   },
   {
@@ -136,42 +124,6 @@
   }
  ],
  "dated": [
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "19:30",
-   "language": "Mandarin",
-   "location": "",
-   "title": "Christmas Eve",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-24",
-   "time": "21:30",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Eve",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "09:00",
-   "language": "Tamil",
-   "location": "",
-   "title": "Christmas Day",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-25",
-   "time": "11:00",
-   "language": "English",
-   "location": "",
-   "title": "Christmas Day",
-   "action": "add"
-  },
   {
    "type": "Mass",
    "date": "2027-01-02",
@@ -201,11 +153,20 @@
   },
   {
    "type": "Mass",
+   "date": "2027-01-05",
+   "time": "07:30",
+   "language": "English",
+   "location": "",
+   "title": "",
+   "action": "add"
+  },
+  {
+   "type": "Mass",
    "date": "2027-01-10",
    "time": "07:30",
-   "language": "",
+   "language": "English",
    "location": "",
-   "title": "Language Mass",
+   "title": "",
    "action": "add"
   }
  ],
@@ -213,46 +174,31 @@
  "public_holiday_masses": [],
  "notes": [],
  "info": {
+  "confession": "Confessions are 15 minutes before Mass.",
+  "devotions": [
+   "Devotion to St Anthony on Tuesday after the 6.30pm Mass.",
+   "Devotion to the Sacred Heart of Jesus on First Friday after the 6.30pm Mass."
+  ],
+  "office_hours": "Monday to Saturday: 9am to 5pm; Sunday: 9am to 1pm; Public Holidays: Closed.",
   "good_to_know": [
-   "Mass intentions: $10 per name, per Mass. Email massintentions@saint-anthony.org at least 1 week before the Mass date.",
-   "Parish contact: Tel 6368 3804, email csa.secretariat@catholic.org.sg or operations@saint-anthony.org, website www.saint-anthony.org, address 25 Woodlands Ave 1 Singapore 739064."
+   "Mandarin Mass is at 8pm at St Agnes Room."
   ]
  },
  "events": [
   {
-   "date": "2026-12-26",
-   "time": "",
-   "title": "Christmas Celebration",
-   "text": "Christmas Celebration in the Auditorium. Over these three evenings, we’ll celebrate the birth of Jesus, share the joy of Christmas as a parish family, and reflect on how we can carry His love into the year ahead. Register via QR code or Notice Boards."
-  },
-  {
-   "date": "2026-12-28",
-   "time": "",
-   "title": "Christmas Celebration",
-   "text": "Christmas Celebration in the Auditorium. Over these three evenings, we’ll celebrate the birth of Jesus, share the joy of Christmas as a parish family, and reflect on how we can carry His love into the year ahead. Register via QR code or Notice Boards."
-  },
-  {
-   "date": "2026-12-30",
-   "time": "",
-   "title": "Christmas Celebration",
-   "text": "Christmas Celebration in the Auditorium. Over these three evenings, we’ll celebrate the birth of Jesus, share the joy of Christmas as a parish family, and reflect on how we can carry His love into the year ahead. Register via QR code or Notice Boards."
+   "date": "2027-01-09",
+   "time": "20:00",
+   "title": "Pongal Celebrations 2027",
+   "text": "Cultural performances, Indian food, games, music. RSVP by 6th Jan. Location: Auditorium."
   }
  ],
  "bulletin": {
-  "url": "https://saint-anthony.org/wp-content/uploads/2026/12/voice_2026_12_20c2_.pdf",
-  "date": "2026-12-20"
+  "url": "https://saint-anthony.org/wp-content/uploads/2027/01/Voice-2027_01_03_compressed.pdf",
+  "date": "2027-01-03"
  },
  "disputes": [],
  "vs_mycatholic": {
-  "only_on_parish_site": [
-   [
-    "Mass",
-    "Sunday",
-    "17:00",
-    [],
-    []
-   ]
-  ],
+  "only_on_parish_site": [],
   "only_on_mycatholic": [
    [
     "Mass",

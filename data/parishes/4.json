@@ -2,9 +2,9 @@
  "id": 4,
  "name": "Church of Divine Mercy",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612241223_CDM_Parish%20Bulletin%20Vol2026.52%E2%80%93%2026-27%20Dec%20v2.pdf?alt=media&token=bd0765f8-05eb-4aa8-a743-79d8ea07b4af"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2701020914_CDM_Parish%20Bulletin%20Vol2027.01-02-03%20Jan%20v2.1.pdf?alt=media&token=99c7c90a-90f1-4c59-afb8-6245ba7d57cb"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2027-01-02T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -47,8 +47,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Various homes; visit DMA website for location detail each week",
-   "note": "Home Divine Mercy"
+   "loc": "",
+   "note": "Home Divine Mercy; see DMA website for location each week"
   },
   {
    "d": 0,
@@ -127,8 +127,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Various homes; visit DMA website for location detail each week",
-   "note": "Home Divine Mercy"
+   "loc": "",
+   "note": "Home Divine Mercy; see DMA website for location each week"
   },
   {
    "d": 2,
@@ -187,8 +187,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Various homes; visit DMA website for location detail each week",
-   "note": "Home Divine Mercy"
+   "loc": "",
+   "note": "Home Divine Mercy; see DMA website for location each week"
   },
   {
    "d": 3,
@@ -247,8 +247,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Various homes; visit DMA website for location detail each week",
-   "note": "Home Divine Mercy"
+   "loc": "",
+   "note": "Home Divine Mercy; see DMA website for location each week"
   },
   {
    "d": 4,
@@ -307,8 +307,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Various homes; visit DMA website for location detail each week",
-   "note": "Home Divine Mercy"
+   "loc": "",
+   "note": "Home Divine Mercy; see DMA website for location each week"
   },
   {
    "d": 5,
@@ -367,8 +367,8 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Various homes; visit DMA website for location detail each week",
-   "note": "Home Divine Mercy"
+   "loc": "",
+   "note": "Home Divine Mercy; see DMA website for location each week"
   },
   {
    "d": 6,
@@ -420,7 +420,7 @@
    "type": "Mass",
    "lang": "Tagalog",
    "loc": "",
-   "note": "Tagalog Mass"
+   "note": "Tagalog Mass, every 3rd Saturday"
   },
   {
    "d": 6,
@@ -429,112 +429,76 @@
    "except": [],
    "type": "Devotion",
    "lang": "English",
-   "loc": "Various homes; visit DMA website for location detail each week",
-   "note": "Home Divine Mercy"
+   "loc": "",
+   "note": "Home Divine Mercy; see DMA website for location each week"
   }
  ],
  "dated": [
   {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "06:30",
+   "type": "Devotion",
+   "date": "2027-01-13",
+   "time": "17:15",
    "language": "English",
-   "location": "Chapel",
-   "title": "Thanksgiving Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "18:15",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Thanksgiving Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "08:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "10:00",
-   "language": "English",
-   "location": "",
-   "title": "New Year Mass",
-   "action": "add"
-  },
-  {
-   "type": "Adoration",
-   "date": "2027-01-01",
-   "time": "11:00",
-   "language": "English",
-   "location": "",
-   "title": "Holy Hour",
+   "location": "Chapel (Basement 1)",
+   "title": "Rosary to Our Lady of Fatima",
    "action": "add"
   }
  ],
  "no_weekday_mass_on_public_holidays": true,
- "public_holiday_masses": [],
+ "public_holiday_masses": [
+  "08:00"
+ ],
  "notes": [
   "No weekday Mass on public holidays.",
-  "Holy Hour on 1 Jan is at 11am."
+  "On 10 Jan the 11.30am Mass will be longer than usual due to infant baptisms."
  ],
  "info": {
-  "confession": "Confessions Available 20 minutes before all weekend Masses at the confessional.",
+  "confession": "Available 20 minutes before all weekend Masses at the confessional.",
   "devotions": [
-   "Divine Mercy Chaplet: Sat & Sun 5pm (Main Church); Mon to Sun 3pm (Adoration Room/Chapel); CDM Facebook Chaplet 3pm & 9pm.",
-   "Home Divine Mercy: Mon to Sat 8pm; Sun 3pm. Visit DMA website for location detail each week."
+   "Lauds: weekdays 6.10am",
+   "Vespers: weekdays 6.00pm",
+   "Divine Mercy Chaplet: Saturdays & Sundays 5pm (Main Church)",
+   "Divine Mercy Chaplet: daily 3pm (Adoration Room/Chapel)",
+   "Home Divine Mercy: Mon-Sat 8pm, Sun 3pm (see DMA website for location each week)",
+   "Christian Meditation: Tuesdays 8pm, Room 8 on Level 3"
   ],
-  "office_hours": "Mon - Fri 10.30am - 6pm; Sat 9am - 5pm; Sun 9am - 1pm. Closed for lunch daily from 1-2pm. Closed on weekdays public holidays.",
-  "good_to_know": [
-   "Help to Clean the Church: every Saturday 8.30am to 10.30am.",
-   "Petitions to Divine Mercy: place in Petition Box at Divine Mercy Mosaic in main church or email cdm.dma@catholic.org.sg. Offered during Divine Mercy devotions.",
-   "Bookshop closed 26 & 27 Dec and 2 & 3 Jan 2027. Reopens 9 & 10 Jan 2027.",
-   "MRE resumes 30 Dec (Wed) 8pm at Parish Hall."
-  ]
+  "office_hours": "Mon-Fri 10.30am-6pm; Sat 9am-5pm; Sun 9am-1pm; closed for lunch daily 1-2pm; closed on weekday public holidays."
  },
  "events": [
   {
-   "date": "2026-12-30",
-   "time": "18:45",
-   "title": "NCC Elias Green",
-   "text": "At 13 Elias Green S(519965). Contact Vanessa @ 94593374."
-  },
-  {
-   "date": "2026-12-30",
+   "date": "2027-01-06",
    "time": "20:00",
-   "title": "The Mass Readings Explained (MRE)",
-   "text": "Resumes at Parish Hall."
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "NCC Coral Heights",
-   "text": "At 549 Pasir Ris St 51 S(510549). Contact Vincent @ 91061868."
+   "title": "Mass Readings Explained",
+   "text": "Sessions are held every Wednesday at 8pm in the Parish Hall."
   },
   {
    "date": "2027-01-09",
    "time": "19:30",
-   "title": "Young & Working Adults Fellowship",
-   "text": "At Multipurpose Hall (Lvl 3). Ages 21-35. Dinner provided. Register at tinyurl.com/c2h6s2ep."
+   "title": "Young Adults Fellowship: 'Do you hear my prayers, O God?'",
+   "text": "An evening of fellowship, prayer and reflection for young adults aged 21-35, in St. Faustina's Room (Level 4). Dinner is provided; register at tinyurl.com/c2h6s2ep."
   },
   {
-   "date": "2027-11-20",
+   "date": "2027-01-16",
    "time": "",
-   "title": "CDM Family Camp 2027: Little Hands, Big Mercy",
-   "text": "20 & 21 Nov 2027 at Majodi Retreat Centre, Johor Baru. $150/room, $280 for 2 rooms, inclusive of all meals and transportation."
+   "title": "Lead Like Jesus workshop (16 & 23 Jan)",
+   "text": "A two-day workshop on Christ's model of servant leadership, on 16 and 23 Jan. Details at tinyurl.com/leadlikejesus27 or enquiry.clc@catholic.org.sg."
+  },
+  {
+   "date": "2027-01-18",
+   "time": "",
+   "title": "Week of Prayer for Christian Unity",
+   "text": "Held 18-25 Jan, with six prayer services hosted by different Christian churches and institutions. No pre-registration needed; all are welcome. Details at tinyurl.com/christianunity27."
+  },
+  {
+   "date": "2027-02-27",
+   "time": "09:00",
+   "title": "Lenten Recollection for Young Adults",
+   "text": "9am-1pm at 4 Sommerville Road (358228), for young adults aged 21-35, on the theme 'Courage, it is I' (Matt 14:27). Register at tinyurl.com/vdeisgfeb27 by 14 Feb; contact Terence at vdeisingapore@gmail.com."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612241223_CDM_Parish%20Bulletin%20Vol2026.52%E2%80%93%2026-27%20Dec%20v2.pdf?alt=media&token=bd0765f8-05eb-4aa8-a743-79d8ea07b4af",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2701020914_CDM_Parish%20Bulletin%20Vol2027.01-02-03%20Jan%20v2.1.pdf?alt=media&token=99c7c90a-90f1-4c59-afb8-6245ba7d57cb",
+  "date": "2027-01-02"
  },
  "disputes": [],
  "vs_mycatholic": {

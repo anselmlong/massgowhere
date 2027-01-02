@@ -1,6 +1,6 @@
 {
  "_comment": "Each parish's newest bulletin (scripts/fetch_bulletins.py): myCatholicSG's (date = posted, SGT), else the parish website's (date = written in the link or on its first page).",
- "fetchedAt": "2027-01-01T21:01+08:00",
+ "fetchedAt": "2027-01-02T12:31+08:00",
  "parishes": {
   "1": {
    "from": "myCatholicSG",
@@ -11,9 +11,9 @@
   },
   "2": {
    "from": "myCatholicSG",
-   "title": "27 December 2026",
-   "date": "2026-12-25",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612252114_Bulletin_20261227.pdf?alt=media&token=57e8d921-3609-4c7b-8474-3fbac85f657f",
+   "title": "3 January 2027",
+   "date": "2027-01-01",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2701012221_Bulletin_20270103.pdf?alt=media&token=5d688e22-8973-4323-ad79-0f183e87751a",
    "page": "https://mycatholic.sg/bulletin/cathedral"
   },
   "3": {
@@ -25,16 +25,16 @@
   },
   "4": {
    "from": "myCatholicSG",
-   "title": "26/27 December 2026 - Vol 52 - The Holy Family of Jesus, Mary and Joseph",
-   "date": "2026-12-24",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2612241223_CDM_Parish%20Bulletin%20Vol2026.52%E2%80%93%2026-27%20Dec%20v2.pdf?alt=media&token=bd0765f8-05eb-4aa8-a743-79d8ea07b4af",
+   "title": "02/03 January 2027 - Vol 01 - The Epiphany of the Lord",
+   "date": "2027-01-02",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F4%2Fpublic%2Fpdf%2F2701020914_CDM_Parish%20Bulletin%20Vol2027.01-02-03%20Jan%20v2.1.pdf?alt=media&token=99c7c90a-90f1-4c59-afb8-6245ba7d57cb",
    "page": "https://mycatholic.sg/bulletin/divinemercy"
   },
   "5": {
    "from": "myCatholicSG",
    "title": "The Epiphany of the Lord",
-   "date": "2027-01-01",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2701011331_English_Bulletin%203%20Jan.pdf?alt=media&token=94d2162f-fb67-45d1-957a-50f9bc7aef5c",
+   "date": "2027-01-02",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F5%2Fpublic%2Fpdf%2F2701020551_English_Bulletin%203%20Jan.pdf?alt=media&token=e6d7cb1c-3193-4baf-bca2-b0d035cf54b8",
    "page": "https://mycatholic.sg/bulletin/holycross"
   },
   "6": {
@@ -81,9 +81,9 @@
   },
   "12": {
    "from": "myCatholicSG",
-   "title": "OLPS Weekly Bulletin 27 Dec 2026",
-   "date": "2026-12-26",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2612260948_Feast_of%20the%20Holy%20Family%2027%20Dec%202026.pdf?alt=media&token=61fed556-af52-4987-9489-5e9ecb9b5d88",
+   "title": "OLPS Weekly Bulletin 3 Jan 2027",
+   "date": "2027-01-02",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F12%2Fpublic%2Fpdf%2F2701021003_Epiphany_of%20the%20Lord%2003%20Jan%202027.pdf?alt=media&token=af61d5ee-1444-4ae6-b933-ae0482948c03",
    "page": "https://mycatholic.sg/bulletin/perpertualsuccour"
   },
   "13": {
@@ -131,22 +131,22 @@
   "19": {
    "from": "website",
    "title": "",
-   "date": "2026-12-27",
-   "url": "https://saint-anthony.org/homepage-announcements/people-in-the-parish-episode-1-ppc-exco/",
+   "date": "2027-01-03",
+   "url": "https://saint-anthony.org/wp-content/uploads/2027/01/Voice-2027_01_03_compressed.pdf",
    "page": "https://saint-anthony.org/bulletin/"
   },
   "20": {
    "from": "myCatholicSG",
-   "title": "The Voice of St Bernadette 27 December 2026 – 2 January 2027",
-   "date": "2026-12-26",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261233_VOICE_27%20Dec%202026%20-%20Holy%20Family%20V2.pdf?alt=media&token=d4ec1ec5-01e4-49be-b646-7b91b127c3ef",
+   "title": "堂区周报 2027年1月3日 - 2027年1月9日",
+   "date": "2027-01-02",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2701021212_06_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E4%B8%BB%E6%98%BE%E8%8A%82%EF%BC%881%E6%9C%883%E6%97%A5%EF%BC%89.pdf?alt=media&token=4b76e8e7-9a4b-4213-a821-153d50e97db4",
    "page": "https://mycatholic.sg/bulletin/stbernadette"
   },
   "21": {
    "from": "myCatholicSG",
-   "title": "20 Dec 2026 - Yr B 4th Sunday of Advent (Chinese)",
-   "date": "2026-12-18",
-   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2612181357_20_Dec%202026%20-%20Yr%20B%204th%20Sunday%20of%20Advent%20Chinese.pdf?alt=media&token=eb095b36-4d0b-45a5-b8d5-94a84018389c",
+   "title": "3 Jan 2027 - The Epiphany of the Lord",
+   "date": "2027-01-02",
+   "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F21%2Fpublic%2Fpdf%2F2701021042_Jan_3%202027%20-%20Epiphany%20of%20the%20Lord%20%20(Year%20B).pdf?alt=media&token=1fd6e321-c01b-4f21-a17d-9313ba459f75",
    "page": "https://mycatholic.sg/bulletin/stfrancisassisi"
   },
   "22": {

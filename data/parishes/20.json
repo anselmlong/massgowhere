@@ -2,9 +2,9 @@
  "id": 20,
  "name": "Church of St Bernadette",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261233_VOICE_27%20Dec%202026%20-%20Holy%20Family%20V2.pdf?alt=media&token=d4ec1ec5-01e4-49be-b646-7b91b127c3ef"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2701021212_06_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E4%B8%BB%E6%98%BE%E8%8A%82%EF%BC%881%E6%9C%883%E6%97%A5%EF%BC%89.pdf?alt=media&token=4b76e8e7-9a4b-4213-a821-153d50e97db4"
  ],
- "fetched_at": "2026-12-26T21:01+08:00",
+ "fetched_at": "2027-01-02T12:32+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -16,7 +16,7 @@
    "weeks": [],
    "except": [],
    "type": "Mass",
-   "lang": "Mandarin",
+   "lang": "Chinese",
    "loc": "",
    "note": ""
   },
@@ -42,16 +42,15 @@
   },
   {
    "d": 0,
-   "t": "13:45",
+   "t": "14:00",
    "weeks": [
-    4,
-    5
+    4
    ],
    "except": [],
    "type": "Mass",
    "lang": "Filipino",
    "loc": "",
-   "note": "Filipino Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -64,7 +63,7 @@
    "type": "Mass",
    "lang": "Indonesian",
    "loc": "",
-   "note": "Indonesian Mass"
+   "note": ""
   },
   {
    "d": 0,
@@ -194,65 +193,33 @@
    "type": "Mass",
    "lang": "English",
    "loc": "",
-   "note": "Anticipated Sunday Mass"
+   "note": ""
   }
  ],
- "dated": [
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "09:00",
-   "language": "English",
-   "location": "",
-   "title": "Solemnity of Mary, the Holy Mother of God",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [
   "09:00"
  ],
- "notes": [
-  "On public holidays, weekday Masses are replaced by a single morning Mass."
- ],
- "info": {
-  "office_hours": "Mon-Fri 9.30am-6.30pm; Sat 9.30am-7.30pm; Sun 7.30am-7.30pm; closed on public holidays.",
-  "good_to_know": [
-   "Galerie Sainte Bernadette: Tue 4-6pm; Sat 10am-12pm and 3.30-5.30pm; Sun 9am-1pm and 3-5pm; closed on public holidays.",
-   "Sunday canteen: 8.30am-12pm, closed for New Year, Chinese New Year, Easter and Christmas.",
-   "Media Centre (book and gift shop): Sat 5-7.30pm, Sun 8.30am-1pm; closed until 8 Jan 2027.",
-   "Thrift Shop: Sat 9am-4pm (patio) and 1-4pm (main shop); Thu 10.30am-3pm (patio)."
-  ]
- },
+ "notes": [],
+ "info": {},
  "events": [
   {
-   "date": "2026-12-27",
+   "date": "2027-03-27",
    "time": "",
-   "title": "Renewal of Marriage Vows",
-   "text": "Holy Family Weekend, 26/27 December, at the weekend Masses. Married couples are invited to renew their wedding vows, with Christ at the centre of their marriage."
-  },
-  {
-   "date": "2027-01-02",
-   "time": "10:30",
-   "title": "Thrift Shop: Everything Must Go Sale",
-   "text": "At the Parish Hall, 10.30am-3.30pm. Fill a bag with clothes, toys and homeware for $5 (extra bags $5 each); electronics heavily marked down. All proceeds go to the church."
-  },
-  {
-   "date": "2027-02-25",
-   "time": "",
-   "title": "Silent Retreat: Quieting the Soul",
-   "text": "A 3-day silent, individually guided retreat for those involved in parish ministries, at Majodi Retreat Centre, Johor Bahru, 25-28 Feb 2027. Visit www.cenaclemission.com or contact the Cenacle Sisters at 65652895."
+   "title": "Adult Confirmation",
+   "text": "Preparation course for adults baptized but not yet confirmed; register online to prepare for the sacrament on 2027-03-27."
   },
   {
    "date": "2027-04-25",
    "time": "",
-   "title": "St Bern Food & Funfair 2027",
-   "text": "The parish annual Food & Funfair. Email csb.funfair@catholic.org.sg to sponsor prizes or donations, or to register a stall."
+   "title": "Food and Fun Carnival",
+   "text": "Sign up to run a stall, sponsor prizes, or donate to help cover carnival costs."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2612261233_VOICE_27%20Dec%202026%20-%20Holy%20Family%20V2.pdf?alt=media&token=d4ec1ec5-01e4-49be-b646-7b91b127c3ef",
-  "date": "2026-12-26"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F20%2Fpublic%2Fpdf%2F2701021212_06_%E5%A0%82%E5%8C%BA%E5%91%A8%E6%8A%A5%20-%20%E4%B8%BB%E6%98%BE%E8%8A%82%EF%BC%881%E6%9C%883%E6%97%A5%EF%BC%89.pdf?alt=media&token=4b76e8e7-9a4b-4213-a821-153d50e97db4",
+  "date": "2027-01-02"
  },
  "disputes": [],
  "vs_mycatholic": {
@@ -260,10 +227,9 @@
    [
     "Mass",
     "Sunday",
-    "13:45",
+    "14:00",
     [
-     4,
-     5
+     4
     ],
     []
    ],

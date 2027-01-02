@@ -2,9 +2,9 @@
  "id": 2,
  "name": "Cathedral of the Good Shepherd",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612252114_Bulletin_20261227.pdf?alt=media&token=57e8d921-3609-4c7b-8474-3fbac85f657f"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2701012221_Bulletin_20270103.pdf?alt=media&token=5d688e22-8973-4323-ad79-0f183e87751a"
  ],
- "fetched_at": "2026-12-26T12:31+08:00",
+ "fetched_at": "2027-01-02T12:31+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -17,7 +17,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Main Church",
    "note": ""
   },
   {
@@ -27,7 +27,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Main Church",
    "note": ""
   },
   {
@@ -37,7 +37,7 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Main Church",
    "note": ""
   },
   {
@@ -79,16 +79,6 @@
    "lang": "English",
    "loc": "Zoom",
    "note": "Rosary; password cgs"
-  },
-  {
-   "d": 3,
-   "t": "11:00",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Breaking of the Word, before Intercessory Prayers"
   },
   {
    "d": 3,
@@ -98,7 +88,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Annex, Level 2 Room 4",
-   "note": "Intercessory Prayers"
+   "note": "Intercessory Prayers; Breaking of the Word begins at 11am"
   },
   {
    "d": 3,
@@ -148,7 +138,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "",
-   "note": "Breaking of the Word, until 9.30pm"
+   "note": "Breaking of the Word, ends 9.30pm"
   },
   {
    "d": 5,
@@ -160,7 +150,7 @@
    "type": "Devotion",
    "lang": "English",
    "loc": "Temporary Chapel",
-   "note": "Rosary; 4th Friday of the month"
+   "note": "Rosary, 4th Friday of the month"
   },
   {
    "d": 5,
@@ -179,54 +169,39 @@
    "except": [],
    "type": "Mass",
    "lang": "English",
-   "loc": "",
+   "loc": "Main Church",
    "note": ""
   }
  ],
- "dated": [
-  {
-   "type": "Mass",
-   "date": "2026-12-31",
-   "time": "22:00",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Solemnity of Mary, Mother of the Church - Eve Thanksgiving Mass",
-   "action": "add"
-  },
-  {
-   "type": "Mass",
-   "date": "2027-01-01",
-   "time": "10:30",
-   "language": "English",
-   "location": "Main Church",
-   "title": "Solemnity of Mary, Mother of the Church - Day Mass",
-   "action": "add"
-  }
- ],
+ "dated": [],
  "no_weekday_mass_on_public_holidays": false,
  "public_holiday_masses": [],
- "notes": [],
+ "notes": [
+  "Divine Mercy devotion is not held on public holidays.",
+  "The Main Church is closed Monday to Friday; weekday Mass is in the Temporary Chapel."
+ ],
  "info": {
   "adoration": "Adoration Chapel open daily 7am-12mn.",
-  "confession": "Main Church, 15 minutes before every weekend Mass, when priests are available.",
+  "confession": "In the Main Church 15 minutes before weekend Masses, when priests are available.",
   "devotions": [
-   "Rosary (on Zoom, password cgs): Mondays-Wednesdays 9.30pm; 4th Friday of the month 12.30pm at the Temporary Chapel",
-   "Divine Mercy: Thursdays 12.15pm at Annex Building Level 3 (not on public holidays)",
-   "Breaking of the Word: Thursdays 8pm-9.30pm; Wednesdays 11am",
-   "Intercessory Prayers: Wednesdays 11.45am at Annex, Level 2 Room 4"
+   "Rosary on Zoom: Mondays-Wednesdays 9.30pm (password: cgs)",
+   "Rosary: 4th Friday of the month 12.30pm at the Temporary Chapel",
+   "Intercessory Prayers: Wednesdays 11.45am at Annex, Level 2 Room 4 (Breaking of the Word begins at 11am)",
+   "Divine Mercy: Thursdays 12.15pm at Annex Building Level 3, except public holidays",
+   "Breaking of the Word: Thursdays 8pm-9.30pm"
   ],
-  "office_hours": "Monday-Friday 9am-6pm; closed on public holidays.",
+  "office_hours": "Cathedral Office: Monday-Friday 9am-6pm, closed on public holidays.",
   "good_to_know": [
    "Main Church: closed Monday-Friday; open Saturday from 4pm and all day Sunday.",
-   "Temporary Chapel: JM Beurel Centre (Annex Building) Level 1, open Monday-Friday 10am-7pm.",
+   "Temporary Chapel (JM Beurel Centre, Annex Building Level 1): Monday-Friday 10am-7pm.",
    "Heritage Gallery open 10am-10pm; heritage tours can be booked at cathedral.catholic.sg/heritage.",
-   "Address: \"A\" Queen Street, Singapore 188533; Tel 6337 2036."
+   "Address: \"A\" Queen Street, Singapore 188533; tel 6337 2036."
   ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2612252114_Bulletin_20261227.pdf?alt=media&token=57e8d921-3609-4c7b-8474-3fbac85f657f",
-  "date": "2026-12-25"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F2%2Fpublic%2Fpdf%2F2701012221_Bulletin_20270103.pdf?alt=media&token=5d688e22-8973-4323-ad79-0f183e87751a",
+  "date": "2027-01-01"
  },
  "disputes": [],
  "vs_mycatholic": {
