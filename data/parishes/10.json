@@ -2,9 +2,9 @@
  "id": 10,
  "name": "Church of Our Lady of Lourdes",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612261406_20261227_Holy_Family.pdf?alt=media&token=01a3b4ed-4612-4294-9325-f3e247b6dc01"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2701021749_20270103_Epiphany.pdf?alt=media&token=56308995-1937-468f-956a-e1d4a58e4cef"
  ],
- "fetched_at": "2026-12-26T21:01+08:00",
+ "fetched_at": "2027-01-02T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -226,6 +226,16 @@
   },
   {
    "d": 6,
+   "t": "15:30",
+   "weeks": [],
+   "except": [],
+   "type": "Devotion",
+   "lang": "English",
+   "loc": "",
+   "note": "Our Lady of Good Health, Vailankkani"
+  },
+  {
+   "d": 6,
    "t": "16:00",
    "weeks": [],
    "except": [],
@@ -233,16 +243,6 @@
    "lang": "English",
    "loc": "",
    "note": ""
-  },
-  {
-   "d": 6,
-   "t": "17:30",
-   "weeks": [],
-   "except": [],
-   "type": "Devotion",
-   "lang": "English",
-   "loc": "",
-   "note": "Our Lady of Good Health, Vailankanni"
   },
   {
    "d": 6,
@@ -264,21 +264,21 @@
  "notes": [],
  "info": {
   "adoration": "Adoration Room open daily 8:00am to 8:00pm.",
-  "confession": "30 minutes before every weekend Mass.",
+  "confession": "Confession is available 30 minutes before every weekend Mass.",
   "devotions": [
    "Rosary: Monday, Wednesday, Thursday and Friday 11:45am",
    "Divine Mercy: Tuesdays 11:45am",
-   "Our Lady of Good Health, Vailankanni: Saturdays 5:30pm"
+   "Our Lady of Good Health, Vailankkani: Saturdays 3:30pm"
   ],
-  "office_hours": "Parish office: Mon-Fri 10:00am-6:00pm; Sat 2:00pm-8:00pm; Sun 9:00am-2:00pm.",
+  "office_hours": "Parish Office: Mon-Fri 10:00am-6:00pm; Sat 2:00pm-8:00pm; Sun 9:00am-2:00pm.",
   "good_to_know": [
    "Bookshop: Saturdays 5:00pm-8:00pm, Sundays 8:30am-1:30pm; closed on public holidays."
   ]
  },
  "events": [],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2612261406_20261227_Holy_Family.pdf?alt=media&token=01a3b4ed-4612-4294-9325-f3e247b6dc01",
-  "date": "2026-12-26"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F10%2Fpublic%2Fpdf%2F2701021749_20270103_Epiphany.pdf?alt=media&token=56308995-1937-468f-956a-e1d4a58e4cef",
+  "date": "2027-01-02"
  },
  "disputes": [],
  "vs_mycatholic": {

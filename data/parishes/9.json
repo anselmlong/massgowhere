@@ -2,9 +2,9 @@
  "id": 9,
  "name": "Church of the Immaculate Heart of Mary",
  "source_urls": [
-  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612240957_Holy_Family%2027Dec26.pdf?alt=media&token=6aab6f3b-21af-4319-8c19-518096091dc5"
+  "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2701021321_V2026.pdf?alt=media&token=71defc42-a73c-4cde-ae1a-d06ba0d77566"
  ],
- "fetched_at": "2026-12-24T12:33+08:00",
+ "fetched_at": "2027-01-02T21:01+08:00",
  "fetch_mode": [],
  "models": [
   "deepseek/deepseek-v4.1-flash"
@@ -51,7 +51,7 @@
    "type": "Mass",
    "lang": "Myanmar",
    "loc": "",
-   "note": "Myanmar Mass"
+   "note": "2nd & 4th Sunday"
   },
   {
    "d": 0,
@@ -202,21 +202,20 @@
   "confession": "Walk-in confession available.",
   "office_hours": "9.30am to 5.30pm; 9.00am to 11.00am; 9.00am to 12.00pm except on public holidays; closed on public holidays.",
   "good_to_know": [
-   "24 Highland Road, Singapore 549115.",
-   "Parish contact: 6288 9140; info@ihm.sg."
+   "All are welcome — visitors, long-time parishioners and those new to the parish."
   ]
  },
  "events": [
   {
    "date": "2027-02-27",
    "time": "",
-   "title": "Infant Baptism briefing",
-   "text": "Briefing for parents preparing for their child's infant baptism; Baptism Day is 06 Mar 2027."
+   "title": "Infant Baptism Briefing",
+   "text": "Briefing for parents presenting their child for baptism; Baptism Day is 06 Mar 2027."
   }
  ],
  "bulletin": {
-  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2612240957_Holy_Family%2027Dec26.pdf?alt=media&token=6aab6f3b-21af-4319-8c19-518096091dc5",
-  "date": "2026-12-24"
+  "url": "https://firebasestorage.googleapis.com/v0/b/mycatholicsg-prod01-sg/o/bulletin%2F9%2Fpublic%2Fpdf%2F2701021321_V2026.pdf?alt=media&token=71defc42-a73c-4cde-ae1a-d06ba0d77566",
+  "date": "2027-01-02"
  },
  "disputes": [],
  "vs_mycatholic": {
